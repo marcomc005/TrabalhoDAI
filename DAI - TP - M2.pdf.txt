@@ -1,0 +1,3351 @@
+   
+  
+1 
+ 
+        
+ 
+Licenciatura em   
+Engenharia e Gestão de  
+Sistemas de Informação  
+  
+Universidade do Minho  
+ 
+ 
+  
+  
+ 
+ 
+  
+  
+ 
+  
+ 
+– 
+  
+ 
+  
+ 
+– 
+  
+ 
+  
+   
+  
+2 
+ 
+ 
+1. Elementos do grupo  
+ 
+ 
+   
+Afonso Machado 
+A111290  Duarte Castro  
+A109930  Beatriz Alves  
+A111791  Gustavo Lima  
+A112338  Gustavo von 
+Hafe  
+A112129  
+     
+Henrique Martins  
+A112320  Marco Costa  
+A108460   
+Luísa Marques  
+A110221  Miguel Sousa  
+A111325  Mateus  
+Magalhães  
+A111592  
+ 
+Paulo Ribeiro  
+A112016  Renato Maia  
+A105422  Ricardo Santos  
+A110060   
+
+   
+  
+3 
+ 
+ 
+Índice  
+  
+1. Elementos do grupo  ................................ ................................ ..................  2 
+2. Introdução ao Projeto  ................................ ................................ ...................  7 
+3. Plano de Iteração  ................................ ................................ ..........................  8 
+3.1 Introdução  ................................ ................................ ..............................  8 
+3.2 Marcos Importantes  ................................ ................................ ................  9 
+3.3 Objetivos de Alto Nível  ................................ ................................ ...........  11 
+3.4 Atribuição de Itens de Trabalho 2 (M3)  ................................ .....................  12 
+3.5 Problemas  ................................ ................................ ............................  13 
+3.6 Critérios de Avaliação  ................................ ................................ ............  14 
+3.7 Avaliação  ................................ ................................ ..............................  15 
+4. Registo de revisão  ................................ ................................ .......................  19 
+5. Ordem de serviço  ................................ ................................ .......................  20 
+ ................................ ................................ ................................ .....................  20 
+6. Visão  ................................ ................................ ................................ .........  21 
+6.1. Introdução  ................................ ................................ ...........................  21 
+6.2.  Posicionamento  ................................ ................................ ..................  22 
+6.2.1 Descrição do Problema  ................................ ................................ ... 22 
+6.2.2 Descrição da Posição do Projeto  ................................ ......................  23 
+6.3 Stakeholder Descriptions  ................................ ................................ .......  24 
+6.3.1 Resumo das partes interessadas  ................................ ......................  24 
+6.3.2 Ambiente do u tilizador  ................................ ................................ .... 26 
+6.4 Visão geral do produto  ................................ ................................ ..............  27 
+6.4.1 Necessidades e Funcionalidades (*Melhorar)  ................................ ........  27 
+6.5 Outros requisitos do produto ................................ ................................ .. 28 
+7. Requisitos de Todo o Sistema  ................................ ................................ .........  29 
+7.1 Introdução  ................................ ................................ ............................  29 
+7.2 Requisitos funcionais de todo o sistema  ................................ .................  30 
+   
+  
+4 
+ 
+7.3 System Qualities (FURPS+)  ................................ ................................ .... 33 
+7.3.1 Usability  ................................ ................................ .........................  33 
+7.3.2 Reliability  ................................ ................................ .......................  34 
+7.3.3 Performance  ................................ ................................ ...................  35 
+7.3.4 Suportabilidade  ................................ ................................ ..............  36 
+7.4 Interfaces do Sistema  ................................ ................................ ............  37 
+7.4.1 Interfaces do Utilizador  ................................ ................................ ... 37 
+7.4.2 Interfaces com Sistemas ou Dispositivos Externos  ............................  40 
+7.6 Regras de negócio  ................................ ................................ .................  42 
+7.6.1. Regras de validação de dados  ................................ .........................  42 
+7.6.2 Regras de processamento de dados  ................................ .................  42 
+7.6.3 Regras de controlo de acesso  ................................ ..........................  42 
+7.6.4 Regras de monitorização de passageiros  ................................ ..........  43 
+7.6.5 Regras de bilhética  ................................ ................................ ..........  43 
+7.6.6 Regras de proteção de dados  ................................ ...........................  43 
+8. Processo Definido pelo Projeto  ................................ ................................ .... 44 
+1.2 Âmbito  ................................ ................................ ..............................  45 
+1.3 Definições, Acrónimos e Abreviaturas  ................................ ................  45 
+1.4 Referências  ................................ ................................ .......................  47 
+1.5 Visão Geral  ................................ ................................ ........................  48 
+8.2 Visão geral do caso de desenvolvimento  ................................ .................  49 
+2.2.1 Fase de Iniciação  ................................ ................................ ............  51 
+2.2.3 Fase de Construção  ................................ ................................ ........  51 
+2.2.4 Fase de Transição  ................................ ................................ ...........  52 
+8.3 Fluxo de Trabalho  ................................ ................................ ..................  52 
+3.2. Fase de Elaboração  ................................ ................................ ...........  53 
+3.2.1Notas Sobre o Fluxo de Trabalho da Fase de Elaboração  .....................  53 
+3.4.1. Notas Sobre o Fluxo de Trabalho da Fase de Transição  ......................  54 
+8.4 Produtos de Trabalho  ................................ ................................ .........  54 
+8.6 Papeís  ................................ ................................ ................................ .. 55 
+8.7 Orientações e Procedimentos Específicos do Projeto  ..............................  56 
+9. Ferramentas (falta texto a introduzir a tabela)  ................................ ...............  56 
+   
+  
+5 
+ 
+10. Glossário ................................ ................................ ................................ .. 59 
+11. Modelos de Caso de Uso  ................................ ................................ ...........  61 
+11.1 Plataforma de Integração e Análise de Dados de Mobilidade  ..................  61 
+11.2 Autenticar Utilizador  ................................ ................................ ............  64 
+11.3 Aceder à Plataforma de Gestão de Transportes Públicos  ..... Erro! Marcador 
+não definido.  
+3.1 Integração à Plataforma de Bilhética  ................................ ...................  65 
+3.2 Classificar validações por perfil de utilizador  ................................ .......  66 
+3.3 Ingerir dados de validação  ................................ ................................ .. 67 
+3.4 Detetar validações inválidas ou exceções  ................................ ............  69 
+3.5 Relacionar procura vs oferta de transportes  ................................ .........  70 
+3.6 Visualizar dashboards de procura  ................................ .......................  71 
+3.7 Consultar histórico de utilização  ................................ .........................  73 
+11.4 Aceder à Contagem de Passageiros a Bordo  ................................ ..........  74 
+12. Caderno de Arquitetura  ................................ ................................ ...........  101  
+12.1Finalidade  ................................ ................................ ..........................  101  
+12.2 Objetivos e Filosofia Arquitetónica  ................................ ......................  102  
+12.3 Pressupostos e Dependências  ................................ ...........................  103  
+12.4 Requisitos Arquitetonicamente Significativos  ................................ ......  104  
+12.5 Decisões, Restrições e Justificações  ................................ ...................  105  
+12.6 Mecanismos Arquitetónicos  ................................ ...............................  107  
+12.7 Principais Abstrações  ................................ ................................ ........  108  
+12.8 Camadas ou Estrutura Arquitetónica  ................................ ..................  109  
+12.9 Vistas Arquitetónicas  ................................ ................................ .........  110  
+13. Caso de Teste  ................................ ................................ .........................  113  
+14. Construir  ................................ ................................ ................................  121  
+15. Plano de Desenvolvimento de Software  ................................ ....................  124  
+16. Lista de Riscos  ................................ ................................ .......................  126  
+17. Conclusão ................................ ................................ ..............................  127  
+18. Bibliografia  ................................ ................................ .............................  129  
+ 
+   
+  
+6 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+  
+   
+  
+7 
+ 
+ 
+2. Introdução ao Projeto   
+ 
+Na disciplina de Processo e Metodologias de Software (PMS), no primeiro 
+semestre, começámos a planear este projeto para os Bus Rapid Transit  (BRT) da TUB. 
+Agora, em Desenvolvimento de Aplicações Informáticas (DAI), o objetivo é desenvolver 
+a solução usando uma abordagem iterativa e incremental. O sistema está dividido em 
+três grandes áreas: a gestão de transportes, a bilhética e a contagem de passageiros, para 
+conseguirmos ter tudo centralizado e saber a ocupação dos autocarros em tempo real.  
+Depois de termos fechado o Momento 1, onde tratámos do planeamento e dos 
+riscos iniciais, entramos agora na Fase de Elaboração, que é o foco deste Momento 2. 
+Nesta etapa, o nosso trabalho é detalhar os requisitos de Bilhética e GTFS e definir a 
+arquitetura técnica que vai sustentar a aplicação , de modo  a garantir que a estrutura seja 
+sólida para evitar problemas técnicos mais à frente.  
+Neste documento, apresentamos os artefactos que definimos para esta fase, 
+como o Use-Case Model , o Architecture Notebook  e os Test Cases . Estes ficheiros ajudam -
+nos a garantir que o sistema respeita normas importantes, como o RGPD para a proteção 
+de dados e o protocolo NGSI -LD para a troca de informações. Com isto bem definido, 
+ficamos com o caminho aberto para começar a programar o protót ipo e garantir que 
+tudo funciona como o cliente espera.  
+  
+   
+  
+8 
+ 
+ 
+3. Plano de Iteração  
+ 
+3.1 Introdução  
+ 
+O Plano de Iteração define a estratégia de desenvolvimento incremental do projeto, 
+estabelecendo a forma como o trabalho será organizado, acompanhado e avaliado ao 
+longo do tempo. Este plano tem como principal objetivo garantir que o desenvolvimento 
+da apl icação decorre de forma controlada, previsível e alinhada com os requisitos 
+definidos, permitindo a deteção precoce de problemas e a introdução de melhorias 
+contínuas.  
+ Cada iteração corresponde a um conjunto de atividades planeadas, com 
+objetivos claros, artefactos a produzir e critérios de avaliação definidos, assegurando a 
+evolução progressiva da solução. Esta abordagem iterativa permite dividir a 
+complexidade do proje to em fases de menor complexidade, promovendo a validação 
+contínua dos resultados, tanto a nível técnico como funcional.  
+ O atual plano descreve os principais momentos do projeto, os objetivos de 
+alto nível associados a cada iteração, a atribuição de itens de trabalho e os mecanismos 
+de acompanhamento e avaliação, servindo como referência fundamental para toda a 
+equipa ao lon go do desenvolvimento da aplicação.  
+ 
+ 
+   
+  
+9 
+ 
+ 
+3.2 Marcos Importantes  
+ 
+Momento   
+Fase do Projeto   
+Objetivo Estratégico   
+Período de 
+Execução   
+Artefactos Produzidos  
+M1 Planeamento  Estruturação do 
+projeto e  
+mitigação de riscos  12/02/26  
+a 
+27/02/26  Project Plan;  
+Risk List;  
+Iteration Plan 1;  
+M2 Especificação  Consolidação dos 
+requisitos e  
+visão funcional  02/03/26  
+a 
+20/03/26  Iteration Plan 2;  
+Review Record;  
+Work Order;  
+Vision;  
+System -Wide Requirements;  
+Project Defined Process;  
+Tools;  
+Glossary;  
+Use -Case Model;  
+Architecture Notebook;  
+Teste Case;  
+Build;  
+Software Development Plan;  
+Risk List;  
+M3 Arquitetura  Definição da 
+arquitetura e 
+validação técnica  23/03/26  
+a 
+24/04/26  Iteration Plan 3;  
+Review Record;  
+Work Order;  
+Design;  
+Developer Test;  
+Test Script;  
+Test Log;  
+   
+  
+10 
+ 
+ Build;  
+M5  
+Finalização  Entrega  
+da 
+Solução final  27/04/26  
+a 
+31/05/26  Iteration Assessment;  
+Review Record;  
+Implementation;  
+Build; Support Documentation.  
+ 
+ 
+ Os principais momentos do projeto correspondem a marcos de controlo que 
+permitem avaliar a evolução do trabalho desenvolvido e verificar o cumprimento dos 
+objetivos definidos para cada fase. Cada momento representa o encerramento de uma 
+iteração, culminand o na entrega de artefactos específicos, relatórios de progresso e, 
+sempre que aplicável, protótipos funcionais da aplicação.  
+   
+  
+11 
+ 
+3.3 Objetivos de Alto Nível  
+  
+ Os Objetivos de alto nível do Plano de Iteração refletem as metas estratégicas do 
+projeto e orientam o trabalho da equipa ao longo das diferentes fases de 
+desenvolvimento. Estes objetivos asseguram que cada iteração contribui de forma 
+concreta para o alcan ce da solução, mantendo o alinhamento com os requisitos do 
+sistema e as expectativas do cliente.  
+ 
+• Estabelecer uma base organizacional e metodológica sólida, assegurando a 
+definição clara de papéis, responsabilidades e artefactos necessários para um 
+desenvolvimento estruturado do projeto;  
+ 
+• Assegurar o planeamento, execução e acompanhamento das iterações, 
+permitindo o controlo sistemático do progresso, da qualidade e do cumprimento 
+dos objetivos estabelecidos;  
+ 
+• Consolidar e validar os requisitos funcionais e não funcionais do sistema, 
+garantindo a sua coerência ao longo do ciclo de desenvolvimento;  
+ 
+• Validar progressivamente a solução através de protótipos evolutivos, permitindo 
+a verificação antecipada das funcionalidades principais e da arquitetura definida;  
+ 
+• Garantir a qualidade e robustez do sistema, através da definição e aplicação de 
+estratégias de teste adequadas, suportadas por casos de uso e scripts de 
+validação;  
+ 
+• Promover a melhoria continua do projeto, através da avaliação sistemática dos 
+resultados de cada iteração, identificando riscos, limitações e oportunidades de 
+melhoria para as fases seguintes.  
+ 
+   
+  
+12 
+ 
+ 
+3.4 Atribuição de Itens de Trabalho 2 (M3)  
+ 
+ 
+Neste tópico, organizamos o trabalho para a próxima iteração, como prazos de 
+entrega e horas previstas, para que quando estivermos a desenvolver a próxima 
+iteração seja mais fácil o começo imediato.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+
+   
+  
+13 
+ 
+ 
+3.5 Problemas  
+ 
+ 
+Problema   
+Estado   
+Notas  
+ 
+Atraso na iniciação do projeto   
+Resolvido  Dever -se-ia ter começado a fazer o 
+trabalho mais cedo, pois dessa maneira 
+houve uma certa sobrecarga dos 
+elementos, em especial dos analistas, 
+pois tiveram de fazer os casos de uso 
+com menos tempo.  
+ 
+Dúvidas sobre o conteúdo a 
+incluir   
+Resolvido  Na execução dos sub casos de uso 
+houve uma dificuldade em 
+compreender como poderíamos 
+executar as nossas verticais de 
+acordo com os requisitos que 
+queríamos colocar.  
+ 
+Falta de competências   
+Por resolver  Detetou -se que o grupo ainda não está 
+pronto tecnicamente, ou seja, não 
+domina as ferramentas. Estão a ser 
+realizados esforços de autoformação 
+para alinhar o conhecimento técnico 
+com as exigências da execução prática.  
+Compreensão arquitetura  Resolvido  No desenvolvimento da arquitetura, os 
+arquitetos tiveram uma certa dificuldade 
+na compreensão da ferramenta 4SRS  
+   
+  
+14 
+ 
+ 
+3.6 Critérios de Avaliação  
+ 
+Tendo em conta a natureza do projeto, os requisitos técnicos de integração com 
+os sistemas da TUB e a transição para a fase de especificação (M2), o sucesso da atual 
+iteração será avaliado com base nas seguintes métricas de conclusão:  
+Critério de Avaliação  Descrição  Métrica de 
+Conclusão  
+Cumprimento do 
+Planeamento e 
+Tarefas  Taxa de conclusão e fecho das tarefas de gestão atribuídas 
+obrigatoriamente ao M3 ( Iteration Plan, Review Record, Work 
+Order, Design, Developer Test, Test Script, Test Log, Build ). 100%  
+Alinhamento com o 
+Cliente e Requisitos  Identificação e extração dos requisitos funcionais e técnicos 
+do caderno de encargos do cliente (TUB).  90%  
+Gestão de Itens e 
+Iteração  Atualização do Iteration Plan  e lista de Issues . Realização do 
+Status Assessment  para medir o desvio entre o planeado e o 
+executado no M3.   
+100%  
+ 
+Design e Arquitetura  Refinamento do modelo de design utilizando o método 4SRS 
+v2. Transformação de requisitos funcionais em componentes 
+de sistema detalhados.  70%  
+Qualidade e Testes  Elaboração de Test Scripts  e execução de Developer Tests . 
+Registo de falhas e correções no Test Log  para garantir a 
+estabilidade do build.  75%  
+Implementação  Entrega do Build  funcional. Evolução da stack 
+tecnológica definida no M2 para um protótipo com nível 
+de prontidão técnica (TRL) visível.  80%  
+Protótipo  Avaliação do estado atual do software. Demonstração das 
+funcionalidades core integradas e prontas para validação PL.  70% 
+ 
+   
+  
+15 
+ 
+ 
+3.7 Avaliação  
+ 
+Alvo de avaliação  Relatório M2 - Planeamento  
+Data de avaliação  20/03/2026  
+Participantes  Beatriz Alves  
+Duarte Castro  
+Afonso Machado  
+Luísa Marques  
+Gustavo Lima  
+Paulo Ribeiro  
+Gustavo von Hafe  
+Henrique Martins  
+Marco Costa  
+Mateus Magalhães  
+Renato Maia  
+Miguel Sousa  
+Ricardo Santos  
+Estado do projeto  Amarelo  
+ 
+ 
+  
+   
+  
+16 
+ 
+ 
+Consideramos que o estado do projeto seja amarelo, devido ao não cumprimento 
+de alguns prazos estabelecidos para a entrega de tarefas, o que acabou por impactar o 
+progresso planeado da equipa. Para além disso, verificaram -se situações de ausência de 
+elemen tos em reuniões previamente agendadas, sem aviso prévio, dificultando a 
+coordenação e a tomada de decisões. Apesar destes constrangimentos, considera -se que 
+o projeto continua recuperável, sendo necessário reforçar a comunicação e o 
+compromisso da equipa n as próximas iterações. Pensamos também, que poderíamos 
+estar mais avançados em certas partes do trabalho.  
+ 
+Avaliação em relação aos objetivos  
+Conseguímos realizar o planeamento projetado conforme previsto, houve apenas 
+alguns atrasos.  
+ 
+Work Items : Planned compared to actually completed  
+ 
+  
+   
+  
+17 
+ 
+  
+Planeado:   
+• Interation Plan 2  
+• Review Record  
+• Work Order  
+• Vision  
+• System -Wide Requirements  
+• Project Defined Process  
+• Tools  
+• Glossary  
+• Use Case Model  
+• Architecture Notebbok  
+• Test Case  
+• Build  
+• Software Development Plan  
+• Risk List 2  
+• Estudo 4SRS  
+• Estudo Programação  
+ 
+Concluído:         
+   Todos os artefactos previstos para o Momento 2 foram produzidos, incluindo a 
+estrutura organizacional formalizada, a metodologia de trabalho definida e a lista inicial 
+de riscos.  
+Avaliação em relação aos critérios de avaliação Resultados do teste  
+Relativamente ao Cumprimento do Planeamento e Tarefas, foi concluído  tudo 
+com sucesso, cumprindo assim o objetivo.  
+  
+   
+  
+18 
+ 
+ 
+No que diz respeito ao Alinhamento com o Cliente e Requisitos, não cumprimos 
+inteiramente o suposto, porque pensávamos que íamos ter uma reunião com o cliente 
+que não chegou a acontecer.  
+Quanto aos Modelos de Caso de Uso, foram criados, contudo há possibilidade 
+de terem de ser refeitos ao longo projeto, principalmente no desenvolvimento da 
+aplicação em si.  
+Em termos da Preparação do Protótipo, foi realizado o estudo das tecnologias a 
+utilizar, bem como a configuração inicial do ambiente de desenvolvimento, permitindo 
+dar início à implementação de algumas funcionalidades. Apesar disso, o protótipo ainda 
+se encontra numa fase inicial, sendo necess ário evoluir e consolidar a sua estrutura nas 
+próximas iterações - 
+Relativamente à Gestão de Risco, foi definida a existência de certos riscos, que 
+eventualmente poderíamos ter passado e outros que realmente tivemos que ultrapassar.  
+No Ambiente  foi feita a configuração inicial das ferramentas de trabalho e do 
+ambiente de desenvolvimento da equipa, permitindo a colaboração entre os elementos. 
+No entanto, a definição completa da arquitetura e a consolidação do ambiente técnico 
+ainda necessitam de e volução nas próximas fases do projeto.  
+Outras preocupações e desvios  
+Equipa está a trabalhar no desenvolvimento da parte da programação e qualquer 
+problema no futuro será documentado em futuras fases do projeto.   
+   
+  
+19 
+ 
+ 
+4. Registo de revisão  
+ 
+Artefact Under 
+Review  Reviewer(s)  Date  Result  Comments / Observations  
+Iteration Plan  Ricardo Santos 
+e Miguel Sousa  17/03  Passed  - 
+Vision  Ricardo Santos 
+e Miguel Sousa  10/03  Passed  Documento revisto na Semana 2.  
+SWR  Ricardo Santos 
+e Miguel Sousa  10/03  Passed  Secções revistas e corrigidas.  
+Risk List  Beatriz Alves  18/03  Passed  Novos riscos adicionados no M2.  
+Architecture 
+Notebook  Ricardo Santos 
+e Miguel Sousa  8/03  Passed  - 
+UC Model  Ricardo Santos 
+e Miguel Sousa  10/03  Passed  - 
+Test Case  Ricardo Santos 
+e Miguel Sousa  10/03  Passed  - 
+Build  Ricardo Santos 
+e Miguel Sousa  9/03  Passed  - 
+Glossary  Ricardo Santos 
+e Miguel Sousa  11/03  Passed  - 
+Tools  Ricardo Santos 
+e Miguel Sousa  9/03  Passed  Alteração da linguagem de 
+programação e ajuda no 
+preenchimento de algumas linhas 
+da tabela.  
+   
+  
+20 
+ 
+ 
+ 
+5. Ordem de serviço   
+  
+ 
+              No desenvolvimento do Momento  2, houve um pequeno atraso na entrega de certas 
+tarefas , contudo  conseguimos realizar tudo o que tínhamos planeado , embora tenha havido uma 
+certa sobrecarga em outras tarefas.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+
+   
+  
+21 
+ 
+ 
+6. Visão   
+ 
+6.1. Introdução  
+ 
+Este artefacto tem como principal finalidade representar e consolidar a visão dos 
+stakeholders  relativamente ao sistema a desenvolver, assegurando que as suas 
+necessidades, expectativas  e requisitos sejam devidamente considerados ao longo do 
+projeto. Neste documento são identificados e descritos os requisitos considerados 
+essenciais para o funcionamento adequado do sistema, permitindo estabelecer uma 
+perspetiva global sobre os processos a implementar e apresentar uma caracterização 
+clara das funcionalidades  previstas.  
+A elaboração deste artefacto assume particular relevância nas fases iniciais do 
+projeto, uma vez que possibilita a realização de uma análise preliminar do sistema e 
+contribui para uma melhor estruturação das ideias e objetivos. Para além disso, funciona 
+como um importante instrumento de comunicação entre a equipa de desenvolvimento 
+e os stakeholders , facilitando a partilha de informação e a clarificação de expectativas.  
+Desta forma a Vision  permite acompanhar de forma mais eficaz a evolução do 
+projeto e garantir que as decisões tomadas se mantêm alinhadas com os objetivos 
+inicialmente definidos.  
+  
+   
+  
+22 
+ 
+ 
+6.2.  Posicionamento  
+ 
+  6.2.1 Descrição do Problema  
+ 
+Problema  Falta de integração e centralização da informação 
+proveniente dos sistemas de gestão de transportes públicos, 
+bilhética e contagem de passageiros  
+Afeta  TUB, passageiros TUB, gestores operacionais, responsáveis 
+pela gestão do sistema de transportes públicos  
+Impacto  Dificuldade em obter uma visão global e integrada do 
+funcionamento da rede de transportes, limitando a 
+capacidade de análise de dados operacionais e da procura 
+dos passageiros, bem como dificultando a tomada de 
+decisões informadas sobre planeamento, otimiz ação e 
+melhoria do serviço e inconviniências com passageiros  
+Solução  Permitir a integração e centralização dos dados provenientes 
+dos sistemas de gestão operacional, bilhética e contagem de 
+passageiros, disponibilizando ferramentas de visualização e 
+análise da informação que apoiem a monitorização do 
+desempenho do transport e público e a compreensão dos 
+padrões de utilização por parte dos passageiros  
+ 
+  
+   
+  
+23 
+ 
+ 
+6.2.2 Descrição da Posição do Projeto  
+ 
+For Gestores operacionais, responsáveis pela gestão de sistemas de 
+transporte público, passageiros TUB  
+Who  Necessitam de aceder a informação integrada sobre a operação dos 
+transportes, utilização da bilhética e fluxos de passageiros  
+Product  Projeto DAI - Sistema de Análise de Mobilidade Urbana  
+is a Plataforma de integração e análise de dados de mobilidade  
+That  Permite centralizar e analisar dados provenientes da gestão de 
+transportes públicos, sistemas de bilhética e contagem de passageiros, 
+facilitando a monitorização da operação e o apoio à tomada de decisões  
+Unlike  Sistemas tradicionais que analisam separadamente dados operacionais, 
+de bilhética ou de passageiros  
+Our product  Integra e correlaciona dados provenientes destas diferentes fontes, 
+proporcionando uma visão mais completa da procura, utilização e 
+desempenho do sistema de transporte público  
+ 
+ 
+ 
+ 
+   
+  
+24 
+ 
+ 
+6.3 Stakeholder Descriptions  
+ 
+6.3.1 Resumo das partes interessadas  
+ 
+Nome  Descrição  Responsabilidades  
+TUB  Equipa responsável 
+pela operação  • Validar requisitos propostos pela 
+equipa encarregue do projeto  
+• Garantir que os dados operacionais 
+do sistema de transportes são 
+integrados corretamente na 
+plataforma  
+• Validar a utilidade da solução para 
+suporte à gestão da rede de 
+transportes  
+• Colaborar com a disponibilização de 
+dados operacionais necessários  
+• Acompanhar o progresso do projeto 
+com retorno de feedback  
+Utilizadores dos 
+TUB / Residentes 
+em Braga  
+ Utilizadores dos 
+serviços TUB /  
+Habitantes na area 
+municipal de 
+Braga  
+  
+• Beneficiar de melhorias na 
+qualidade do serviço de transportes 
+públicos  
+• Contribuir com dados de interesse 
+provenientes da utilizaçao dos 
+serviços de transporte  
+• Representar necessidades e 
+interesses dos utilizadores em  
+   
+  
+25 
+ 
+• relação ao desempenho dos 
+transportes urbanos  
+Entidades 
+Reguladoras /  
+Camara 
+Municipal  Entidades / 
+Órgãos / serviços 
+municipais  • Garantir que a solução contribui 
+para a gestao eficiente da 
+mobilidade urbana  
+• Utilizar a informação produzida pela 
+plataforma para apoiar em decisões 
+estratégicas  
+• Monitorizar os indicadores de 
+mobilidade e desempenho do 
+sistema de transportes  
+Operadores / 
+Motoristas dos 
+TUB  Operadores, 
+motoristas, 
+integrantes dos 
+serviços dos TUB  • Assegurar o funcionamento 
+operacional dos serviços prestados  
+• Contribuir com dados de interesse 
+provenientes da utilização dos 
+serviços de transporte  
+Garantir um bom funcionamento 
+dos serviços disponibilizados  
+ 
+  
+   
+  
+26 
+ 
+ 
+6.3.2 Ambiente do u tilizador  
+ 
+O sistema será utilizado principalmente por operadores de mobilidade urbana e 
+por entidades responsáveis pela gestão e monitorização do transporte público na cidade 
+de Braga. Os utilizadores principais incluem técnicos operacionais dos Transportes 
+Urbanos de Braga (TUB) e responsáveis pela gestão de mobilidade da Câmara Municipal 
+de Braga.  
+ No contexto operacional atual, várias pessoas podem estar envolvidas na 
+monitorização e análise da rede de transportes, incluindo gestores operacionais, analistas 
+de mob ilidade e equipas técnicas responsáveis pelo acompanhamento do desempenho 
+do serviço. O número de utilizadores poderá variar consoante as necessidades propostas 
+pelo tipo de serviço, podendo aumentar à medida que mais verticais sejam integrados 
+na Platafor ma de Gestão Urbana.  
+ As tarefas realizadas pelos utilizadores consistem principalmente na 
+monitorização contínua da operação da rede de transportes, análise de indicadores de 
+desempenho e identificação de padrões de utilização do serviço. Estas atividades  são 
+realizadas de forma recorrente ao longo dos períodos de utilização dos serviços 
+prestados, sendo especialmente relevantes em períodos de maior procura, como horas 
+de ponta.  
+O tempo dedicado a cada atividade pode variar desde consultas rápidas até 
+análises intensivas e mais detalhadas de dados.  
+Este sistema será utilizado principalmente em ambiente de escritório, através de 
+ferramentas de hardware e software (computadores ou estações de trabalho com acesso 
+a aplicações web). Em alguns casos, porém limitados, poderá ser acessada através de 
+disposi tivos moveis já que não se terá acesso à maioria das funcionalidades neste tipo 
+de dispositivo, apenas para consultas mais rápidas de informação.  
+Atualmente o sistema inclui integração com Plataforma de Gestão de 
+Transportes Público, Plataforma de Bilhética e Contagem de Passageiros a Bordo, à 
+medida que o projeto vai sendo desenvolvido podem ser decididas alterações em relação 
+a estas funcionalidad es. A integração destes sistemas permitirá consolidar informação 
+de forma estruturada através da PGU, facilitando a análise e o apoio à tomada de decisão 
+por parte de entidades responsáveis pela gestão da mobilidade urbana.  
+ 
+  
+   
+  
+27 
+ 
+ 
+6.4 Visão geral do produto  
+ 
+6.4.1 Necessidades e Funcionalidades  (*Melhorar)  
+ 
+Need  Priority  Features  Planned Release  
+Centralizar 
+informação de 
+mobilidade urbana  Alta  
+Integração com a 
+Plataforma de Gestão 
+de Transportes 
+Públicos para recolha 
+e visualização de 
+horários, percursos e 
+estado dos veículos  
+ Release 1  
+Monitorizar a 
+ocupação dos 
+veículos em tempo 
+real Alta Integração com 
+sistemas de 
+contagem de 
+passageiros a bordo 
+para recolha e análise 
+de dados de 
+ocupação  Release 1  
+Permitir 
+interoperabilidade 
+com sistemas de 
+pagamento  Alta Integração com a 
+Plataforma de 
+Bilhética para 
+validação de viagens 
+e gestão de 
+pagamentos  Release 1  
+Melhorar a gestão 
+operacional do 
+serviço BRT  Média  Dashboard de 
+monitorização com 
+indicadores de 
+desempenho e 
+estatísticas de 
+utilização  Release 2  
+Apoiar a tomada de 
+decisão baseada em 
+dados  Média  Sistema de análise de 
+dados históricos 
+sobre fluxo de 
+passageiros e 
+utilização do serviço  Release 2  
+ 
+   
+  
+28 
+ 
+ 
+6.5 Outros requisitos do produto  
+ 
+Requirement  Priority  Planned Release  
+Compatibilidade com 
+standards abertos de dados 
+(ex: Smart Data Models e 
+NGSI -LD) Alta Release 1  
+Integração com sistemas 
+externos existentes da TUB  Alta Release 1  
+Arquitetura baseada em 
+contentores Docker para 
+facilitar deployment e 
+escalabilidade  Alta Release 1  
+Execução em ambiente 
+Cloud para garantir 
+escalabilidade e 
+disponibilidade  Alta Release 1  
+Cumprimento do RGPD e 
+requisitos de segurança de 
+dados  Alta Release 1  
+Comunicação segura entre 
+sistemas através de 
+protocolos encriptados (ex: 
+HTTPS/TLS)  Alta Release 1  
+ 
+  
+   
+  
+29 
+ 
+ 
+7. Requisitos de Todo o Sistema  
+ 
+7.1 Introdução  
+ 
+Neste documento são definidos os requisitos globais a desenvolver que irão 
+integrar a plataforma de gestão urbana (PGU) no contexto do projeto associado ao 
+sistema Bus Rapid Transit  (BRT) operado pelos TUB , que estão apresentados  distríbuidos 
+por tabelas correspondentes a cada vertical onde os requisitos se inserem , nas páginas 
+seguintes ne sta secção do documento . 
+Estes requisitos são essenciais para garantir que o sistema corresponde às 
+necessidades operacionais relacionadas com a gestão e monitorização da mobilidade 
+urbana.  
+A solução proposta pretende integrar dados provenientes de diferentes 
+plataformas, nomeadamente da plataforma de gestão de transportes públicos, da 
+plataforma de bilhética e da contagem de passageiros a bordo, isto permitirá analisar 
+dados relevantes sobre  a operação da rede de transportes, contribuindo para uma gestão 
+mais eficiente do sistema BRT.  
+Para além das funcionalidades globais do sistema, são também definidos 
+requisitos relacionados com as qualidades do sistema, incluindo aspetos como 
+usabilidade, fiabilidade, desempenho e suportabilidade. Estas características são 
+fundamentais para garantir  que a solução desenvolvida seja eficiente, robusta e capaz de 
+evoluir de acordo com futuras necessidades operacionais e tecnológicas.  
+  
+   
+  
+30 
+ 
+ 
+7.2 Requisitos funcionais de todo o sistema  
+ 
+2.1. Integração com a Plataforma de Gestão de 
+transportes públicos - Desafio 3.1  
+ 
+# Características  Descrição  
+3 Modelo de dados  Criação de entidades como linhas, 
+itinerários, paragens, horários e 
+operadores, conforme o modelo 
+Transmodel.  
+4 Atualização Automática  Atualização automática e periódica da 
+informação na Plataforma de Gestão 
+Urbana.  
+5 Visualização da Rede  Visualização da rede de transportes em 
+mapas interativos e calendários 
+operacionais.  
+6 Exportação de Dados  Exportação de dados e disponibilização 
+de indicadores de cobertura, frequência 
+e desempenho da operação.  
+7 Analíticas  Criação de analíticas e relatórios com 
+base nos dados integrados, adaptados 
+às necessidades dos TUB.  
+10 Cruzamento de dados  Possibilidade de cruzamento com dados 
+de tráfego e mobilidade real.  
+ 
+  
+   
+  
+31 
+ 
+ 
+2.2. Integração com Plataforma de Bilhética - Desafio 3.3  
+ 
+# Características  Descrição  
+1 Ingestão de dados de 
+validação  A PGU deverá integrar dados de picagens 
+da bilhética, incluindo timestamp, ID da 
+linha, tipo de título e, sempre que 
+possível, local da validação.  
+2 Categorização por perfil de 
+utilizador  Os dados deverão ser classificados por 
+tipo de título (ex.: estudante, sénior, 
+assinatura mensal, avulso), garantindo 
+anonimização conforme RGPD.  
+3 Dashboards de procura  A PGU deverá apresentar dashboards 
+com volume de validações por hora, 
+linha, zona ou tipo de utilizador.  
+4 Correlacionamento com 
+dados operacionais  Os dados da bilhética deverão ser 
+cruzados com os dados do vertical de 
+transportes públicos (GTFS/GTFS -RT) e 
+da frota (SAE) para análise de procura vs 
+oferta.  
+6 Alertas e exceções  A plataforma deverá identificar 
+validações inválidas, tentativas de uso 
+indevido, duplicações ou cartões 
+expirados.  
+7 Histórico de utilização  A PGU deverá manter dados históricos 
+para análise temporal da procura por 
+perfil, linha e dia da semana.  
+ 
+  
+   
+  
+32 
+ 
+ 
+2.3. Integração com Contagem de Passageiros a Bordo – 
+Desafio  
+ 
+# Características  Descrição  
+1 Ingestão de contagens por 
+viagem  A PGU deverá integrar o número de 
+entradas e saídas de passageiros por 
+veículo, viagem, paragem e horário.  
+2 Visualização da ocupação 
+em tempo real  A plataforma deverá permitir visualizar a 
+ocupação atual estimada dos veículos em 
+operação, com atualização contínua.  
+3 Correlação com outros 
+verticais  Os dados deverão ser cruzados com os 
+verticais da bilhética, transportes públicos 
+e material circulante para validação de 
+procura vs planeamento.  
+4 Dashboards  analíticos  A PGU deverá apresentar dashboards  com 
+indicadores como taxa de ocupação 
+média, volume de passageiros por linha e 
+hora, lotação crítica.  
+5 Alertas e thresholds  A PGU deverá suportar alertas com base 
+em thresholds  definidos (ex.: ocupação 
+>90%, variações anómalas, ausência de 
+leituras).  
+6 Histórico e análise temporal  A solução deverá guardar dados para 
+análise retrospetiva por dia, semana ou 
+mês, com granularidade configurável.  
+ 
+  
+   
+  
+33 
+ 
+ 
+7.3 System Qualities (FURPS+)  
+ 
+7.3.1 Usability  
+A plataforma deve garantir o acesso rápido à informação considerada relevante.  
+A visualização da rede de transportes deve ser feita com recurso a mapas 
+interativos e calendários operacionais . 
+Será fornecido feedback imediato ao utilizador após cada ação.   
+A interface deve disponibilizar dashboards  que apresentem o volume de 
+validações (por hora, linha, zona ou tipo de utilizador). Deve também incluir dashboards  
+com indicadores de taxa de ocupação média, volume de passageiros e lotação crítica.  
+O sistema será acedido principalmente através de computadores ou estações de 
+trabalho.  
+Devem ser considerados princípios fundamentais de acessibilidade, assegurando 
+que a interface seja facilmente utilizável por pessoas com diferentes níveis de literacia e 
+experiência tecnológica.  
+ 
+                   
+  
+   
+  
+34 
+ 
+ 
+7.3.2 Reliability  
+ 
+            O sistema deverá ser executado num ambiente Cloud de forma a garantir elevada   
+disponibilidade, escalabilidade e tolerância a falhas. A utilização de infraestrutura cloud 
+permite assegurar maior estabilidade do serviço e facilitar a recuperação do sistema  em 
+caso de falhas.  
+             A plataforma deverá suportar a emissão de alertas automáticos baseados em 
+thresholds  predefinidos. O sistema deve também ser fiável na identificação de exceções, 
+como validações inválidas, uso indevido, duplicações ou cartões expirados.  
+             O sistema deverá cumprir os requisitos do RGPD (Regulamento Geral de 
+Proteção de Dados), garantindo a anonimização adequada dos dados sempre que 
+aplicável e a proteção das informações associadas aos utilizadores.  
+              A comunicação entre os diferentes sistemas integrados deverá ser realizada 
+através de protocolos seguros e encriptados, como HTTPS/TLS, garantindo a fiabilidade 
+e proteção das trocas de informação.  
+               A plataforma deverá assegurar a atualização automática e periódica da 
+informação proveniente das diferentes fontes de dados. A estimativa de ocupação atual 
+dos veículos em operação deverá ser atualizada continuamente, garantindo que os dados  
+apresentados refletem o estado real do sistema.  
+ 
+  
+   
+  
+35 
+ 
+ 
+7.3.3 Performance  
+ 
+Os requisitos de desempenho definem as características necessárias para garantir 
+uma operação eficiente do sistema na integração e análise de dados provenientes dos 
+sistemas de gestão de transportes públicos, bilhética e contagem de passageiros.  
+ 
+Tempos de resposta:  O sistema deve apresentar tempos de resposta reduzidos 
+na visualização e consulta de dados, permitindo aos utilizadores aceder rapidamente à 
+informação operacional e estatística.  
+Taxa de transferência:  O sistema deve ser capaz de processar e atualizar 
+periodicamente grandes volumes de dados provenientes dos diferentes sistemas (gestão 
+operacional, bilhética e contagem de passageiros), garantindo a disponibilidade e 
+atualidade da informação.  
+Capacidade:  A plataforma deve suportar o armazenamento e processamento de 
+dados relativos a toda a rede de transportes públicos, incluindo informação sobre 
+operações, validações de bilhetes e fluxos de passageiros.  
+Disponibilidade:  O sistema deve assegurar um elevado nível de disponibilidade 
+para permitir a monitorização contínua do desempenho do transporte público e da 
+procura por parte dos passageiros.  
+  
+   
+  
+36 
+ 
+ 
+7.3.4 Sup ortabilidade  
+ 
+A suportabilidade define os requisitos que garantem a manutenção, evolução e 
+adaptação do sistema ao longo do tempo.  
+ 
+Escalabilidade:  O sistema deve ser escalável, permitindo acomodar o aumento 
+do volume de dados provenientes dos sistemas de gestão de transportes, bilhética e 
+contagem de passageiros, bem como um possível aumento do número de utilizadores.  
+Compatibilidade:  A solução deve garantir compatibilidade com os diferentes 
+sistemas existentes na infraestrutura tecnológica da organização, permitindo a integração 
+com plataformas de gestão operacional, sistemas de bilhética e dispositivos de contagem 
+de passageiros.  
+Adaptabilidade e atualizações : O sistema deve permitir atualizações e 
+adaptações de forma simples, possibilitando a integração de novas fontes de dados, 
+novas funcionalidades analíticas ou alterações tecnológicas futuras.  
+Instalação e manutenção:  A instalação do sistema deve ser simples e 
+documentada, devendo existir mecanismos que facilitem a manutenção, monitorização 
+e resolução de eventuais problemas técnicos.  
+ 
+  
+   
+  
+37 
+ 
+ 
+7.4 Interfaces  do Sistema  
+ 
+A plataforma de Gestão Urbana (PGU) integra -se e comunica primariamente 
+com a Plataforma de Gestão de Transportes Públicos, a Plataforma de Bilhética e os 
+sistemas de Contagem de Passageiros a Bordo . 
+Estas interfaces são fundamentais para garantir a integração e troca de 
+informação entre os diferentes sistemas, assegurando que os dados operacionais são 
+recolhidos, processados e apresentados de forma eficiente . 
+ 
+7.4.1 Interfaces  do Utilizador  
+ 
+A interface de utilizador do sistema deverá permitir o acesso e visualização da 
+informação relevante de forma clara, intuitiva e organizada.  
+O acesso ao sistema será feito maioritariamente através de computadores ou 
+estações de trabalho, podendo existir acesso limitado através de dispositivos móveis 
+para consultas rápidas de informação.  
+ 
+  
+   
+  
+38 
+ 
+ 
+7.4.1.1 Aparência de Sensação  
+ 
+O sistema deve oferecer uma interface simples e intuitiva para os utilizadores.  
+A acessibilidade é um princípio fundamental, garantindo que a plataforma seja 
+facilmente utilizável por pessoas com diferentes níveis de literacia e experiência 
+tecnológica.  
+Devem ser privilegiados elementos gráficos como dashboards, gráficos, tabelas e 
+mapas interativos que permitam aos utilizadores compreender rapidamente o estado da 
+rede de transportes.  
+ 
+7.4.1.2  Requisitos de Layout e Navegação  
+ 
+A interface deverá estar organizada em diferentes áreas principais que permitam 
+uma navegação clara entre as funcionalidades do sistema.  
+Entre as principais secções da interface incluem -se: 
+• Dashboard principal com indicadores de desempenho da rede de transportes;  
+• Visualização da rede de transportes em mapa;  
+• Análise de dados de bilhética;  
+• Monitorização da ocupação dos veículos.  
+A navegação deverá ser realizada através de um menu principal que permita o 
+acesso rápido às diferentes funcionalidades da plataforma.  
+O sistema deverá permitir também a escolha de dados por linha, período 
+temporal, zona geográfica ou tipo de utilizador.  
+ 
+  
+   
+  
+39 
+ 
+ 
+7.4.1.3 Consistência  
+ 
+A plataforma deve garantir consistência ao utilizar modelos de dados 
+uniformizados para representar linhas, itinerários, paragens e operadores ao longo de 
+toda a interface . Também os alertas visuais como por exemplo, lotação superior a 90% 
+ou ausência de leituras e as sinalizações de exceções da bilhética, tais como, validações 
+inválidas e cartões expirados, devem seguir padrões consistentes em todas as áreas do 
+sistema.  
+Esta consistência permitirá que os utilizadores compreendam mais rapidamente 
+o funcionamento do sistema e a facilidade com que o utilizam.  
+ 
+7.4.1.4. Requisitos de personalização e customização do utilizador  
+ 
+O sistema poderá permitir algum nível de personalização da informação 
+apresentada ao utilizador.  
+Os utilizadores poderão selecionar ou configurar os indicadores e dashboards que 
+pretendem visualizar com maior frequência.  
+A interface poderá também adaptar os conteúdos apresentados de acordo com 
+o perfil do utilizador, garantindo que cada utilizador tem acesso apenas à informação 
+relevante para as suas funções.  
+ 
+ 
+  
+   
+  
+40 
+ 
+ 
+7.4.2 Interfaces com Sistemas ou Dispositivos Externos  
+ 
+O sistema deverá estabelecer interfaces com diferentes sistemas externos 
+responsáveis pela recolha e gestão de dados relacionados com a operação do transporte 
+público, bilhética e contagem de passageiros. Estas interfaces permitirão a integração e 
+centrali zação da informação necessária para análise e monitorização do funcionamento 
+da rede de transportes.  
+ 
+7.4.2.1 Interfaces  de software  
+ 
+O sistema irá interagir com diversos sistemas de software existentes na 
+infraestrutura da organização, nomeadamente:  
+• Sistema de gestão de transportes públicos : responsável pela gestão 
+operacional da rede, incluindo informação sobre rotas, horários, veículos e 
+operação do serviço.  
+• Sistema de bilhética : que fornece dados sobre validações de títulos de 
+transporte, tipos de bilhetes utilizados e padrões de utilização por parte dos 
+passageiros.  
+• Sistema de contagem de passageiros : responsável pela recolha de dados 
+relativos ao número de passageiros que entram e saem dos veículos em 
+diferentes paragens.  
+• Base de dados central : onde serão armazenados e organizados os dados 
+integrados provenientes dos diferentes sistemas para posterior análise e 
+visualização.  
+A troca de dados entre sistemas poderá ser realizada através de APIs, serviços 
+web ou mecanismos de exportação de dados, utilizando formatos estruturados como 
+JSON ou CSV .  
+  
+   
+  
+41 
+ 
+ 
+7.4.2.2 Interfaces  de hardware  
+ 
+O sistema deverá suportar a integração com diferentes dispositivos de hardware 
+utilizados na recolha de dados no sistema de transportes públicos, nomeadamente:  
+• Validadores de bilhetes:  instalados nos veículos ou nas infraestruturas de 
+transporte, responsáveis pelo registo das validações de títulos de transporte.  
+• Sensores ou câmaras de contagem de passageiros : utilizados para recolher 
+informação sobre o fluxo de passageiros que entram e saem dos veículos.  
+• Servidores ou infraestrutura cloud : responsáveis pelo armazenamento e 
+processamento dos dados recolhidos.  
+Estes dispositivos deverão permitir a transmissão de dados para os sistemas de 
+software que posteriormente serão integrados na plataforma.  
+ 
+7.4.2.3 Interfaces  de comunicação  
+ 
+O sistema deverá utilizar infraestruturas de comunicação que permitam a 
+transmissão e sincronização de dados entre os diferentes sistemas e dispositivos.  
+• Rede de dados / Internet : utilizada para comunicação entre os sistemas 
+operacionais, sistemas de bilhética, sistemas de contagem de passageiros e a 
+plataforma de integração de dados.  
+• Serviços web e APIs : utilizados para permitir a troca estruturada de dados 
+entre os diferentes sistemas.  
+• Infraestruturas de rede internas da organização:  responsáveis por garantir a 
+comunicação segura entre os diferentes componentes do sistema.  
+Estas interfaces de comunicação deverão garantir fiabilidade, segurança e 
+integridade na transmissão dos dados.  
+ 
+   
+  
+42 
+ 
+ 
+7.6 Regras de negócio  
+ 
+7.6.1. Regras de validação de dados  
+ 
+Regra Validação de dados #1:  Se os dados recebidos estiverem incompletos 
+devem ser rejeitados.  
+Regra Formato dos dados #2 : Os dados recebidos devem respeitar o formato 
+previamente definido, caso contrário devem ser rejeitados.  
+ 
+7.6.2 Regras de processamento de dados  
+ 
+Regra Atualização de dados # 3: Dados em tempo real devem ser atualizados 
+periodicamente.  
+Regra Registo de Validações # 4: Se um utilizador validar um título de transporte, 
+então o sistema deve gerar um registo correspondente a esta utilização com data, hora, 
+linha e veículo.  
+ 
+7.6.3 Regras de controlo de acesso  
+Regra Acesso a dados # 5:  Apenas utilizadores devidamente autenticados podem 
+aceder às bases de dados / dashboards, etc...  
+Regra Acesso autenticado # 6: Se um utilizador não estiver devidamente 
+autenticado, então o seu acesso a funcionalidades deve ser bloqueado.  
+Regra Acesso a dados sensíveis # 7: Se um utilizador não tiver permissões 
+necessárias, então o sistema deve impedir o acesso a dados sensíveis.  
+   
+  
+43 
+ 
+ 
+7.6.4 Regras de monitorização de passageiros  
+ 
+Regra Alerta de sobrelotação # 8: Se o número de passageiros num ve ículo  
+ultrapassar o limite definid o, um alerta deve ser emitido pelo sistema.  
+ 
+7.6.5 Regras de bilhética  
+ 
+Regra Validação de título # 9: Se um título de transportes estiver expirado ou 
+inválido, deve ser alertado pelo sistema e impossibilitado de usufruir dos serviços.  
+ 
+7.6.6 Regras de proteção de dados  
+ 
+Regra Anonimização de dados # 10: Se os dados de bilhética incluírem 
+informação pessoal, então essa informação deve ser anonimizada antes de ser 
+processada pelo sistema.  
+ 
+ 
+ 
+  
+   
+  
+44 
+ 
+ 
+8. Processo Definido pelo Projeto   
+ 
+       8.1 Introdução  
+ 
+         Este guia define como o Grupo 11 vai aplicar o processo OpenUP no projeto dos 
+TUB. O nosso objetivo é garantir que o desenvolvimento, especialmente nas áreas de 
+Bilhética e GTFS, seja organizado e que todos os membros da equipa sigam as mesmas 
+regras e nor mas técnicas durante o Momento 2.  
+ 
+1.1 Finalidade  
+ 
+         O objetivo deste documento é orientar a equipa no desenvolvimento da solução 
+para os BRT da TUB. Ele serve para garantir que todos sabemos o que produzir, como 
+rever o trabalho dos colegas e como cumprir os requisitos técnicos de integração de 
+dados e bilh ética definidos para o Momento 2.  
+ 
+   
+  
+45 
+ 
+ 
+ 
+1.2 Âmbito  
+ 
+Este documento aplica -se exclusivamente ao trabalho realizado durante o Momento 2 
+do projeto para os TUB, o seu âmbito abrange a definição e a revisão de todos os 
+artefactos técnicos e de gestão planeados para esta iteração, nomeadamente o 
+Architecture Notebook , o Use-Case Model , o Glossary  e os Test Cases .  
+ 
+Assim o objetivo é garantir que a especificação da solução respeita os requisitos de 
+integração e as normas de interoperabilidade estabelecidas no Momento 1.  
+ 
+1.3 Definições, Acrónimos e Abreviaturas  
+ 
+Para garantir a compreensão correta deste documento e a consistência nos Test 
+Cases, são utilizadas as seguintes definições e siglas:  
+ 
+- AMA:  Agência para a Modernização Administrativa; entidade que define os 
+padrões de interoperabilidade em Portugal.  
+ 
+- API: Application Programming Interface; interface que permite a comunicação 
+entre diferentes componentes da plataforma.  
+ 
+- BRT:  Bus Rapid Transit; sistema de transporte de alta capacidade que é o foco 
+central deste projeto de mobilidade.  
+ 
+- ENTI: Estratégi a Nacional de Territórios Inteligentes; conjunto de diretrizes que 
+orientam a arquitetura desta solução.  
+ 
+ 
+   
+  
+46 
+ 
+ 
+ 
+- GTFS: General Transit Feed Specification; formato padrão para horários e rotas  
+de transportes públicos utilizado na integração com os TUB.  
+ 
+- NGSI -LD: Protocolo baseado em JSON -LD para a gestão e troca de informações 
+de contexto em tempo real.  
+ 
+- OpenUP:  Open Unified Process; o processo ágil e enxuto utilizado para organizar 
+o trabalho da equipa.  
+ 
+- RGPD:  Regulamento Geral de Proteção de Dados; norma europeia que deve ser 
+obrigatoriamente cumprida na gestão de dados de passageiros.  
+ 
+- Smart Data Models:  Modelos de dados abertos e normalizados que garantem que 
+a nossa plataforma conseg ue "falar" com outros sistemas urbanos.  
+ 
+- TUB:  Transportes Urbanos de Braga; o cliente e entidade gestora da mobilidade 
+em Braga.  
+ 
+ 
+ 
+  
+   
+  
+47 
+ 
+ 
+1.4 Referências  
+ 
+Neste projeto, utilizamos um conjunto de fontes normativas e metodológicas que 
+sustentam todas as nossas decisões técnicas e garantem a conformidade da solução:  
+ 
+- Open Unified Process (OpenUP):  Adotamos esta metodologia como base para a 
+gestão ágil e iterativa de todas as fases do nosso trabalho.  
+ 
+- Normas de Interoperabilidade da AMA: Seguimos os padrões da Agência para a 
+Modernização Administrativa para garantir a integração correta com sistemas públicos.  
+ 
+- General Transit Feed Specific ation (GTFS):  Utilizámos este formato padrão para a 
+estruturação e integração de dados de horários e rotas dos TUB.  
+ 
+- Protocolo NGSI -LD: Baseámos a nossa gestão de informações de contexto e troca de 
+dados em tempo real nesta especificação técnica.  
+ 
+- Regulamento Geral de Proteção de Dados (RGPD):  Aplicámos esta norma europeia 
+em todos os processos de gestão e anonimização de dados de passageiros.  
+ 
+- Smart Data Models:  Recorremos a estes modelos de dados abertos para assegurar 
+que a nossa plataforma consegu e comunicar com outros sistemas urbanos.  
+  
+   
+  
+48 
+ 
+ 
+1.5 Visão Geral  
+ 
+Este documento está organizado em seis partes principais para facilitar a consulta:  
+ 
+- Introdução:  Explica o propósito e o que o documento cobre.  
+ 
+- Ciclo de Vida:  Descreve as fases do projeto e os momentos de entrega.  
+ 
+- Workflow:  Detalha como as tarefas são realizadas em cada fase.  
+ 
+- Work Products:  Lista os documentos e resultados que a equipa tem de entregar.  
+ 
+- Reports:  Identifica os relatórios de progresso e qualidade  
+ 
+- Roles:  Define quem é responsável por cada função no grupo.  
+ 
+ 
+ 
+ 
+  
+   
+  
+49 
+ 
+ 
+8.2 Visão geral do caso de desenvolvimento  
+ 
+2.1 Modelo Do Ciclo de Vida 
+ 
+ 
+ 
+               O projeto segue o ciclo de vida iterativo do OpenUP, organizado em quatro 
+fases que garantem a entrega progressiva da solução para os TUB:  
+ 
+  
+
+   
+  
+50 
+ 
+ 
+- Inception ( Iniciação ): Fase focada no planeamento, definição do âmbito e 
+identificação dos riscos iniciais (Concluída no Momento 1).  
+ 
+- Elaboration ( Elaboração ): Fase onde o foco é detalhar os requisitos de Bilhética e 
+GTFS, definir a arquitetura técnica e mitigar os riscos principais.  
+ 
+- Construction ( Construção ): Fase dedicada ao desenvolvimento completo das 
+funcionalidades e à integração dos sistemas em ambiente de contentores.  
+ 
+- Transition ( Transição ): Fase final para testes com utilizadores, ajustes de desempenho 
+e entrega da plataforma pronta para produção.  
+ 
+2.2 Exemplos de Planos  de Iteração  
+ 
+          Os planos de iteração do Grupo 11 definem a organização do trabalho em ciclos 
+curtos e geráveis . Em cada fase do projeto, estas iterações são ajustadas para focar nos 
+artefactos e objetivos mais importantes para o progresso da plataforma.   
+   
+  
+51 
+ 
+ 
+2.2.1 Fase de Iniciação  
+ 
+Nesta fase, as iterações focaram -se na definição do problema e viabilidade.  
+ 
+- Atividades principais:  Levantamento de requisitos, análise do caderno de encargos da 
+TUB e planeamento inicial.  
+ 
+- Marcos: Aprovação da Visão e da Lista de Riscos.  
+ 
+ 
+2.2.2 Fase de eEaboração  
+ 
+As iterações desta fase focam -se na arquitetura.  
+ 
+- Atividades principais:  Modelação de Use Cases, desenho da arquitetura técnica 
+(Architecture Notebook) e criação dos Test Cases.  
+ 
+- Marcos:  Arquitetura validada e preparada para o desenvolvimento.  
+ 
+2.2.3 Fase de Construção  
+ 
+As iterações serão focadas na implementação do código.  
+ 
+- Atividades principais:  Desenvolvimento de componentes, integração de APIs 
+(GTFS/Bilhética) e execução de testes de programador.  
+ 
+- Marcos:  Versões funcionais (Builds) do protótipo.  
+ 
+   
+  
+52 
+ 
+ 
+2.2.4 Fase de Transição  
+ 
+As iterações finais focam -se no fecho e entrega.  
+ 
+- Atividades principais:  Correção de bugs, testes de aceitação final e escrita de 
+manuais.  
+ 
+- Marcos: Entrega da solução final pronta a usar.  
+ 
+8.3 Fluxo de Trabalho  
+ 
+O fluxo de trabalho  do Grupo 11 descreve a sequência de atividades e a colaboração 
+entre os diferentes papéis (Analistas, Programadores e Testers) para produzir os 
+artefactos necessários. Este fluxo de trabalho é adaptado em cada fase para garantir 
+que as dependências entre tarefas são respeitadas e que a qualidade da plataforma 
+TUB é validada através de revisões constantes.  
+ 
+3.1. Fase de Iniciação  
+ 
+Esta fase, que concluímos no Momento 1, foi onde focamos o nosso trabalho no 
+planeamento, definição do âmbito e identificação dos riscos iniciais.  
+ 
+3.1.1. Notas Sobre o Fluxo de Trabalho da Fase de Iniciação  
+ 
+O nosso fluxo de trabalho centrou -se no levantamento de requisitos e na análise do 
+caderno de encargos da TUB, tendo como marcos principais a aprovação da Visão e 
+da Lista de Riscos.  
+ 
+ 
+   
+  
+53 
+ 
+ 
+3.2. Fase de Elaboração  
+Na fase de Elaboração, que corresponde ao nosso foco atual no Momento 2, estamos a 
+detalhar os requisitos de Bilhética e GTFS e a definir a arquitetura técnica.  
+ 
+3.2.1 Notas Sobre o Fluxo de Trabalho da Fase de Elaboração  
+ 
+As nossas iterações nesta fase focam -se na modelação de Use Cases, no desenho da 
+arquitetura através do Architecture Notebook  e na criação dos Test Cases  para validar a 
+solução.  
+ 
+3.3. Fase de Construção  
+ 
+Na fase de Construção, dedicaremos o nosso esforço ao desenvolvimento completo 
+das funcionalidades e à integração de sistemas.  
+ 
+3.3.1. Notas Sobre o Fluxo de Trabalho da Fase de Construção  
+Organizaremos o trabalho em ciclos de desenvolvimento de componentes e integração 
+de APIs, garantindo a qualidade através de testes de programador em ambiente de 
+contentores.  
+ 
+3.4. Fase de Transição  
+ 
+Na fase final de Transição, focaremos o nosso trabalho no fecho do projeto e na 
+entrega da plataforma.  
+ 
+ 
+  
+   
+  
+54 
+ 
+ 
+3.4.1. Notas Sobre o Fluxo de Trabalho da Fase de Transição  
+ 
+As nossas atividades finais incluirão a correção de bugs, a realização de testes de 
+aceitação final e a escrita de manuais de suporte.  
+8.4 Produtos de Trabalho  
+ 
+Esta secção identifica os artefactos produzidos, os seus responsáveis e os revisores, 
+utilizando uma matriz de responsabilidades (RACI) simplificada para o Grupo 11.  
+ 
+ 
+ 
+8.5 Relatório  
+ 
+Esta secção lista os relatórios utilizados para monitorizar o progresso, a qualidade e a 
+conformidade técnica do projeto TUB ao longo das iterações.  
+ 
+ 
+
+   
+  
+55 
+ 
+ 
+8.6 Pape ís  
+ 
+Esta secção descreve a adaptação dos papéis do OpenUP à estrutura do Grupo 11, 
+garantindo que todas as responsabilidades críticas de gestão, análise, 
+desenvolvimento e teste estão cobertas.  
+ 
+ 
+ 
+ 
+  
+
+   
+  
+56 
+ 
+ 
+8.7 Orientações e Procedimentos Específicos do Projeto  
+ 
+ Neste projeto, adotamos diretrizes específicas que complementam o nosso 
+processo padrão e garantem a qualidade da solução. A nossa Project Manager coordena 
+o planeamento e a mitigação de riscos, utilizando ferramentas de IA Generativa para 
+apoiar a estrutu ração dos nossos relatórios. No que toca ao design técnico, os nossos 
+Arquitetos garantem que a estrutura respeita a Estratégia Nacional de Territórios 
+Inteligentes (ENTI) e o protocolo NGSI -LD. 
+Para o desenvolvimento, estabelecemos que todo o código deve ser gerido em 
+ambiente de contentores Docker, assegurando a portabilidade entre ambientes. A 
+validação da qualidade é feita pelos nossos Testers através do registo formal de Review 
+Records . Além disso, garantimos que todos os processos de dados cumprem 
+rigorosamente o RGPD e as normas de segurança NIS2, assegurando a privacidade nas 
+validações de bilhética.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+9. Ferramentas  (falta texto a introduzir a tabela)  
+ 
+   
+  
+57 
+ 
+ 
+ 
+Finalidade  Ferramentas  Funcionalidades  
+Gestão do Projeto  ProjectLibre  
+Excel  
+ • Compatibility with 
+Microsoft Project  
+• Gantt Chart  
+• Network Diagram  
+• WBS/RBS charts  
+• Earned Value Costing  
+• Resource Histograms  
+• estabilidade  
+Repositório de 
+Software  GitHub  
+Discord  • Plataforma de 
+hospedagem de código -
+fonte e arquivos com 
+controle de versão usando 
+o Git  
+ 
+IDE VSCode  
+NETBeans  • IDE Java  
+Modelação UML  Visual Paradigm  • Ambiente integrado de 
+modelação  
+Gerador de 
+Aplicações  Jhipster  • Gerador rápido de 
+aplicações  
+• Suporte de frameworks e 
+BD actuais (e.g. Angular, 
+React, Spring, Spring Boot, 
+MySQL, Neo4J, 
+MongoDB, …)  
+ 
+   
+  
+58 
+ 
+Database  Docker Desktop  • BD Modelo Relacional  
+ 
+Comunicação  Slack  
+Whatsapp  
+Discord  • Plataformas de 
+comunicação, partilha de 
+ficheiros, reuniões  
+ 
+ 
+  
+   
+  
+59 
+ 
+ 
+10. Glossário  
+ 
+A.  
+- AMA: Agência para a Modernização Administrativa; entidade que define os padrões 
+de interoperabilidade em Portugal.  
+- API: Application Programming Interface ; interface que permite a comunicação entre 
+diferentes componentes da plataforma.  
+- Architecture Notebook:  Documento que descreve a estrutura técnica e a arquitetura 
+do sistema.  
+ 
+B.  
+- BRT:  Bus Rapid Transit ; sistema de transporte de alta capacidade que é o foco central 
+deste projeto de mobilidade.  
+- Build:  Versão funcional do software produzida durante o desenvolvimento.  
+ 
+D. 
+- Docker:  Ferramenta de criação de contentores que permite que o código funcione de 
+forma igual em diferentes ambientes.  
+ 
+E.  
+- ENTI:  Estratégia Nacional de Territórios Inteligentes; diretrizes que orientam a 
+arquitetura da solução.  
+ 
+  
+   
+  
+60 
+ 
+ 
+ 
+G. 
+- GTFS:  General Transit Feed Specification ; formato padrão para horários e rotas de 
+transportes públicos utilizado na integração com os TUB.  
+ 
+N.  
+- NGSI -LD: Protocolo baseado em JSON -LD para a gestão e troca de informações de 
+contexto em tempo real.  
+ 
+O. 
+- OpenUP:  Open Unified Process ; processo ágil e enxuto utilizado para organizar o 
+trabalho da equipa.  
+ 
+R. 
+- RGPD:  Regulamento Geral de Proteção de Dados; norma europeia obrigatória para a 
+gestão e privacidade de dados de passageiros.  
+S. 
+- Smart Data Models:  Modelos de dados abertos e normalizados que garantem a 
+comunicação com outros sistemas urbanos.  
+T.  
+- TUB:  Transportes Urbanos de Braga; o cliente e entidade gestora da mobilidade em 
+Braga.  
+ 
+ 
+ 
+ 
+   
+  
+61 
+ 
+ 
+11. Modelos de Caso de Uso  
+11.1 Plataforma de Integração e Análise de Dados de Mobilidade  
+ 
+ 
+  
+
+   
+  
+62 
+ 
+ 
+Nome:  Plataforma de Integração e Análises  de Dados de Mobilidade  
+Descrição:  
+Atores: Administrador do Sistema,  Gestor Operacional, Analista de Mobilidade, 
+Técnico da TUB,  Passageiro, Sistema PGU, Plataforma Bilhética  TUB, Sistema de 
+Transportes Públicos , Sistema de Leitura de QRCOde.  
+Pré-condições:  
+• Os sistemas externos (PGU, GTFS, SAE) devem estar ativos e a 
+transmitir dados via API ou ficheiros.  
+• O utilizador deve estar registado na base de dados de administração da 
+plataforma.  
+• As chaves de encriptação/salting para anonimização devem estar 
+carregadas no servidor de forma segura.  
+ 
+Pós-condições:  
+• Os dados brutos são processados, classificados por perfil (estudante, 
+sénior, etc.) e anonimizados.  
+• Relatórios de ocupação e performance da frota são gerados e 
+disponibilizados nos dashboards.  
+• Logs de auditoria de acesso são registados para segurança.  
+  
+   
+  
+63 
+ 
+ 
+Fluxo de eventos:  
+• Autenticação:  O utilizador acede à plataforma e realiza o login (Caso de 
+Uso 1).  
+• Recolha de Dados:  A plataforma importa dados de bilhética e sincroniza 
+com os feeds GTFS/SAE do Sistema de Transportes Públicos.  
+• Processamento:  O sistema PGU valida os títulos e identifica exceções 
+(expirados, duplicados ou uso indevido).  
+• Monitorização:  O Gestor Operacional visualiza a operação dos 
+transportes e a contagem de passageiros a bordo em tempo real (Casos 
+de Uso 2 e 4).  
+• Análise:  O Analista de Mobilidade cruza os dados de validação com a 
+oferta teórica para otimizar rotas e horários (Caso de Uso 3).  
+• Interação do Passageiro:  O passageiro utiliza o Sistema de Leitura de 
+QRCode, alimentando os dados de contagem em tempo real.  
+ 
+Requisitos especiais:  
+• Segurança:  Todos os identificadores de passageiro devem ser anonimizados via 
+SHA -256 antes da persistência (RGPD).  
+• Performance:  A sincronização de dados RT (Real -Time) deve ter uma latência 
+máxima de 30 segundos.  
+• Disponibilidade:  A plataforma deve garantir 99.9% de uptime para 
+monitorização crítica da frota.  
+ 
+ 
+  
+   
+  
+64 
+ 
+ 
+11.2 Autenticar Utilizador  
+ 
+Nome: Autenticar Utilizador  
+Descrição:  
+Atores: Administrador do Sistema, Gestor Operacio nal, Analista de Mobilidade 
+e Técnico  da TUB . 
+Pré-condições:  
+Pós-condições:  
+Fluxo de eventos:  
+Requisitos especiais:  
+ 
+  
+   
+  
+65 
+ 
+ 
+11.3 Analisar Dados de Bilhética  
+ 
+3.1 Integração  à Plataforma de Bilhética  
+ 
+Nome: Integração com Plataforma Bilhética  
+Descrição : Este caso de uso descreve os processos de ingestão, tratamento e 
+visualização de dados de validação de títulos de transporte provenientes dos TUB, 
+permitindo o cruzamento da procura real com a oferta planeada.  
+Atores:  Plataforma Bilhética TUB, Sistema de Transportes Públicos e Operador 
+PGU  
+Pré-condições:  
+• Utilizador registado e log -in efetuado  
+Pós-condições:  
+• Dados de validação armazenados na base de dados histórica  
+Fluxo de eventos:  
+1. 
+A platafomr  
+ 
+  
+   
+  
+66 
+ 
+ 
+3.2 Classificar validações por perfil de utilizador  
+ 
+Nome: Classificar validações por perfil de utilizador  
+Descrição:  
+Atores:  
+Pré-condições:  
+ 
+Pós-condições:  
+ 
+Fluxo de eventos:  
+ 
+ 
+ 
+   
+  
+67 
+ 
+ 
+3.3 Ingerir dados de validação  
+ 
+Nome:  Ingerir dados de validação  
+Descrição:  O sistema recebe e processa dados de validação de títulos de 
+transporte provenientes da plataforma de bilhética.  
+Atores:  Plataforma Bilhética TUB, Gestor Operacional  
+Pré-condições:  
+• Plataforma de Bilhética operacional  
+• PGU com acesso à API de integração da plataforma de bilhética  
+Pós-condições:  
+• Dados de validação armazenados na base de dados da PGU  
+• Dados disponíveis para processamento e análise   
+
+   
+  
+68 
+ 
+ 
+Fluxo de eventos:  
+1. A plataforma de bilhética envia dados de validação para a PGU  
+2. A PGU recebe os dados através de uma API REST  
+3. O sistema valida o formato dos dados recebidos (JSON ou CSV)  
+4. O sistema regista informações como timestamp , linha e tipo de bilhete  
+5. Os dados são armazenados na base de dados da PGU  
+ 
+  
+   
+  
+69 
+ 
+ 
+3.4 Detetar validações inválidas ou exceções  
+ 
+Nome:  Detetar validações inválidas ou exceções  
+Descrição:  O sistema identifica padrões anómalos ou situações excecionais e 
+gera alertas para os operadores.  
+Atores:  Plataforma Bilhética TUB, Sistema de Transportes Públicos  
+Pré-condições:  
+• O sistema possui dados recentes de validação de bilhetes/cartões  
+Pós-condições:  
+• Alertas registados e apresentados ao operador (administrador e 
+motorista?)  
+Fluxo de eventos:  
+1. O sistema analisa os dados de validação  
+2. O sistema identifica as validações inválidas ou exceções  
+3. O sistema emite um alerta  
+
+   
+  
+70 
+ 
+ 
+3.5 Relacionar procura vs oferta de transportes  
+ 
+Nome:  Relacionar procura vs oferta de transportes  
+Descrição:  O sistema relaciona os dados de  
+Atores:  Plataforma  de Bilhética TUB , Gestor Operacional , Analista de 
+Mobilidade  
+Pré-condições:  
+• Dados de validação da bilhética disponíveis na PGU Dados 
+operacionais da rede de transportes integrados no sistema  
+Pós-condições:  
+• São apresentados os resultados da análise entre procura e oferta de 
+transportes  
+  
+
+   
+  
+71 
+ 
+ 
+Fluxo de eventos:  
+1. O gestor acede à funcionalidade de analisar procura vs oferta  
+2. O sistema obtém dados de bilhética e dados operacionais da rede  
+3. O sistema cruza as informações de validação com a localização e 
+horários dos transportes  
+4. O sistema calcula indicadores de procura e ocupação da rede  
+5. Os resultados são apresentados através de gráficos  
+ 
+3.6 Visualizar dashboards de procura  
+ 
+Nome:  Visualizar dashboards de procura  
+Descrição:  Permite analisar dashboards e gráficos que representam a procura 
+do sistema de transportes.  
+Atores:  Gestor Operacional , Analista de Mobilidade  
+  
+
+   
+  
+72 
+ 
+ 
+Pré-condições:  
+• Gestor devidamente autenticado na plataforma PGU  
+• Dados de bilhética disponíveis na base de dados  
+Pós-condições:  
+• Dados apresentados para análise  
+Fluxo de eventos:  
+1. O gestor operacional acede à plataforma PGU  
+2. Seleciona a opção de dashboards de procura  
+3. O sistema processa os dados de validação disponíveis  
+4. São apresentados gráficos e indicadores de utilização  
+ 
+Requisitos especiais:  
+ 
+  
+   
+  
+73 
+ 
+ 
+3.7 Consultar histórico de utilização  
+ 
+Nome: Consultar histórico de utilização  
+Descrição:  Permite consultar dados do histórico de utilização da rede de transportes 
+para análise e planeamento.  
+Atores:  Gestor Operacional  
+Pré-condições:  
+• Existência de dados relativos ao histórico de utilização armazenados na base de 
+dados da PGU  
+•  Gestor operacional devidamente autenticado  
+Pós-condições:  
+• Informação relativa ao histórico de utilização disponibilizada para consulta  
+Fluxo de eventos:  
+1. O gestor operacional acede ao módulo de histórico de utilização  
+2. Seleciona dia/linha/perfil de utilizador  
+3. O sistema consulta os dados armazenados  
+4. O sistema apresenta os gráficos e estatísticas  da procura  
+5. O gestor analisa os dados  
+Requisitos especiais:  
+ 
+
+   
+  
+74 
+ 
+ 
+ 
+ 
+ 
+11.4 Aceder à Contagem de Passageiros a Bordo  
+ 
+4. Mon itorizar  Contagem de Passageiros  a Bordo  
+ 
+ 
+  
+
+   
+  
+75 
+ 
+ 
+U.C.4.1 – Ingerir Contagem de Passageiros  
+ 
+ 
+Descrição:  Este caso de uso permite à plataforma integrar dados provenientes 
+dos sistemas de contagem de passageiros instalados nos veículos ou infraestruturas. Os 
+dados incluem o número de passageiros que entram e saem em cada paragem, viagem, 
+veículo e horário. Est á dividido pelos seguintes sub -casos:  
+ 
+• U.C.4.1.1 Registar Entrada de Passageiro QR Code  
+• U.C.4.1.2 Registar Saída de Passageiro  
+o sensor de contagem  
+o leitura QR na saída  
+ 
+
+   
+  
+76 
+ 
+ 
+U.C.4.1.1 – Registar entrada de passageiro QR Code  
+ 
+Descrição: Este caso de uso permite registar a entrada de um passageiro no 
+veículo através da leitura de um QR Code associado ao utilizador. A leitura do código 
+permite atualizar a contagem de passageiros no sistema.  
+Atores  
+• Passageiro  
+• Sistema de Leitura de QR Code  
+ 
+Pré-condições  
+• O sistema de leitura de QR Code está operacional.  
+• O passageiro possui um QR Code válido.  
+ 
+Fluxo de eventos básico  
+1. O passageiro entra no autocarro.  
+2. O passageiro aproxima o QR Code do leitor.  
+3. O sistema lê o QR Code do utilizador.  
+4. O sistema valida o código.  
+5. O sistema regista a entrada do passageiro no veículo.  
+6. A contagem de passageiros é atualizada na plataforma.  
+Fluxo alternativo  
+QR inválido:  
+1. O sistema não consegue validar o QR Code.  
+2. O sistema apresenta uma mensagem de erro.  
+   
+  
+77 
+ 
+ 
+Pós-condições  
+• A entrada do passageiro é registada.  
+• A ocupação do veículo é atualizada.  
+ 
+U.C.4.1.2 – Registar saída de passageiro  
+ 
+Descrição: Este caso de uso permite registar a saída de um passageiro do 
+veículo, permitindo atualizar a contagem de passageiros a bordo. A saída pode ser 
+registada através da leitura de um QR Code na saída do autocarro ou através de 
+sensores automáticos de contagem de passageiros instalados nas portas do veículo.  
+Atores  
+• Passageiro  
+• Sistema de Leitura de QR Code  
+• Sensor de Contagem  
+Pré-condições  
+• O sistema de contagem de passageiros deve estar operacional.  
+• Os sensores de contagem ou leitores de QR Code devem estar ativos.  
+• O veículo deve estar em operação.  
+Fluxo de eventos básico  
+1. O passageiro dirige -se à porta de saída do autocarro.  
+2. O sistema deteta a saída do passageiro através dos sensores de contagem 
+ou através da leitura do QR Code.  
+3. O sistema regista a saída do passageiro do veículo.  
+4. O sistema atualiza o número de passageiros presentes no veículo.  
+5. Os dados atualizados são enviados para a plataforma para 
+armazenamento e análise.  
+   
+  
+78 
+ 
+ 
+Fluxo de eventos alternativo  
+Falha na deteção do sensor  
+1. O sensor não consegue detetar corretamente a saída do 
+passageiro.  
+2. O sistema tenta processar novamente a leitura.  
+3. Se a leitura continuar indisponível, o sistema regista uma possível 
+inconsistência na contagem.  
+QR Code inválido  
+1. O sistema não consegue validar o QR Code apresentado.  
+2. O sistema apresenta uma mensagem de erro ou ignora a leitura.  
+Pós-condições  
+• A saída do passageiro é registada no sistema.  
+• A contagem de passageiros no veículo é atualizada.  
+• Os dados ficam disponíveis para análise na plataforma.  
+Requisitos especiais  
+• O sistema deve garantir elevada precisão na deteção de saídas de 
+passageiros.  
+• O sistema deve permitir integração com sensores automáticos de 
+contagem de passageiros.  
+• Os dados devem ser atualizados na plataforma em tempo próximo de 
+tempo real.  
+  
+   
+  
+79 
+ 
+ 
+U.C.4.2 – Visualizar ocupação por veículo  em tempo real  
+ 
+ 
+Descrição:  Permite aos utilizadores visualizar a ocupação estimada dos veículos 
+em operação com base nos dados de contagem de passageiros, sendo  subdividido nos 
+seguintes casos de uso:  
+• U.C.4.2.1 Visualizar ocupação por veículo;  
+ 
+•  U.C.4.2.2 Visualizar ocupação por linha;  
+ 
+• U.C.4.2.3 Visualizar ocupação por paragem;  
+  
+
+   
+  
+80 
+ 
+ 
+U.C.4.2.1 – Visualizar ocupação por veículo  
+ 
+Descrição: Permite visualizar a ocupação estimada de um veículo específico 
+com base nos dados de contagem de passageiros.  
+Atores  
+• Gestor Operacional  
+• Analista de Mobilidade  
+Pré-condições  
+• O sistema deve estar a receber dados de contagem de passageiros.  
+• O utilizador deve estar autenticado na plataforma.  
+Fluxo de eventos básico  
+• O utilizador acede ao painel de monitorização da plataforma.  
+• O sistema apresenta a lista de veículos em operação.  
+• O utilizador seleciona um veículo.  
+• O sistema apresenta a ocupação estimada do veículo.  
+Fluxo de eventos alternativo  
+Se não existirem dados para o veículo selecionado:  
+a) O sistema informa que não existem dados disponíveis  
+Pós-condições  
+• A ocupação do veículo é apresentada ao utilizador.  
+Requisitos especiais  
+• A informação deve ser atualizada em tempo quase real.  
+  
+   
+  
+81 
+ 
+ 
+U.C. 4.2.2 – Visualizar ocupação por linha  
+ 
+Descrição: Este caso de uso permite ao utilizador visualizar a ocupação 
+estimada dos veículos que operam numa determinada linha de transporte público. A 
+informação é apresentada com base nos dados de contagem de passageiros recolhidos 
+ao longo das viagens, permitindo  avaliar a procura em cada linha.  
+Atores  
+• Gestor Operacional  
+• Analista de Mobilidade  
+Pré-condições  
+• O sistema de contagem de passageiros deve estar a enviar dados para 
+a plataforma.  
+• Os dados de operação das linhas devem estar disponíveis no sistema.  
+• O utilizador deve estar autenticado na plataforma.  
+Fluxo de eventos básico  
+1. O utilizador acede ao painel de monitorização da plataforma.  
+2. O sistema apresenta as opções de visualização de ocupação.  
+3. O utilizador seleciona a opção “Visualizar ocupação por linha” . 
+4. O sistema apresenta a lista de linhas disponíveis.  
+5. O utilizador seleciona a linha desejada.  
+6. O sistema recolhe os dados de contagem de passageiros associados 
+aos veículos dessa linha.  
+7. O sistema calcula a ocupação estimada.  
+8. O sistema apresenta os resultados através de gráficos ou indicadores 
+visuais.  
+  
+   
+  
+82 
+ 
+ 
+Fluxo de eventos alternativo  
+1. Se não existirem dados de contagem para a linha selecionada:  
+a) O sistema apresenta uma mensagem indicando que não 
+existem dados disponíveis.  
+b) O utilizador pode selecionar outra linha ou cancelar a operação.  
+Pós-condições  
+• A ocupação média ou atual da linha selecionada é apresentada ao 
+utilizador.  
+• O utilizador pode continuar a analisar outras linhas.  
+ 
+Requisitos especiais  
+• A visualização deve permitir atualização frequente dos dados.  
+• O sistema deve apresentar a informação de forma clara através de 
+gráficos ou indicadores visuais.  
+ 
+  
+   
+  
+83 
+ 
+ 
+U.C. 4.2.3 – Visualizar ocupação por paragem  
+Descrição: Este caso de uso permite visualizar o número de passageiros que 
+entram e saem em cada paragem da rede de transporte público, com base nos dados 
+provenientes dos sistemas de contagem de passageiros.  
+Atores  
+• Gestor Operacional  
+• Analista de Mobilidade  
+Pré-condições  
+• Os dados de contagem de passageiros devem estar disponíveis no 
+sistema.  
+• As paragens e respetivas linhas devem estar registadas na plataforma.  
+• O utilizador deve estar autenticado.  
+Fluxo de eventos básico  
+1. O utilizador acede ao painel de monitorização da plataforma.  
+2. O sistema apresenta as opções de visualização de ocupação.  
+3. O utilizador seleciona “Visualizar ocupação por paragem” . 
+4. O sistema apresenta a lista de paragens disponíveis.  
+5. O utilizador seleciona uma paragem.  
+6. O sistema recolhe os dados de entradas e saídas de passageiros nessa 
+paragem.  
+7. O sistema apresenta o número de passageiros e indicadores de procura.  
+ 
+  
+   
+  
+84 
+ 
+ 
+Fluxo de eventos alternativo  
+1. Se não existirem dados de contagem para a paragem selecionada:  
+a) O sistema informa que não existem dados disponíveis.  
+b) O utilizador pode selecionar outra paragem.  
+Pós-condições  
+• O utilizador obtém informação sobre o fluxo de passageiros na paragem 
+selecionada.  
+Requisitos especiais  
+• O sistema deve permitir visualizar os dados de forma gráfica.  
+• A informação deve permitir identificar paragens com maior procura.   
+   
+  
+85 
+ 
+ 
+U.C .4.3 – Correlacionar dados de passageiros com outros sistemas  
+Descrição: Este caso de uso permite cruzar os dados de contagem de passageiros 
+com dados provenientes da bilhética e do sistema de gestão de transportes públicos, 
+permitindo validar a relação entre procura e planeamento do serviço.  
+Atores  
+• Gestor Operacional  
+• Plataforma de Bilhética  TUB  
+• Sistema de Transportes Públicos  
+Pré-condições  
+• Os sistemas de bilhética e gestão de transportes devem estar 
+integrados na plataforma.  
+• Os dados devem estar disponíveis na base de dados.  
+Fluxo de eventos básico  
+1. O utilizador seleciona um período de análise.  
+2. O sistema recolhe dados de contagem de passageiros.  
+3. O sistema recolhe dados de bilhética e operação.  
+4. O sistema apresenta os dados correlacionados.  
+Fluxo de eventos alternativo  
+1. Se algum sistema externo não estiver disponível:  
+a) O sistema apresenta apenas os dados disponíveis.  
+ 
+  
+   
+  
+86 
+ 
+ 
+Pós-condições  
+• O utilizador obtém uma visão integrada da procura e operação da 
+rede.  
+Requisitos especiais  
+• O sistema deve garantir consistência entre as diferentes fontes de 
+dados.  
+  
+   
+  
+87 
+ 
+ 
+UC.4 .4 – Consultar dashboards analíticos  
+ 
+ 
+Descrição:  Permite visualizar indicadores analíticos relacionados com a 
+utilização do transporte público, estando subdividido nos seguintes casos de uso:  
+• U.C.4.4.1 Visualizar taxa média de ocupação;  
+• U.C.4. 4.2 Visualizar passageiros por linha;  
+• U.C.4. 4.3 Visualizar passageiros por horário;  
+•  U.C.4.4.4 Identificar lotação crítica;  
+ 
+ 
+ 
+ 
+  
+
+   
+  
+88 
+ 
+ 
+U.C.4. 4.1 – Visualizar taxa média de ocupação  
+Descrição: Permite visualizar a taxa média de ocupação dos veículos num 
+determinado período.  
+Atores  
+• Analista de Mobilidade  
+• Gestor Operacional  
+Pré-condições  
+• Os dados de contagem de passageiros devem estar disponíveis.  
+Fluxo de eventos básico  
+1. O utilizador acede ao dashboard analítico.  
+2. O sistema calcula a taxa média de ocupação.  
+3. O sistema apresenta os resultados em gráficos.  
+Fluxo alternativo  
+• Se não existirem dados para o período selecionado, o sistema 
+apresenta uma mensagem informativa.  
+Pós-condições  
+• O utilizador obtém indicadores de ocupação média.  
+ 
+ 
+ 
+U.C.4. 4.2 – Visualizar passageiros por linha  
+   
+  
+89 
+ 
+ 
+ Descrição : Este caso de uso permite ao utilizador consultar o volume de 
+passageiros transportados por cada linha de autocarro num determinado período. A 
+informação é apresentada através de dashboards analíticos que permitem comparar 
+níveis de procura entre diferentes  linhas.  
+Atores  
+• Analista de Mobilidade  
+• Gestor Operacional  
+Pré-condições  
+• Os dados de contagem de passageiros devem estar disponíveis na 
+base de dados.  
+•  O utilizador deve estar autenticado na plataforma.  
+Fluxo de eventos básico  
+1. O utilizador acede ao dashboard analítico da plataforma.  
+2. O sistema apresenta as opções de análise disponíveis.  
+3. O utilizador seleciona a opção “Visualizar passageiros por linha” . 
+4. O utilizador define o período de análise pretendido.  
+5. O sistema recolhe os dados de contagem de passageiros associados 
+às linhas.  
+6. O sistema calcula o volume total de passageiros por linha.  
+7. O sistema apresenta os resultados através de gráficos ou tabelas 
+comparativas.  
+Fluxo de eventos alternativo  
+1. Se não existirem dados disponíveis para o período selecionado:  
+a)O sistema informa que não existem dados disponíveis.  
+b) O utilizador pode selecionar outro período de análise.  
+   
+  
+90 
+ 
+ 
+Pós-condições  
+• O utilizador obtém informação sobre o volume de passageiros 
+transportados por cada linha.  
+Requisitos especiais  
+• A informação deve ser apresentada de forma visual através de 
+gráficos ou dashboards.  
+  
+   
+  
+91 
+ 
+ 
+U.C.4. 4.3 – Visualizar passageiros por horário  
+Descrição: Este caso de uso permite analisar o número de passageiros 
+transportados em diferentes períodos do dia, possibilitando identificar horas de maior 
+procura no sistema de transporte público.  
+Atores  
+• Analista de Mobilidade  
+• Gestor Operacional  
+Pré-condições  
+• Os dados de contagem de passageiros devem estar disponíveis no 
+sistema.  
+• O utilizador deve estar autenticado na plataforma.  
+Fluxo de eventos básico  
+1. O utilizador acede ao  dashboard  analítico.  
+2. O sistema apresenta as opções de análise disponíveis.  
+3. O utilizador seleciona “Visualizar passageiros por horário”.  
+4. O utilizador define o período de análise pretendido.  
+5. O sistema organiza os dados de passageiros por intervalos de tempo.  
+6. O sistema apresenta os resultados através de gráficos de distribuição 
+temporal.  
+Fluxo de eventos alternativo  
+1. Se não existirem dados para o período selecionado:  
+a) O sistema apresenta uma mensagem informativa.  
+  
+   
+  
+92 
+ 
+ 
+Pós-condições  
+• O utilizador obtém informação sobre os horários com maior e menor 
+procura.  
+Requisitos especiais  
+• O sistema deve permitir visualizar os dados por diferentes 
+granularidades temporais (hora, dia, semana).  
+ 
+  
+   
+  
+93 
+ 
+ 
+U.C.4.4 .4 – Identificar situações de lotação crítica  
+ 
+Descrição: Este caso de uso permite identificar situações em que a ocupação 
+dos veículos ultrapassa níveis considerados críticos, permitindo aos gestores 
+operacionais avaliar potenciais problemas de capacidade.  
+ 
+Atores  
+• Gestor Operacional  
+• Analista de Mobilidade  
+Pré-condições  
+• Devem existir dados de ocupação disponíveis no sistema.  
+• Os thresholds de ocupação devem estar definidos.  
+Fluxo de eventos básico  
+1. O utilizador acede ao dashboard analítico.  
+2. O sistema analisa os dados de ocupação dos veículos.  
+3. O sistema compara os valores com os limites definidos.  
+4. O sistema identifica situações de ocupação crítica.  
+5. O sistema apresenta os resultados ao utilizador.  
+Fluxo de eventos alternativo  
+1. Se não existirem situações de lotação crítica:  
+a) O sistema informa que não foram identificadas ocorrências.  
+Pós-condições  
+• O utilizador obtém informação sobre veículos ou linhas com níveis 
+críticos de ocupação.  
+   
+  
+94 
+ 
+~ 
+Requisitos especiais  
+• O sistema deve permitir ajustar os thresholds de ocupação.  
+U.C.4.5– Receber alertas de ocupação ou anomalias  
+ 
+ 
+Descrição:  Permite identificar situações críticas ou anómalas relacionadas com 
+a ocupação dos veículos ou com a ausência de dados, sendo subdividido nos seguintes 
+casos de uso:  
+• U.C.4.5.1 Gerar alerta de ocupação elevada ; 
+• U.C.4.5.2 Gerar alerta de ausência de leituras ; 
+• U.C.4.5.3 Gerar alerta de variação anómala ; 
+ 
+  
+
+   
+  
+95 
+ 
+ 
+U.C. 4.5.1 – Gerar alerta de ocupação elevada  
+ 
+Descrição: Permite gerar um alerta quando a ocupação de um veículo ultrapassa 
+um limite definido.  
+ 
+Atores  
+ 
+• Gestor Operacional  
+• Administrador do Sistema  
+ 
+Pré-condições  
+ 
+• Devem existir thresholds configurados no sistema.  
+ 
+Fluxo de eventos básico  
+ 
+1. O sistema monitoriza continuamente os dados de ocupação.  
+2. O sistema compara os valores com os limites definidos.  
+3. Se a ocupação ultrapassar o limite, o sistema gera um alerta.  
+4. O alerta é apresentado ao utilizador.  
+ 
+Fluxo alternativo  
+ 
+• Se não existirem dados recentes, o sistema gera um alerta de ausência 
+de leitura.  
+ 
+Pós-condições  
+ 
+• O utilizador é informado da situação crítica.  
+ 
+ 
+   
+  
+96 
+ 
+ 
+Requisitos especiais  
+ 
+• Os thresholds devem ser configuráveis.  
+ 
+ 
+U.C. 4.5.2 – Gerar alerta de ausência de leituras  
+ 
+Descrição: Este caso de uso permite gerar um alerta quando o sistema deixa de 
+receber dados dos sensores de contagem de passageiros durante um determinado 
+período.  
+Atores  
+• Gestor Operacional  
+• Administrador do Sistema  
+Pré-condições  
+• O sistema deve estar a monitorizar continuamente os dados de 
+contagem de passageiros.  
+Fluxo de eventos básico  
+1. O sistema monitoriza a receção de dados provenientes dos sistemas 
+de contagem de passageiros.  
+2. O sistema verifica se existem períodos sem receção de dados.  
+3. Se a ausência de dados ultrapassar o limite definido, o sistema gera 
+um alerta.  
+4. O alerta é apresentado ao utilizador responsável.  
+  
+   
+  
+97 
+ 
+ 
+Fluxo de eventos alternativo  
+1. Se os dados forem restabelecidos antes de atingir o limite definido:  
+a) O sistema continua a monitorização sem gerar alerta.  
+Pós-condições  
+• O utilizador é informado de possíveis falhas no sistema de contagem 
+de passageiros.  
+Requisitos especiais  
+• O tempo máximo sem receção de dados deve ser configurável.  
+ 
+U.C. 4.5.3 – Gerar alerta de variação anómala  
+ 
+Descrição: Este caso de uso permite identificar variações anómalas no número 
+de passageiros registados, que possam indicar falhas de sensores ou situações 
+inesperadas de procura.  
+Atores  
+• Gestor Operacional  
+• Administrador do Sistema  
+Pré-condições  
+• Devem existir dados históricos de contagem de passageiros.  
+• O sistema deve possuir critérios para deteção de anomalias.  
+  
+   
+  
+98 
+ 
+ 
+Fluxo de eventos básico  
+1. O sistema analisa os dados de contagem de passageiros.  
+2. O sistema compara os valores atuais com padrões históricos.  
+3. Se for identificada uma variação anómala, o sistema gera um alerta.  
+4. O alerta é apresentado ao utilizador responsável.  
+Fluxo de eventos alternativo  
+1. Se os valores estiverem dentro dos padrões normais:  
+a) O sistema não gera qualquer alerta.  
+Pós-condições  
+• O utilizador é informado de possíveis irregularidades nos dados de 
+contagem de passageiros.  
+Requisitos especiais  
+• O sistema deve permitir configurar os critérios de deteção de 
+anomalias.  
+ 
+  
+   
+  
+99 
+ 
+ 
+U.C.4.6– Analisar histórico de Passageiros  
+ 
+Descrição:  Permite consultar dados históricos de contagem de passageiros para 
+análise retrospetiva.  
+Atores  
+• Analista de Mobilidade  
+Pré-condições  
+• Os dados devem estar armazenados na base de dados da plataforma.  
+Fluxo de eventos básico  
+1. O utilizador seleciona o período de análise.  
+2. O sistema recolhe os dados históricos.  
+3. O sistema apresenta gráficos e estatísticas.  
+4. O utilizador analisa tendências e padrões.  
+  
+   
+  
+100  
+ 
+Fluxo alternativo  
+• Se o período selecionado não tiver dados disponíveis, o sistema 
+apresenta uma mensagem informativa.  
+Pós-condições  
+• O utilizador obtém informação histórica sobre o fluxo de passageiros.  
+Requisitos especiais  
+• A análise deve permitir granularidade diária, semanal e mensal.  
+  
+   
+  
+101  
+ 
+12. Caderno de Arquitetura   
+ 
+12.1Finalidade   
+ 
+Este documento descreve as decisões arquiteturais, a filosofia, as restrições e os 
+elementos significativos que moldam o design e a implementação da Plataforma de 
+Gestão Urbana (PGU) para os Transportes Urbanos de Braga (TUB).  
+O propósito central desta arquitetura é estabelecer um sistema integrado, 
+modular e escalável que centralize a gestão de múltiplos domínios urbanos, 
+nomeadamente a mobilidade, estacionamento e bilhética num único ponto de controlo. 
+As opções aqui documenta das tem como objetivo garantir que a plataforma proporciona 
+uma visão panorâmica e em tempo real da operação, promovendo a tomada de decisões 
+orientada por dados, a integração com sistemas externos e a sustentabilidade 
+tecnológica a longo prazo.  
+  
+   
+  
+102  
+ 
+ 
+12.2 Objetivos e Filosofia Arquitetónica  
+ 
+A filosofia arquitetural da Plataforma de Gestão Urbana (PGU) assenta na criação 
+de um ecossistema digital integrado que promova a eficiência operacional, a 
+sustentabilidade e a tomada de decisões rigorosamente baseadas em dados.  
+Para garantir a longevidade e a integração transversal do sistema, o design é 
+orientado pelas boas práticas definidas na Estratégia Nacional de Territórios Inteligentes 
+(ENTI) e pela Arquitetura de Referência para Plataformas de Gestão Urbana (ARPGU). 
+Em e strito cumprimento com a Lei n.º 36/2011 (Normas Abertas) aplicável à 
+Administração Pública, a arquitetura adota a utilização obrigatória de normas abertas, 
+modelos de dados padronizados (como os Smart Data Models definidos pela AMA) e 
+tecnologias Open Sou rce.  
+Os objetivos críticos que a arquitetura tem de cumprir incluem:  
+• Modularidade e Orientação a Serviços: Estruturação baseada em 
+micro -serviços com recurso a APIs RESTful/GraphQL, permitindo 
+escalabilidade, substituição independente de componentes e 
+facilidade de manutenção.  
+• Interoperabilidade Semântica e Técnica: Adoção de padrões abertos 
+(NGSI -LD, OASC MiMs, DCAT -AP) e modelos de dados universais 
+(Smart Data Models da iniciativa FIWARE) para garantir a 
+compatibilidade com sistemas municipais, regionais e nacionais.  
+• Reutilização de Componentes Públicos Digitais: Integração nativa 
+com soluções partilhadas da Administração Pública, como a 
+plataforma Autenticação.gov e a iAP (Interoperabilidade na 
+Administração Pública).  
+•  
+• Segurança "Zero Trust": Aplicação do princípio de mínimos 
+privilégios, onde todos os acessos são continuamente autenticados, 
+autorizados (via RBAC) e rastreados .  
+   
+  
+103  
+ 
+ 
+ 
+12.3 Pressupostos e Dependências  
+ 
+A arquitetura do sistema está dependente de um conjunto de pressupostos 
+técnicos e de obrigações legais críticas:  
+Dependências Legais e Normativas:  
+• A plataforma tem de estar em estrita conformidade com o Regulamento Geral 
+de Proteção de Dados (RGPD) e a Lei n.º 58/2019 para assegurar a 
+anonimização e proteção de dados pessoais.  
+• É obrigatório o cumprimento da Diretiva (UE) 2022/2555 (NIS2) relativa à 
+cibersegurança e à notificação de incidentes.  
+• Cumprimento da Lei n.º 36/2011, que estabelece o uso obrigatório de normas 
+abertas nos sistemas informáticos da Administração Pública.  
+• Dependências de Sistemas e Interfaces Externas (Legadas e Terceiros):  
+• Transportes Públicos: Integração de feeds GTFS e GTFS -RT para dados de 
+horários e rede.  
+• Estacionamento e Parquímetros: Integração via protocolo SOAP com a 
+plataforma FlowBird (parquímetros) e recolha de dados dos sensores de solo da 
+iParque.  
+• Mobilidade Elétrica: Ligação às três plataformas internas de gestão de frota da 
+TUB e integração com a rede pública nacional Mobi.E.  
+• Gestão Interna: Ligação de leitura (read -only) à base de dados relacional SQL 
+Server do ERP atual dos TUB para extração de indicadores sem replicação de 
+dados.  
+ 
+  
+   
+  
+104  
+ 
+ 
+12.4 Requisitos Arquitetonicamente Significativos   
+ 
+Os requisitos não -funcionais chave (System -Wide Requirements) que influenciam 
+diretamente as decisões estruturais do sistema são:  
+• Escalabilidade e Infraestrutura (Cloud/Docker):  O sistema deve suportar 
+escalonamento automático (horizontal e vertical) e balanceamento de carga 
+(Load Balancer) para gerir picos de dados em tempo real provenientes de 
+sensores IoT. Deve obrigatoriamente utilizar Docker para a gestão de aplicações 
+em co ntentores.  
+• Alta Disponibilidade e Recuperação : O sistema tem de ser configurado em modo 
+HA (High Availability), com backups automáticos (diários/semanais), replicação 
+e suporte a recuperação point -in-time (PITR) nas bases de dados. Pelo menos 
+uma cópia de segurança deve ser imutável (WORM) para prote ção contra 
+Ransomware .  
+• Segurança e Encriptação:  Toda a comunicação externa e interna entre 
+componentes deve ser protegida com mecanismos TLS 1.2+. Os dados em 
+repouso devem estar obrigatoriamente encriptados com o protocolo AES -256.  
+• Autenticação e Identidade: A autenticação global da plataforma deve suportar 
+os protocolos OpenID Connect (OIDC) e OAuth 2.0, fornecendo Single Sign -On 
+(SSO) com Autenticação Multifator (MFA) ativada.  
+• Armazenamento Híbrido e Geoespacial:  O sistema de persistência deve ter uma 
+dupla vertente: um Data Lake para armazenar dados em bruto ou 
+semiestruturados (JSON, CSV , Parquet) e uma Data Warehouse estruturada. O 
+armazenamento tem o requisito crítico de suportar indexação e consultas 
+geoespaciais avançadas (pontos, linhas e polígonos) nativamente  
+ 
+  
+   
+  
+105  
+ 
+ 
+12.5 Decisões, Restrições e Justificações  
+ 
+Padrão Arquitetural e Mitigação de Risco (Micro -serviços)  
+• Constraint:  O sistema exige obrigatoriamente uma estrutura baseada em micro -
+serviços para responder à falta de integração sistémica da plataforma.  
+• Decision:  Adoção de uma arquitetura de microsserviços suportada por 
+contentores (Docker), agrupada em serviços de granularidade controlada.  
+• Justification:  Esta decisão satisfaz a escalabilidade imposta pelo cliente. Em 
+simultâneo, mitiga o risco de recursos humanos (identificado na  Risk List ), uma 
+vez que a equipa não possui experiência para orquestrar dezenas de 
+microsserviços granulares, reduzindo assim a complexidade de implementação 
+(Deployment ). 
+ 
+Persistência e Dados Geoespaciais (PostgreSQL/PostGIS)  
+• Constraint:  Imposição do uso de bases de dados relacionais com suporte 
+avançado a dados georreferenciados e retenção de histórico.  
+• Decision:  Implementação do SGBD PostgreSQL acoplado à extensão espacial 
+PostGIS.  
+• Justification:  O PostGIS permite delegar os cálculos topológicos complexos 
+(essenciais para o cruzamento de oferta espacial e procura) diretamente para a 
+base de dados, libertando a memória da aplicação. O PostgreSQL garante o 
+suporte a vistas materializadas para a agre gação eficiente de volumes massivos 
+de dados.  
+  
+   
+  
+106  
+ 
+ 
+ 
+Ingestão Orientada a Eventos (RabbitMQ)  
+• Constraint:  A ingestão de telemetria da frota e bilhética impõe uma comunicação 
+assíncrona orientada a eventos.  
+• Decision:  Implementação do RabbitMQ como  Message Broker  central.  
+• Justification:  Responde diretamente ao risco técnico de sobrecarga do servidor. 
+O padrão  Publisher/Subscriber desacopla os sensores (loT) da aplicação, 
+garantindo tolerância a falhas e absorvendo picos de tráfego sem perda de 
+pacotes de dados.  
+ 
+Estratégia Cloud e Sustentabilidade (Instâncias Reservadas)  
+• Constraint:  A infraestrutura cloud deve garantir uma variação financeira máxima 
+limitada a 15% a 20% ao ano.  
+• Decision:  Implantação no Microsoft Azure suportada pelo modelo de "Instâncias 
+Reservadas" (1 ou 3 anos) para computação e bases de dados ( PaaS ). 
+• Justification:  Mitiga o risco financeiro. O provisionamento de instâncias 
+reservadas fixa o custo base da infraestrutura, assegurando a previsibilidade 
+orçamental exigida (ao invés de modelos  Serverless  com custos altamente 
+voláteis).  
+ 
+  
+   
+  
+107  
+ 
+ 
+12.6 Mecanismos Arquitetónicos  
+ 
+Autenticação e Identidade (SSO/IAM)  
+• Purpose, attributes, and function:  Assegurar a autenticação e autorização 
+centralizada em conformidade com as restrições de cibersegurança. Utiliza 
+o Keycloak  para implementar os protocolos OpenID Connect (OIDC) e OAuth 
+2.0. Funciona emitindo tokens  (JSON Web Tokens - JWT ) validados a cada pedido, 
+fornecendo Single Sign -On (SSO) com Autenticação Multifator (MFA) ativada de 
+forma isolada do código de negócio.  
+ 
+Ingestão Assíncrona e Stream Processing (AMQP)  
+• Purpose, attributes, and function:  Desacoplar a receção de eventos rápidos da 
+sua persistência em base de dados. Suportado pelo  RabbitMQ , este mecanismo 
+permite que o serviço de Ingestão processe dados da bilhética ao seu próprio 
+ritmo, normalizando os formatos (ex.: NeTEx, Transmodel) de forma resiliente e 
+segura.  
+ 
+Sincronização de Estado Reativa (WebSockets)  
+• Purpose, attributes, and function:  Fornecer atualizações em tempo real aos 
+dashboards visuais sem sobrecarregar a rede com pedidos HTTP contínuos 
+(polling ). Utiliza  WebSockets  bidirecionais suportados pelo Spring Boot para 
+executar o envio ( push) imediato de anomalias operacionais e coordenadas GPS 
+aos gestores.  
+ 
+   
+  
+108  
+ 
+ 
+12.7 Principais  Abstrações  
+ 
+As abstrações principais ( Key Abstractions ) constituem o núcleo semântico da 
+plataforma, refletindo diretamente os modelos de dados a implementar no código -fonte 
+e o mapeamento relacional ( ORM ). 
+ 
+• Autocarro (IoT e Frota):  Representa o ativo físico. Funciona arquiteturalmente 
+como o "nó IoT" do sistema, sendo a entidade âncora para a receção de 
+telemetria em tempo real (ex.: coordenadas e contagem de portas).  
+• Linha e Paragem (Topologia Espacial):  Modelam a rede de transportes. 
+A Paragem  define nós geográficos (pontos PostGIS), enquanto a  Linha  define a 
+oferta (percursos). São vitais para consultas geoespaciais avançadas (pontos, 
+linhas e polígonos).  
+• Viagem (Transacional e Analítica):  A entidade central que associa o autocarro, o 
+motorista e a linha a um espaço temporal. É o bloco construtor indispensável 
+para a análise de Oferta vs. Procura e  Dashboards . 
+• Motorista (Recurso Operacional):  Representa o recurso humano, permitindo a 
+gestão de turnos e rastreabilidade na ocorrência de incidentes ou alertas de 
+segurança.  
+• Utilizador e Administrador (Identidade e Acessos):  Entidades suportadas 
+nativamente pela integração com os protocolos OIDC. Garantem o isolamento 
+de privilégios da plataforma ( Role-Based Access Control ). 
+ 
+  
+   
+  
+109  
+ 
+ 
+12.8 Camadas ou Estrutura Arquitetónica  
+  
+A arquitetura do sistema adota o padrão  N-Tier (Camadas), garantindo separação 
+topológica de responsabilidades e cumprimento integral das normas de segurança.  
+• Presentation & SPA Layer (Frontend):  Interface dinâmica desenvolvida numa 
+framework reativa (Vue.js/React). Foca -se unicamente na renderização de 
+painéis interativos e captura da intenção do utilizador.  
+• Gateway & Edge Security Layer:  Ponto unificado de entrada. Todo o tráfego é 
+intercetado pelo Keycloak e validado via TLS 1.2+ antes do encaminhamento 
+interno ( Edge Security ). 
+• Core Business Layer (Backend Spring Boot):  Camada aplicacional dividida em 
+microsserviços (ex.: Serviço de Ingestão e Serviço Core), orquestrando as regras 
+de negócio em contentores.  
+• Persistence & Messaging Layer:  Repositório de dados isolado e protegido. 
+Engloba o armazenamento estruturado (PostgreSQL) e o sistema de filas 
+transitórias (RabbitMQ).  
+ 
+  
+   
+  
+110  
+ 
+ 
+12.9 Vistas Arquitetónicas  
+ 
+Logical View:  A Vista Lógica reflete a organização interna do código -fonte do 
+Backend (Spring Boot), estruturado segundo o padrão  Model -View -Controller 
+(MVC)  estendido com a camada de Serviço. A aplicação reside no pacote base  e divide -
+se nos seguintes sub -pacotes críticos:  
+• controller: Fronteira da API REST. Interceta pedidos, valida tokens JWT e roteia 
+a comunicação.  
+• service: O núcleo do sistema, contendo as regras de negócio e validações.  
+• repository: Camada de acesso a dados ( Data Access Layer ), encapsulando 
+consultas geoespaciais nativas (PostGIS).  
+• model: Representam os objetos do domínio ( POJOs ), utilizando anotações para 
+mapeamento e encriptação transparente dos atributos.  
+ 
+Operational View: A topologia de infraestrutura adota um modelo  Cloud -
+Native  distribuído (Microsoft Azure), focado na escalabilidade horizontal e 
+segurança  Zero -Trust . 
+Os elementos computacionais (Frontend, APIs Spring Boot e Keycloak) são 
+orquestrados em contentores Docker através de serviços gerenciados ( PaaS ), 
+beneficiando de balanceamento de carga nativo ( Load Balancer ) para gerir rajadas de 
+dados IoT.  
+  
+   
+  
+111  
+ 
+ 
+ 
+Em estrito alinhamento com os requisitos não funcionais, a camada de 
+persistência integra um armazenamento híbrido: um  Data Lake  para receção de ficheiros 
+em bruto (JSON, CSV) e uma  Data Warehouse  (PostgreSQL/PostGIS). O sistema opera 
+em modo HA ( High Availability ), com suporte nativo a recuperação  point -in-time (PITR) . 
+Para mitigação de ciberataques, o sistema assegura backups com proteção WORM 
+(Write Once, Read Many ). Toda a camada de dados (incluindo o RabbitMQ) encontra -se 
+obrigatoriamente isolada numa rede virtual privada ( VNet ), sem qualquer exposição à 
+Internet pública e encriptada com o protocolo AES -256 (dados em repouso) . 
+ 
+  
+
+   
+  
+112  
+ 
+ 
+ 
+Use Case View: A Use Case View  descreve as interações funcionais críticas e os 
+requisitos que moldam de forma mais importante  a arquitetura da Plataforma de Gestão 
+Urbana (PGU). O diagrama geral apresentado ilustra a fronteira do sistema,  os atores 
+envolvidos e as grandes áreas funcionais da solução.  
+ 
+  
+
+   
+  
+113  
+ 
+ 
+13. Caso de Teste  
+ 
+1.1. Classificar validações por perfil de utilizador  
+Test Case 1.1 - Classificar utilizadores por perfil  
+Description: Avalia se o sistema categoriza os dados de validação de acordo com o 
+perfil de utilizador (exemplo: estudante, sénior). O resultado esperado é a correta 
+classificação de cada registo.  
+Pre-conditions: Dados de validação, com informação referente ao tipo de utilizador, 
+recebidos pela PGU.  
+Post-conditions: Registos de validação classificados por perfil de utilizador e 
+armazenados de forma anónima.  
+Data required: Dados de validação e informação do tipo de utilizador.  
+ 
+1.2 Ingerir dados de validação  
+Test Case 1.2.1 - Receber nova picagem  
+Description: Avalia a receção de dados gerados por uma nova picagem originada na 
+plataforma de bilhética. O resultado esperado é a aceitação dos dados para 
+processamento.  
+Pre-conditions: Plataforma de Bilhética operacional, PGU com acesso à API de 
+integração e mecanismos de autenticação configurados.  
+Post-conditions: Picagem recebida com sucesso e pronta para a validação.  
+Data required: Dados de validação provenientes da picagem.  
+ 
+  
+   
+  
+114  
+ 
+ 
+Test Case 1.2.2 - Validar dados  
+Description: Avalia se os dados recebidos acionam corretamente os fluxos de 
+validação do sistema. O resultado esperado é a invocação dos passos de validação 
+(Timestamp, Linha, Título, Paragem) e o armazenamento da validação.  
+Pre-conditions: Nova picagem recebida.  
+Post-conditions: Dados de validação devidamente validados e armazenados na base 
+de dados da PGU, ficando disponíveis para análise.  
+Data required: Dados da picagem.  
+ 
+Test Case 1.2.3 - Validar Timestamp  
+Description: Verifica se a data e hora ( Timestamp ) associadas à picagem são válidas. 
+O resultado esperado é a aprovação do timestamp  se o mesmo for coerente e rejeição 
+se for inválido.  
+Pre-conditions:  Passo geral de validação de dados iniciado.  
+Post-conditions: Validade do Timestamp confirmada.  
+Data required: O campo de timestamp  oriundo da picagem.  
+ 
+Test Case 1.2.4 - Validar ID da linha  
+Description: Avalia se a linha de autocarro/transporte (ID da linha) registada na 
+picagem existe e é válida no sistema.  
+Pre-conditions: Passo geral de validação de dados iniciado.  
+Post-conditions: Identificador da linha de transporte confirmado.  
+Data required: ID da linha incluído nos dados da picagem.  
+ 
+   
+  
+115  
+ 
+ 
+Test Case 1.2.5 - Validar tipo de título  
+Description:  Avalia se o título de transporte utilizado na picagem é reconhecido e 
+está em conformidade com o sistema.  
+Pre-conditions: Passo geral de validação de dados iniciado.  
+Post-conditions: Tipo de título de transporte validado.  
+Data required:  Identificador ou tipo de título de transporte submetido.  
+ 
+Test Case 1.2.6 - Validar ID paragem  
+Description: Avalia se a paragem onde a validação ocorreu (ID paragem) é válida e 
+reconhecida pela plataforma.  
+Pre-conditions: Passo geral de validação de dados iniciado.  
+Post-conditions: Identificador de paragem validado com sucesso.  
+Data required: ID da paragem recebido da picagem.  
+ 
+1.3 Detetar validações inválidas ou exceções  
+Test Case 1.3.1 - Validar título transportes  
+Description: Avalia a verificação geral da validade do título de transporte processado 
+no sistema. O resultado esperado é a confirmação do título.  
+Pre-conditions: O sistema possui dados recentes de validação de bilhetes ou cartões.  
+Post-conditions: Título verificado no fluxo de validações inválidas ou exceções.  
+Data required: Dados das validações de bilhetes/cartões.  
+ 
+ 
+   
+  
+116  
+ 
+Test Case 1.3.2 - Sinalizar uso indevido  
+Description: Avalia se o sistema sinaliza anomalias e situações de uso indevido e gera 
+alertas para os operadores.  
+Pre-conditions: Sistema identifica um cartão expirado, duplicado ou outro padrão 
+anómalo.  
+Post-conditions:  Alertas de uso indevido gerados, registados e apresentados ao 
+operador.  
+Data required: Dados de anomalias/exceções detetadas durante as validações.  
+ 
+Test Case 1.3.3 - Identificar cartão expirado  
+Description: Verifica a capacidade do sistema em detetar a utilização de um título de 
+transporte cujo prazo de validade tenha expirado.  
+Pre-conditions: Sistema acionado para validar um título de transportes.  
+Post-conditions: Cartão expirado identificado e ação de sinalizar uso indevido 
+desencadeada.  
+Data required: Data de validade configurada no cartão de transporte.  
+ 
+Test Case 1.3.4 - Identificar cartão duplicado  
+Description: Avalia se a plataforma deteta a duplicação ou o uso 
+repetido/simultâneo do mesmo cartão de transporte de forma indevida.  
+Pre-conditions: Sistema acionado para validar um título de transportes.  
+Post-conditions: Cartão duplicado identificado, acionando a sinalização de uso 
+indevido.  
+Data required: Histórico recente e número de identificação do cartão submetido.  
+ 
+   
+  
+117  
+ 
+1.4. Relacionar procura vs oferta de transportes  
+Test Case 1.4.1 - Importar dados  
+Description: Avalia o sucesso do processo de importação de dados necessários para 
+a correlação.  
+Pre-conditions: Dados de validação da bilhética disponíveis na PGU e dados 
+operacionais da rede de transportes integrados no sistema.  
+Post-conditions: Dados importados com sucesso para o módulo de relacionamento.  
+Data required: Dados de validação da bilhética e dados operacionais.  
+ 
+Test Case 1.4.2 - Sincronizar dados  
+Description: Verifica se as várias fontes de dados (bilhética e dados operacionais) são 
+sincronizadas corretamente pelo sistema.  
+Pre-conditions: Dados devidamente importados no sistema.  
+Post-conditions: Bases de dados temporais e operacionais devidamente 
+sincronizadas.  
+Data required:  Fontes de dados operacionais e de validação recém -importadas.  
+ 
+Test Case 1.4.3 - Consolidar validações  
+Description: Avalia o passo intermédio de agregação e consolidação das validações 
+para análise comparativa.  
+Pre-conditions: Ações de importação e sincronização de dados concluídas.  
+Post-conditions: Dados de validações consolidados e preparados para análise.  
+Data required: Dados sincronizados do sistema.  
+ 
+ 
+   
+  
+118  
+ 
+Test Case 1.4.4 - Analisar procura vs oferta  
+Description: Verifica se a plataforma produz e processa a análise da relação entre a 
+procura real e a oferta planeada de transportes. O resultado esperado é a obtenção 
+dos resultados da análise.  
+Pre-conditions: Dados consolidados com sucesso.  
+Post-conditions: Resultados da análise entre procura e oferta de transportes 
+apresentados com sucesso.  
+Data required:  Informação consolidada com os dados operacionais e dados da 
+bilhética.  
+ 
+1.5 Visualizar dashboards de procura  
+Test Case 1.5.1 - Aceder à Plataforma PGU  
+Description: Verifica se o utilizador com perfil "Gestor Operacional" consegue aceder 
+à plataforma. O resultado esperado é o acesso validado para visualização.  
+Pre-conditions: Nenhuma para o fluxo inicial.  
+Post-conditions: Gestor devidamente autenticado na plataforma PGU.  
+Data required:  Credenciais de acesso do gestor.  
+ 
+  
+   
+  
+119  
+ 
+ 
+Test Case 1.5.2 - Visualizar dashboards de procura  
+Description:  Avalia se os gráficos e dashboards que representam a procura são 
+corretamente carregados no ecrã do utilizador. O resultado esperado é a 
+representação visual dos dados para análise.  
+Pre-conditions:  Gestor devidamente autenticado na plataforma PGU e dados de 
+bilhética disponíveis na base de dados.  
+Post-conditions: Dados de dashboards apresentados de forma legível para análise.  
+Data required:  Dados processados de bilhética armazenados na base de dados.  
+ 
+1.6 Consultar histórico de utilização  
+Test Case 1.6.1 - Selecionar dia  
+Description: Avalia se a interface permite selecionar a data (dia) para filtrar a consulta 
+do histórico. O resultado esperado é a aceitação da data no filtro.  
+Pre-conditions: Gestor operacional devidamente autenticado na PGU.  
+Post-conditions:  Dia selecionado com sucesso e passado ao sistema de consulta.  
+Data required: Data pretendida pelo gestor.  
+ 
+Test Case 1.6.2 - Selecionar linha  
+Description: Avalia se a interface permite selecionar uma linha específica de 
+transportes como critério de filtro.  
+Pre-conditions: Gestor operacional devidamente autenticado.  
+Post-conditions: Linha selecionada e anexada aos critérios de consulta.  
+Data required:  Identificação da linha escolhida.  
+ 
+   
+  
+120  
+ 
+ 
+Test Case 1.6.3 - Selecionar perfil de utilizador  
+Description:  Avalia se a interface permite filtrar o histórico através de um perfil de 
+utilizador específico (ex: estudante).  
+Pre-conditions:  Gestor operacional devidamente autenticado.  
+Post-conditions: Perfil de utilizador especificado e aplicado ao filtro.  
+Data required: Designação do perfil de utilizador.  
+ 
+Test Case 1.6.4 - Consultar dados do histórico de utilização  
+Description: Verifica a obtenção final dos dados históricos agregados de acordo com 
+os filtros efetuados (dia, linha e perfil) para análise e planeamento. O resultado 
+esperado é a correta apresentação dos dados.  
+Pre-conditions: Gestor operacional devidamente autenticado e existência de dados 
+de histórico na base de dados da PGU.  
+Post-conditions: Informação relativa ao histórico de utilização recolhida e 
+disponibilizada para consulta.  
+Data required: Dados relativos ao histórico de utilização contidos na base de dados 
+e parâmetros de pesquisa.  
+ 
+  
+   
+  
+121  
+ 
+ 
+14. Construir  
+ 
+ 
+ 
+ 
+
+   
+  
+122  
+ 
+ 
+ 
+ 
+ 
+ 
+  
+
+   
+  
+123  
+ 
+ 
+ 
+Menu: 
+ 
+ 
+ 
+ 
+ 
+  
+
+   
+  
+124  
+ 
+ 
+15. Plano de Desenvolvimento de Software  
+ 
+O sistema está a ser desenvolvido em ciclos curtos e progressivos, usando o 
+método OpenUP como já detalhamos  antes.  Em cada iteração, planeamos, 
+desenvolvemos, e testamos para depois avaliar o que fizemos.  Assim, o projeto ganha 
+entregas parciais frequentes, dá para fazer entregas e prev ine erros ou problemas 
+atempadamente.  
+O ciclo de vida do projeto está dividido em fases:  
+• Inception  – definição do problema e planeamento inicial  
+• Elaboration  – definição da arquitetura e de requisitos  
+• Construction  – desenvolvimento e integração das funcionalidades  
+• Transition  – testes finais e entrega  
+A equipa está organizada de acordo com os papéis definidos no processo OpenUP:  
+• Project  Manager  – coordenação geral  
+• Analistas  – levantamento e validação de requisitos  
+• Arquitetos  – definição da arquitetura do sistema  
+• Programadores  – implementação das funcionalidades  
+• Testers – validação e testes ao sistema   
+   
+  
+125  
+ 
+ 
+O desenvolvimento do sistema utiliza as seguintes tecnologias:  
+• Backend: (Java ) 
+• Base de Dados: (MySQL /  AzureDB ) 
+• Integração:  APIs REST (GTFS, Bilhética, Sensores)  
+• Containers : Docker  
+• IDE: VSCode / NetBeans  
+ 
+ 
+  
+   
+  
+126  
+ 
+ 
+16. Lista de Riscos  
+ 
+ 
+ 
+Durante a presente fase do projeto, verificou -se que alguns dos riscos 
+identificados se concretizaram parcialmente, em particular os relacionados com a gestão 
+da equipa. Destacam -se os riscos associados a imprevistos de membros da equipa e à 
+não comparênci a em reuniões, os quais tiveram impacto direto na organização do 
+trabalho e no cumprimento de prazos. Estes fatores contribuíram para atrasos no 
+desenvolvimento, refletindo -se também no estado geral do projeto.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+
+   
+  
+127  
+ 
+ 
+17. Conclusão  
+ 
+         O Momento 2 constituiu uma etapa determinante no desenvolvimento do projeto, 
+permitindo consolidar a especificação funcional da solução proposta, com especial enfoque na 
+integração das diferentes verticais, nomeadamente transportes públicos, bilhética e co ntagem 
+de passageiros. Durante esta fase, foi possível estruturar de forma clara os requisitos do sistema 
+e traduzir essa definição na elaboração do Protótipo 1, refletindo os principais objetivos da 
+plataforma.  
+         Ao longo desta iteração, a equipa desenvolveu e integrou um conjunto de artefactos 
+essenciais, incluindo Vision, System -Wide Requirements, Use -Case Model e restantes 
+elementos de suporte ao projeto. Estes artefactos foram construídos de forma coerente e 
+alinhada, garantindo uma visão integrada do sistema, especialmente no que diz respeito à 
+ingestão, processamento e análise de dados de passageiros, bem como à sua visualização e 
+monitorização em tempo real.  
+         Destaca -se ainda a definição detalhada dos casos de uso associados à vertical de 
+contagem de passageiros, incluindo a introdução de mecanismos inovadores como a utilização 
+de QR Codes para registo de entradas e saídas, complementados por sistemas de sensor es. Esta 
+abordagem permitiu reforçar a precisão da contagem e a integração com outras verticais, 
+contribuindo para uma solução mais completa e alinhada com os objetivos do projeto.  
+          Apesar de alguns desafios, nomeadamente na articulação entre diferentes componentes 
+do sistema e na garantia de consistência entre requisitos, casos de uso e restantes artefactos, a 
+equipa conseguiu adaptar -se de forma eficaz. A comunicação contínua e o tr abalho colaborativo 
+foram fundamentais para assegurar o cumprimento dos objetivos definidos, bem como a 
+qualidade dos resultados obtidos.  
+  
+   
+  
+128  
+ 
+ 
+ 
+            O Protótipo 1 representa, assim, uma primeira materialização da solução, evidenciando a 
+capacidade do sistema em suportar funcionalidades essenciais como a recolha de dados, a 
+análise de ocupação e a geração de indicadores relevantes para a gestão da rede de transportes. 
+Para além disso, a estrutura definida assegura uma base sólida para evolução futura, permitindo 
+a expansão e melhoria contínua da plataforma.  
+              Em síntese, o Momento 2 foi concluído com sucesso, tendo a equipa demonstrado 
+capacidade de organização, adaptação e integração de diferentes componentes do sistema. O 
+trabalho desenvolvido estabelece uma base consistente para os próximos momentos do proje to, 
+suportando a evolução funcional da solução e o aprofundamento das suas capacidades analíticas 
+e operacionais.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+  
+129  
+ 
+ 
+18. Bibliografia  
+ 
+Eclipse Foundation. (2012). OpenUP – Open Unified Process (Eclipse Process 
+Framework Project). Retrieved from : 
+https://archive.eclipse.org/epf/downloads/OpenUP/published/openup_published_1.5
+.1.5_201 21212/openup/   
+Transportes Urbanos de Braga. (s.d.). Caderno de Especificações Técnicas  
+Plataforma de Gestão Urbana. TUB. Retrieved from:                                              
+https://e -learning.dsi.uminho.pt/mod/resource/view.php?id=33936     
+Transformar Requisitos em Arquiteturas Lógicas Método 4SRS – Four Step Rule 
+Set. Retrieved from: https://e -
+learning.dsi.uminho.pt/pluginfile.php/174287/mod_resource/content/1/UML_4SRS_
+Teorica.pdf  
+                             

@@ -1,0 +1,2371 @@
+ 
+ 
+i Índice  
+ÍNDICE  ................................ ................................ ................................ ................................ ...............................  I 
+LISTA DE ABREVIATURAS OU ACRÓNIMOS  ................................ ................................ ................................ ...... IV 
+LISTA DE FIGURAS  ................................ ................................ ................................ ................................ ............  V 
+LISTA DE SÍMBOLOS  ................................ ................................ ................................ ................................ ........  VI 
+LISTA DE TABELAS  ................................ ................................ ................................ ................................ ..........  VII 
+1. ENQUADRAMENTO GERAL  ................................ ................................ ................................ ....................  1 
+1.1 OBJETIVO DO DOCUMENTO  ................................ ................................ ................................ ........................  2 
+1.2 VERTICAIS A CONSIDERAR ................................ ................................ ................................ ............................  2 
+2. PLATAFORMA DE GESTÃO URBANA  ................................ ................................ ................................ ...... 4 
+2.1 PLATAFORMA URBANA - CONTEXTO E OBJETIVOS ................................ ................................ ............................  4 
+2.2 REFERÊNCIAS NORMATIVAS E TÉCNICAS  ................................ ................................ ................................ ........  5 
+2.3 DESCRIÇÃO GERAL E COMPONENTES PRINCIPAIS  ................................ ................................ .............................  6 
+2.4 ARQUITETURA DE REFERÊNCIA E CAMADAS  ................................ ................................ ................................ .... 8 
+2.4.1 Princípios Arquiteturais  ................................ ................................ ................................ ...................  8 
+2.4.2 Estrutura de Camadas  ................................ ................................ ................................ .....................  9 
+2.5 COMPONENTES DA PLATAFORMA  ................................ ................................ ................................ ...............  10 
+2.5.1 Componentes Estruturais  ................................ ................................ ................................ ..............  10 
+2.5.1.1 Dashboards de Visualização  ................................ ................................ ................................ .........................  11 
+2.5.1.2 Backoffice  ................................ ................................ ................................ ................................ .....................  16 
+2.5.1.3 Data Lake & Data Warehouse  ................................ ................................ ................................ .......................  18 
+2.5.1.4  Ingestão de Dados  ................................ ................................ ................................ ...............................  20 
+2.5.1.5  Analíticas  ................................ ................................ ................................ ................................ .............  27 
+2.5.2 Outras Componentes do Projeto  ................................ ................................ ................................ ... 31 
+2.5.2.1  Portal Público  ................................ ................................ ................................ ................................ ...... 31 
+2.5.2.2  Portal de Dados Abertos  ................................ ................................ ................................ ......................  33 
+2.5.2.3  Inteligência Artificial  ................................ ................................ ................................ ............................  35 
+2.6 REQUISITOS DE INTEROPERABILIDADE  ................................ ................................ ................................ ..........  37 
+2.6.1 Interoperabilidade, Compatibilidade e Protocolos  ................................ ................................ ........  38 
+2.6.1.1  Interoperabilidade de Dados  ................................ ................................ ................................ ...............  38 
+2.6.1.2  Interoperabilidade de Serviços  ................................ ................................ ................................ ............  38 
+2.6.1.3  Interoperabilidade Técnica e Protocolos Suportados ................................ ................................ ..........  39 
+ 
+ 
+ii 2.7 REQUISITOS DE SISTEMA  ................................ ................................ ................................ ...........................  40 
+2.7.1 Arquitetura de Software  ................................ ................................ ................................ ................  40 
+2.7.2 Arquitetura de Sistemas  ................................ ................................ ................................ ................  41 
+2.8 REQUISITOS DE SEGURANÇA E PRIVACIDADE  ................................ ................................ ................................ . 42 
+2.8.1 Arquitetura de Segurança  ................................ ................................ ................................ .............  42 
+2.8.2 Sistema de Autenticação e Autorização com OpenID e SSO  ................................ .........................  44 
+2.8.3 Sistema de Backups  ................................ ................................ ................................ .......................  46 
+3. ESPECIFICAÇÃO DOS VERTICAIS  ................................ ................................ ................................ ...........  48 
+3.1 INTEGRAÇÃO COM A PLATAFORMA DE GESTÃO DE TRANSPORTES PÚBLICOS  ................................ ........................  48 
+3.2 INTEGRAÇÃO COM PLATAFORMA DE MATERIAL CIRCULANTE  ................................ ................................ ...........  49 
+3.3 INTEGRAÇÃO COM PLATAFORMA DE BILHÉTICA  ................................ ................................ .............................  51 
+3.4 INTEGRAÇÃO COM CONTAGEM DE PASSAGEIROS A BORDO  ................................ ................................ ..............  53 
+3.5 INTEGRAÇÃO COM A PLATAFORMA DE PAINÉIS DE MENSAGEM DINÂMICA  ................................ .........................  55 
+3.6 INTEGRAÇÃO COM CARREGADORES ELÉTRICOS  ................................ ................................ ..............................  57 
+3.7 INTEGRAÇÃO DE ESTACIONAMENTO ON-STREET (EUB)  ................................ ................................ ..................  59 
+3.8 INTEGRAÇÃO COM ERP ................................ ................................ ................................ ............................  62 
+3.8.1 Gestão de Recursos Humanos  ................................ ................................ ................................ .......  63 
+3.8.2 Faturação e Contratualização  ................................ ................................ ................................ .......  63 
+3.8.3 Manutenção da Frota  ................................ ................................ ................................ ....................  64 
+3.8.4 Gestão de Stocks e Armazéns  ................................ ................................ ................................ ........  65 
+3.8.5 Análise Operacional de Linhas e Serviços  ................................ ................................ ......................  65 
+3.8.6 Gestão Administrativa e de Performance Interna  ................................ ................................ .........  66 
+3.8.7 Dashboard Global de Desempenho TUB  ................................ ................................ .......................  66 
+3.8.8 Considerações Técnicas  ................................ ................................ ................................ .................  67 
+4. ENTREGÁVEIS E DOCUMENTAÇÃO  ................................ ................................ ................................ ...... 68 
+4.1 MANUAL TÉCNICO DA PLATAFORMA E VERTICAIS  ................................ ................................ ..........................  68 
+4.2 DOCUMENTAÇÃO DOS STANDARDS E MODELOS DE DADOS  ................................ ................................ .............  68 
+4.3 DOCUMENTAÇÃO DAS APIS E INTEGRAÇÕES  ................................ ................................ ................................ . 68 
+4.4 RELATÓRIOS DE TESTES E VALIDAÇÃO  ................................ ................................ ................................ ..........  69 
+4.5 PLANO DE FORMAÇÃO PARA ADMINISTRADORES E UTILIZADORES FINAIS  ................................ ...........................  69 
+4.6 AVALIAÇÃO DE IMPACTO SOBRE A PROTEÇÃO DE DADOS (DPIA) ................................ ................................ ...... 69 
+4.7 DOCUMENTAÇÃO DE CONFORMIDADE NIS2  E CIBERSEGURANÇA  ................................ ................................ ..... 70 
+4.8 RELATÓRIOS DE AUDITORIA DE SEGURANÇA E COMPLIANCE  ................................ ................................ ............  70 
+5. CRONOGRAMA PROJETO E EQUIPA TÉCNICA  ................................ ................................ ......................  71 
+ 
+ 
+iii 5.1 ESTRUTURA DE FASES DO PROJETO  ................................ ................................ ................................ .............  71 
+5.2 MARCOS E ENTREGÁVEIS  ................................ ................................ ................................ ..........................  72 
+5.3 MECANISMOS DE CONTROLO E COMUNICAÇÃO  ................................ ................................ ............................  73 
+6. LICENCIAMENTO  ................................ ................................ ................................ ................................ .. 74 
+ 
+  
+ 
+ 
+iv List a de Abreviaturas ou Acrónimos  
+CB - Concentrador de Bordo  
+CB-SAE  - Computador de Bordo SAE  
+CM - Consola de Bordo do Motorista  
+CMB  - Câmara Municipal de Braga  
+EM - Equipa de Manutenção  
+GC - Gestor de Comunicações  
+IE - Interfaces Externas  
+Ob - Obrigatórios  
+Ob / Op  - Obrigatórios / Opcionais  
+Op - Opcionais  
+OT - Ordem de Trabalho  
+PMO  - Parque de Materiais e Oficinas  
+RTBC  - Requisitos Técnicos Bilhética Central  
+SAE -IP - Sistema de Apoio à Exploração e Informação ao Público  
+SCB  - Sistema Central de Bilhética  
+SCS  - Sistema Central do SAE -IP  
+SSE  - Subsistema de Estação  
+SSEB  - Subsistema Embarcado de Bilhética  
+SSF  - Subsistema de Fiscalização  
+SSF  - Subsistema de Fiscalização  
+SSVA  - Subsistema de Venda Automática  
+TPA  - Terminal de Pagamento Automático  
+Val - Validador  
+ 
+  
+ 
+ 
+v List a de Figuras  
+Figura 1  - Transportes Urbanos de Braga  ................................ ................................ .................  1 
+Figura 2 - Braga Metro BUS ................................ ................................ ................................ ......  2 
+Figura 3 - Arquitetura Referência das PGU, segundo a ENTI  ................................ ......................  8 
+ 
+  
+ 
+ 
+vi List a de Símbolos  
+€ Euro  
+km Quil ómetro  
+m2 Metro quadrado  
+  
+  
+ 
+ 
+vii List a de Tabelas  
+Tabela 1 - Requisitos de Dashboards de Visualização  ................................ .............................  11 
+Tabela 2 - Requisitos de Backoffice  ................................ ................................ ........................  16 
+Tabela 3 - Requisitos de Data Lake & Data Warehouse ................................ ............................  19 
+Tabela 4 – Requisitos de Serviço de Monitorização da Ingestão  ................................ ...............  21 
+Tabela 5 - Requisitos de Motor de Ingestão de Dados (baseados em jobs)  ...............................  23 
+Tabela 6 - Requisitos de Motor de Ingestão de Dados (baseados em no -code)  .........................  25 
+Tabela 7 - Requisitos de Motor de Ingestão de Dados (baseado em Inteligência Artificial)  ........  26 
+Tabela 8 - Requisitos de Analíticas  ................................ ................................ .........................  28 
+Tabela 9 - Requisitos de Portal Público  ................................ ................................ ...................  31 
+Tabela 10 – Requisitos de Portal de Dados Abertos  ................................ ................................ . 33 
+Tabela 11 - Requisitos de Inteligência Artificial  ................................ ................................ .......  36 
+Tabela 12 - Requisitos de Interoperabilidade de Dados  ................................ ...........................  38 
+Tabela 13 - Requisitos de Interoperabilidade de Serviços  ................................ ........................  39 
+Tabela 14 - Requisitos de Interoperabilidade Técnica e Protocolos Suportados  .......................  39 
+Tabela 15 - Requisitos de Arquitetura de Software  ................................ ................................ .. 40 
+Tabela 16 - Requisitos de Arquitetura de Sistemas  ................................ ................................ . 41 
+Tabela 17 - Requisitos da Arquitetura de Segurança  ................................ ...............................  43 
+Tabela 18 - Requisitos do Componente de Autenticação e Autorização  ................................ ... 45 
+Tabela 19 - Requisitos do Sistema de Backups  ................................ ................................ .......  47 
+Tabela 20 - Requisitos da Integração com a Plataforma de Gestão de transportes públicos  ..... 48 
+Tabela 21 – Requisitos da Integração com Plataforma de Material Circulante  ..........................  50 
+Tabela 22 – Requisitos da Integração com Plataforma de Bilhética  ................................ ..........  52 
+Tabela 23 - Requisitos da Integração com Contagem de Passageiros a Bordo  .........................  54 
+Tabela 24 - Requisitos da Integração com a Plataforma de Painéis de Mensagem Dinâmica  .... 56 
+ 
+ 
+viii Tabela 25 - Requisitos da Integração com Carregadores Elétricos  ................................ ...........  57 
+Tabela 26 - Requisitos da Integração de Estacionamento On -Street (EUB)  ...............................  60 
+ 
+ 
+ 
+ 
+1 1. Enquadramento Geral  
+Os Transportes Urbanos de Braga (TUB) constituem a principal entidade responsável pela 
+mobilidade urbana no município de Braga, assegurando a operação de transportes públicos 
+coletivos e serviços associados à mobilidade sustentável.  
+ 
+Figura 1 - Transportes Urbanos de Braga  
+A sua atuação tem vindo a ser marcada por uma forte aposta na modernização da frota, na 
+digitalização dos serviços, na melhoria contínua da experiência do utilizador e mais 
+recentemente no projeto transformado que é o BRT de Braga, sendo assim um dos opera dores 
+de referência no contexto nacional.  
+No seguimento desta estratégia de transformação digital, o presente projeto visa a 
+implementação de uma plataforma unificadora de mobilidade, com o objetivo de agregar, 
+monitorizar e gerir todos os sistemas operacionais dos TUB, incluindo autocarros, 
+estac ionamento, semáforos, sistema BRT ( Bus Rapid Transit ), carregadores elétricos, bilhética, 
+contagem de passageiros, entre outros.  
+
+ 
+ 
+2  
+Figura 2 - Braga Metro BUS  
+Esta plataforma deverá permitir uma visão holística, em tempo real, da operação dos diferentes 
+sistemas de mobilidade, promovendo uma gestão mais eficaz, eficiente, integrada e orientada 
+por dados.  
+A capacidade de cruzar informação de diversas fontes e domínios operacionais num único ponto 
+de controlo permitirá aos TUB melhorar a tomada de decisão, antecipar necessidades 
+operacionais, otimizar recursos e reforçar a qualidade dos serviços prestados à população.  
+1.1 Objetivo do Documento  
+Este documento define as especificações técnicas a observar na conceção, desenvolvimento e 
+integração da Plataforma de Mobilidade dos TUB, assegurando o alinhamento com:  
+• As boas práticas de interoperabilidade e arquitetura modular promovidas pela Estratégia 
+Nacional de Territórios Inteligentes (ENTI);  
+• A Arquitetura de Referência para Plataformas de Gestão Urbana (ARPGU);  
+• As normas e modelos abertos definidos pela AMA, como os Smart Data Models  e o 
+protocolo NGSI -LD. 
+O documento será estruturado por verticais funcionais, cada um representando uma área de 
+atuação ou sistema a integrar, e incluirá requisitos funcionais, técnicos e operacionais para cada 
+uma dessas áreas.  
+1.2 Verticais a considerar  
+As áreas verticais a integrar na plataforma abrangem, entre outras:  
+• Semáforos;  
+• Material circulante;  
+• Bilhética;  
+
+ 
+ 
+3 • Painéis de Informação ao Público (interiores e exteriores);  
+• Contagem de Passageiros;  
+• Carregadores Elétricos;  
+• Estacionamento On-Street ; 
+• Integração com o ERP.  
+Estes verticais serão detalhados em capítulos próprios, com os respetivos requisitos de 
+integração, funcionalidades esperadas e mecanismos de interoperabilidade com a plataforma 
+central.  
+  
+ 
+ 
+4 2. Plataforma de Gestão Urbana  
+A Plataforma de Gestão Urbana (PGU) é um sistema integrado concebido para apoiar as cidades 
+e territórios inteligentes, promovendo a eficiência operacional, a sustentabilidade e a tomada de 
+decisões baseadas em dados. Esta plataforma surge como resposta à crescente complexidade 
+da gestão urbana, onde a interoperabilidade entre sistemas, a análise de grandes volumes de 
+dados e a prestação de serviços digitais são fatores críticos de sucesso.  
+2.1 Plataforma Urbana - Contexto e Objetivos  
+A Plataforma de Gestão Urbana (PGU) é um sistema integrado concebido para apoiar as cidades 
+e territórios inteligentes, promovendo a eficiência operacional, a sustentabilidade e a tomada de 
+decisões baseadas em dados. Esta plataforma surge como resposta à crescente complexidade 
+da gestão urbana, onde a interoperabilidade entre sistemas, a análise de grandes volumes de 
+dados e a prestação de serviços digitais são fatores críticos de sucesso.  
+O presente caderno de especificações técnicas tem como principal objetivo definir os requisitos 
+funcionais, técnicos e operacionais para a implementação da PGU, assegurando que o projeto 
+esteja alinhado com as melhores práticas nacionais e europeias. As es pecificações abordam 
+temas como arquitetura de sistemas, segurança, governança de dados, interoperabilidade, 
+qualidade de serviço e requisitos legais.  
+A PGU visa atender aos seguintes objetivos estratégicos:  
+• Apoio à Tomada de Decisão:  Fornecer análises em tempo real e relatórios preditivos 
+com base em dados integrados;  
+• Interoperabilidade:  Assegurar a integração entre plataformas verticais municipais, 
+regionais e nacionais através de padrões abertos como NGSI -LD e OASC MiMs;  
+• Sustentabilidade:  Promover a eficiência energética e a otimização de recursos urbanos;  
+• Experiência do Cidadão:  Facilitar o acesso a serviços digitais personalizados e 
+integrados;  
+• Reutilização de Componentes Públicos Digitais:  Utilizar soluções partilhadas, como a 
+Autenticação.gov, a iAP (Interoperabilidade na Administração Pública) e o Catálogo de 
+Dados da AP.   
+ 
+ 
+5 Este enquadramento estratégico garante que a PGU seja uma solução alinhada com políticas 
+públicas, interoperável com outros sistemas municipais e regionais e aderente a padrões 
+nacionais e internacionais.  
+2.2 Referências Normativas e Técnicas  
+Esta seção descreve as principais normas, regulamentos e padrões técnicos que fundamentam 
+o desenvolvimento da Plataforma de Gestão Urbana (PGU). Estas referências são essenciais 
+para garantir conformidade legal, interoperabilidade com sistemas públicos e adoção de boas 
+práticas de mercado.  
+Regulamentação  
+Inclui os principais quadros legais aplicáveis:  
+• RGPD e Lei n.º 58/2019: Define  os princípios e obrigações para o tratamento de dados 
+pessoais, assegurando a proteção da privacidade e a segurança da informação ( 
+https://eur -lex.europa.eu/eli/reg/2016/679/oj?locale=pt  | 
+https://diariodarepublica.pt/dr/detalhe/lei/58 -2019 -123815982  ); 
+• Lei n.º 36/2011 (Normas Abertas) : Estabelece o uso obrigatório de normas abertas nos 
+sistemas e serviços de tecnologias da informação na Administração Pública 
+(https://files.dre.pt/1s/2011/06/11800/0359903600.pdf ).  
+Padrões Técnicos  
+Promovem a interoperabilidade e a qualidade na troca de dados:  
+• DCAT -AP (Catálogo de Dados):  Padrão europeu para a descrição de conjuntos de 
+dados, facilitando a descoberta e reutilização de dados públicos 
+(https://semiceu.github.io/DCAT -AP/); 
+• EIF4SCC (Interoperabilidade):  Quadro europeu que orienta a interoperabilidade entre 
+serviços públicos digitais ( https://joinup.ec.europa.eu/collection/nifo -national -
+interoperability -framework -observatory ); 
+• NGSI -LD (FIWARE):  Modelo de gestão de dados contextuais, promovendo a integração 
+entre soluções de cidades inteligentes ( https://fiware -
+datamodels.readthedocs.io/en/stable/ngsi -ld_howto/ ). 
+ 
+ 
+6 Normas Técnicas  
+Definem formatos e protocolos fundamentais para a construção da PGU:  
+• Smart Data Models:  Conjunto de modelos de dados abertos para aplicações em cidades 
+inteligentes ( https://smartdatamodels.org/ ); 
+• OASC MiMs:  Conjunto de Mecanismos Mínimos de Interoperabilidade ( Minimum 
+Interoperability Mechanisms - MiMs ) definidos pela Open & Agile Smart Cities (OASC) 
+(https://oascities.org/minimal -interoperability -mechanisms/ ).  
+2.3 Descrição Geral e Componentes Principais  
+A Plataforma de Gestão Urbana (PGU) é concebida como um ecossistema modular, integrado e 
+escalável, que centraliza a gestão de múltiplos domínios urbanos, facilitando a 
+interoperabilidade e a análise de grandes volumes de dados em tempo real. Esta arquitet ura 
+modular permite uma expansão gradual e uma fácil adaptação às necessidades futuras das 
+cidades inteligentes.  
+• Dashboard de Visualização: Área interativa centrada num mapa dinâmico, que 
+apresenta em tempo real a informação proveniente de cada domínio ou vertical 
+integrado, como mobilidade, ambiente e segurança. O dashboard oferece filtros, 
+camadas e painéis de contexto, permitindo análises c omparativas e acompanhamento 
+de indicadores -chave de desempenho (KPIs) ; 
+• Área de Backoffice: Interface administrativa dedicada à configuração da plataforma. 
+Permite a gestão de parâmetros de funcionamento, definição de permissões de acesso, 
+integração de novos domínios e configuração de alarmes e notificações. Esta área 
+também centraliza a gestão de utilizadores e logs de auditoria, bem como, permite a 
+visualização e geração de alarmes da PGU para os administradores ; 
+• Data Lake: Sistema de armazenamento federado, projetado para armazenar grandes 
+volumes de dados estruturados e não estruturados. Suporta múltiplos formatos (CSV, 
+JSON, Parquet) e integra -se com sistemas de big data e analytics. Os dados são 
+armazenados em formato Sma rt Data Models para garantir a interoperabilidade ; 
+ 
+ 
+7 • Gestão de Utilizadores: A gestão de utilizadores é um componente essencial para o 
+ecossistema de identidade, autorização e autenticação da PGU. Assim, a gestão de 
+utilizadores é centralizada e implementada por mecanismos baseados em oAuth 2.0 ; 
+• APIs de Interoperabilidade: Conjunto de interfaces programáveis (APIs) que garantem a 
+comunicação segura e eficiente entre plataformas verticais e horizontais. As APIs 
+seguem padrões abertos como NGSI -LD e são documentadas em formato OpenAPI. 
+Suportam integrações via MQTT, HTTP,  Web Sockets, entre outras ; 
+• Módulos de Análise e Business Intelligence (BI): Os módulos de BI fornecem painéis 
+interativos, gráficos dinâmicos e relatórios exportáveis em formatos -padrão (CSV, PDF, 
+XLSX). A ferramenta deve ser user -friendly, oferecendo uma interface intuitiva para que 
+os utilizadores possam explorar dados e gerar r elatórios com facilidade. É possível criar 
+consultas personalizadas e construir relatórios dinâmicos com base em SQL, além de 
+realizar análises em tempo real, alinhadas com as práticas modernas de BI e supor tadas 
+por frameworks adaptadas para integrações simples com bancos de dados relacionais e 
+APIs ; 
+• Inteligência Artificial (IA): Componente integrado e nativo, expandindo as capacidades 
+analíticas da PGU:  
+• Chatbot de Apoio: Assistente interativo para exploração e interpretação dos 
+dados armazenados ; 
+• Geração de Visualizações Avançadas: Criação automática de gráficos e 
+dashboards com base nos dados armazenados no Data Lake ; 
+• Envio Automatizado: Possibilita o envio de explicações detalhadas de cartões e 
+painéis por e -mail, além da geração automática de relatórios periódicos para 
+facilitar o acompanhamento técnico ; 
+• Integração com LLM (Large Language Models): Potencia consultas inteligentes 
+em linguagem natural utilizando modelos cloud  ou on-premises . 
+ 
+ 
+8 Esta estrutura modular e compatível com padrões abertos assegura escalabilidade e integração 
+contínua com sistemas verticais, proporcionando uma solução de gestão urbana completa e 
+eficiente.  
+2.4 Arquitetura de Referência e Camadas  
+A Plataforma de Gestão Urbana (PGU) seguirá a arquitetura de referência definida no documento 
+Arquitetura de Referência para Plataformas de Gestão Urbana (ARPGU) 
+(https://www.arte.gov.pt/documents/24077/320185/Arquitetura+Refer%C3%AAncia_vRCM_V2
+.pdf) , garantindo que a solução esteja alinhada com as melhores práticas nacionais e europeias 
+em termos de interoperabilidade, escalabilidade e segurança.  
+ 
+Figura 3 - Arquitetura Referência das PGU, segundo a ENTI  
+Esta arquitetura organiza os componentes principais em camadas, promovendo a modularidade 
+e a eficiência na gestão de serviços urbanos.  
+2.4.1  Princípios Arquiteturais  
+A arquitetura da PGU é orientada por princípios fundamentais que asseguram sua robustez e 
+adaptabilidade:  
+
+ 
+ 
+9 • Modularidade:  Estrutura baseada em micro -serviços, permitindo escalabilidade, 
+substituição independente de componentes e facilidade de manutenção ; 
+• Interoperabilidade:  Alinhamento com padrões abertos como NGSI -LD e APIs REST, 
+possibilitando a integração com múltiplas plataformas verticais ; 
+• Reutilização:  Integração com serviços públicos digitais, como Autenticação.gov e iAP, 
+reduzindo redundâncias e custos ; 
+• Escalabilidade:  Arquitetura distribuída, com balanceamento de carga e processamento 
+paralelo, garantindo alto desempenho mesmo com grande volume de dados ; 
+• Segurança:  Implementação de protocolos de segurança como TLS 1.2+, autenticação 
+OAuth 2.0, controle de acessos baseado em funções (RBAC) e registo detalhado de 
+auditorias.  
+2.4.2  Estrutura de Camadas  
+A arquitetura da PGU é organizada em três camadas horizontais  e três camadas verticais , cada 
+uma desempenhando papéis críticos para o funcionamento integrado da plataforma:  
+• Camadas Horizontais:  
+• Camada de Fontes de Dados: Coleta de dados a partir de sensores IoT , 
+plataformas verticais (como mobilidade e ambiente) e portais externos 
+(Dados.gov). Suporte a protocolos como MQTT, HTTP e AMQP ; 
+• Camada de Processamento de Dados: Utiliza um Data Lake para armazenar 
+grandes volumes de dados em formatos como JSON, Parquet e CSV, promovendo 
+análises avançadas. Inclui um Orion Context Broker baseado em FIWARE para 
+processamento em tempo real ; 
+• Camada de Serviços: Disponibiliza funcionalidades através de APIs OpenAPI, 
+dashboards analíticos e portais de dados abertos, permitindo que técnicos e 
+gestores acedam a insights de forma eficiente.  
+• Camadas Verticais:  
+ 
+ 
+10 • Camada de Interoperabilidade: Proporciona comunicação entre serviços através 
+de APIs normalizadas (NGSI -LD, OASC MiMs), facilitando a integração com 
+sistemas municipais e nacionais ; 
+• Camada de Serviços Partilhados: Oferece funcionalidades comuns, como 
+autenticação federada via Autenticação.gov, envio de notificações (iAP 
+Notificações) e mecanismos de pagamento ; 
+• Camada de Gestão e Segurança: Implementa mecanismos de segurança 
+essenciais, incluindo controlo de acessos com permissões hierárquicas, 
+encriptação de dados e geração de logs de auditoria para rastreabilidade e 
+conformidade com o RGPD e a Lei n.º 58/2019.  
+2.5 Componentes da Plataforma  
+Este capítulo descreve os principais componentes funcionais e tecnológicos que constituem a 
+Plataforma de Gestão Urbana, detalhando a sua organização, responsabilidades e interações. A 
+plataforma é concebida segundo uma abordagem modular e escalável, permi tindo a integração 
+progressiva de novos serviços, verticais e fontes de dados, garantindo simultaneamente 
+interoperabilidade, desempenho e segurança.  
+Os componentes são organizados em componentes estruturais, que asseguram o 
+funcionamento nuclear da plataforma, e outras componentes do projeto, suportando a interação 
+com cidadãos, entidades externas e reutilização de dados, nomeadamente através de portai s 
+públicos, dados abertos e mecanismos avançados de inteligência artificial.  
+2.5.1  Componentes Estruturais  
+Os componentes estruturais correspondem ao núcleo funcional da Plataforma de Gestão 
+Urbana, assegurando a ingestão, armazenamento, processamento, análise e visualização de 
+dados provenientes dos diferentes verticais urbanos. Estes componentes são críticos para o 
+correto funcionamento da plataforma, suportando operações em tempo real, análises históricas 
+e mecanismos de monitorização contínua.  
+Dentro dest as componentes assume particular relevância a camada de ingestão de dados, 
+responsável por garantir a fiabilidade, qualidade e continuidade dos fluxos de informação 
+ 
+ 
+11 provenientes de sistemas internos e externos. Esta camada é composta por serviços 
+especializados, descritos nas secções seguintes.  
+2.5.1.1 Dashboards de Visualização  
+Este módulo define a experiência do utilizador na plataforma, garantindo uma navegação 
+intuitiva e acesso eficiente às funcionalidades disponíveis. Foca -se na apresentação clara das 
+informações, na acessibilidade e na responsividade da aplicação.  
+Principais Características:  
+• Design intuitivo e responsivo, adaptado a diferentes dispositivos ; 
+• Uso de temas claros e escuros para melhor acessibilidade ; 
+• Componentes interativos como gráficos, tabelas e mapas ; 
+• Personalização da interface com dashboards configuráveis ; 
+• Navegação fluída entre os diferentes módulos da plataforma ; 
+• Gestão de permissões para controlo de acessos e funcionalidades ; 
+• Suporte a diferentes idiomas para acessibilidade global.  
+ 
+Tabela 1 - Requisitos de Dashboards de Visualização  
+# Característica  Descrição  
+#R.UI.01  Layout Geral  Disponibiliza um mapa interativo, com separadores de navegação entre os 
+módulos ativos na Plataforma.  
+Esta estrutura facilita a visualização geográfica dos dados e a mudança 
+rápida entre diferentes modos de utilização (tempo real, cenários, análises, 
+indicadores -chave).  
+#R.UI.02  Mapa Interativo  Permite a existência de múltiplos marcadores ou ícones que representam 
+locais ou dispositivos (sensores, pontos de interesse, etc.).  
+ 
+ 
+12 Oferece funcionalidades de zoom  e pan , possibilitando a exploração de 
+diferentes áreas geográficas de forma detalhada.  
+#R.UI.03  Marcadores e 
+Clusters  Garante a apresentação de marcadores, que podem ser agregados em 
+clusters nas zonas de maior densidade.  
+Esta funcionalidade melhora a legibilidade do mapa, evitando 
+sobreposição de ícones e permitindo ao utilizador “desagrupar” os pontos 
+ao aproximar o zoom.  
+#R.UI.04  Side Panel  Disponibiliza um painel lateral com filtros, estatísticas e controlos de 
+camadas.  
+Garante também a apresentação de KPIs e resumos relevantes para 
+suporte à tomada de decisões em tempo real.  
+#R.UI.05  Adaptabilidade do 
+Side Panel  O side panel  reage à informação filtrada no dashboard da plataforma, tendo 
+em consideração os verticais e camadas ativadas a cada momento.  
+#R.UI.06  Interações com o 
+mapa  Permite que o utilizador clique em cada marcador para aceder a 
+informações detalhadas (estado, métricas, histórico).  
+#R.UI.07  Navegação no mapa  Facilita a navegação através de zoom  e pan , bem como a alternância entre 
+camadas de dados. Estas interações suportam o diagnóstico rápido de 
+problemas e a análise individualizada.  
+#R.UI.08  Live Map  Fornece visualização em tempo real do estado de cada ponto, refletindo 
+alterações (e.g. dispositivos offline /online , alterações de desempenho).  
+Permite monitorizar a operação de forma contínua e reagir rapidamente a 
+eventos críticos.  
+ 
+ 
+13 #R.UI.09  Motores de Mapa  Fornece diferentes motores de mapas, tendo em consideração as 
+necessidades do território e possibilita a alternância entre eles.  
+Suporta, pelo menos, OpenStreetMaps e Google Maps (incluindo, 
+obrigatoriamente, Street View).  
+#R.UI.10  Camadas de Mapa  Possibilita, para todos os motores de mapa disponíveis, a apresentação 
+em, pelo menos, três camadas distintas: Base, Terreno e Satélite.  
+#R.UI.11  Gestão de camadas  Fornece um gestor de camadas SIG e permite a adição de polígonos, linhas 
+ou pontos para análise imediata de todos os domínios ativos nessa área de 
+análise.  
+#R.UI.12  Criação de camadas 
+nativas  Permite a definição de uma camada como nativa à plataforma, isto é, após 
+criada uma camada nova, a gosto do utilizador, este poderá gravá -la e 
+defini -la como nativa à plataforma, caso seja administrador.  
+#R.UI.13  Personalização de 
+camadas  Permite ao utilizador a criação de camadas ao seu gosto e da gravação das 
+mesmas como as suas próprias camadas ficando disponíveis na sua área 
+pessoal.  
+#R.UI.14  Importação de 
+camadas  A plataforma permite a importação de múltiplas camadas em simultâneo 
+nos formatos GeoJSON, XLS, CSV, Mapinfo,  ESRI shapefile , KMLs, tal como 
+o consumo de serviços WMS e WFS (OGC), com vista leitura e análise no 
+mapa.  
+#R.UI.15  Exportação de 
+camadas  A plataforma permite a exportação de camadas nos formatos GeoJSON, 
+XLS, WMS e WFS (OGC), CSV, Mapinfo,  ESRI shapefile , KMLs.  
+#R.UI.16  Expansão da zona de 
+análise  Aquando da criação de pontos e linhas, permite a atribuição de um raio de 
+análise à volta dos mesmos, potenciando a expansão da zona de análise.  
+ 
+ 
+14 #R.UI.17  Visibilidade das 
+camadas  Permite esconder ou apresentar camadas em cima do mapa conforme o 
+utilizador preferir, tal como diferenciar visualmente as camadas por cores 
+únicas e com identificação clara da tipologia de atributos dentro destas 
+(linhas, pontos, polígonos, heatmaps , buildings , etc).  
+#R.UI.18  Ordenação das 
+camadas  Permite alterar a ordem das camadas em sobreposição em cima do mapa.  
+#R.UI.19  Filtros compostos em 
+camadas  Permite ao utilizador criar filtros complexos entre atributos e ou camadas 
+de informação por pedidos de condições AND  ou OR, em diferentes níveis 
+de hierarquia e priorização das condições aplicadas, que traduzam 
+resultados de análise no topo do mapa e painéis associados.  
+#R.UI.20  Filtros espaciais 
+entre camadas  Capacidade de processar filtros espaciais entre camadas, aplicando uma 
+matriz 3x3 de relações espaciais entre camadas que contenham pontos, 
+linhas ou polígonos, que traduzam resultados em condições 
+parametrizadas por perto/longe, dentro/fora, contém / não contém, 
+intersecta / não intersecta.  
+#R.UI.21  Filtros aos atributos 
+de camadas  Capacidade de processar filtros aos atributos de uma camada de acordo 
+com as suas propriedades numéricas, textuais e temporais, definindo 
+condições específicas para cada , nomeadamente:  
+- Numéricas: maior que / menor que / igual a / diferente de  
+- Textuais: igual a / diferente de / contém / começa com / termina 
+com  
+- Temporais: igual a / mais cedo que / mais tarde que / entre / e 
+outras relações relativas a períodos específicos de tempo (dias, 
+semanas, meses, anos, período de tempo personalizado)  
+#R.UI.22  Criação de camadas 
+resultantes de 
+filtragens de Permite a definição de uma camada como nativa à plataforma a partir de 
+uma camada existente, intencionalmente filtrada, pelo utilizador, através 
+dos seus atributos e ou em relação com outras camadas disponíveis para 
+ 
+ 
+15 atributos e ou 
+camadas  tal, podendo o utilizador gravá -la e defini -la como nativa à plataforma, caso 
+seja administrador ou tenha permissões para tal.  
+#R.UI.23  Visualização de 
+camadas em tabela  Permite a visualização de camadas num componente de tabela, mais 
+propriamente a discriminação dos atributos de uma camada e respetivos 
+dados em colunas de tabela, permitindo não só a visualização mas também 
+a manipulação destes dados via ordenação, ocultaç ão de 
+colunas/atributos, mudança de posição de colunas/atributos, e cálculos 
+aritméticos (SUM, AVG, MAX, MIN, COUNT) aplicados a atributos 
+numéricos.  
+#R.UI.24  Partilha de camadas  Permite a partilha de camadas criadas entre utilizadores da plataforma.  
+#R.UI.25  Definição de 
+camadas base  Permite a definição, via configuração, de camadas base disponíveis e 
+presentes para todos os utilizadores da plataforma.  
+#R.UI.26  Edifícios 3D  Fornece uma camada de apresentação de edifícios 3D adicionada ao mapa 
+existente com integração nativa e coerente com a restante informação que 
+represente a informação do edifício (número de pisos, tipo de edifício, etc.).  
+#R.UI.27  Escalabilidade e 
+Desempenho  Exige capacidade de gestão de grandes volumes de dados 
+georreferenciados, garantindo desempenho fluido mesmo com múltiplos 
+utilizadores em simultâneo.  
+#R.UI.28  Cache  e Velocidade 
+de Carregamento  Inclui mecanismos de cache  para otimizar os tempos de resposta e 
+carregamento da informação.  
+#R.UI.29  Controlo de Acesso e 
+Segurança  Implementa gestão de permissões e perfis de utilizador (administrador, 
+gestor, etc.).  
+#R.UI.30  Integridade de Dados  Garante a segurança e integridade dos dados, assegurando que apenas 
+utilizadores autorizados possam editar, visualizar ou exportar informações.  
+ 
+ 
+16 #R.UI.31  Tema da Plataforma  A plataforma está disponível em temas escuros e claros.  
+#R.UI.32  Alarmística de 
+ingestão  O dashboard da plataforma deverá receber notificações relevantes no 
+contexto da ingestão de dados.  
+Estas notificações estão apenas acessíveis a administradores.  
+#R.UI.33  Acesso Federado  A plataforma suporta acesso federado dos utilizadores de todo o território 
+sem terem de aceder a websites alternativos e/ou criar contas em portais 
+diferentes.  
+2.5.1.2 Backoffice  
+Este módulo fornece uma interface centralizada para a gestão e operação da plataforma, 
+garantindo um controlo eficiente sobre os dados, permissões e configurações do sistema. Foca -
+se na usabilidade, segurança e integração com diferentes serviços urbanos, p ermitindo a 
+administração simplificada da infraestrutura digital da cidade.  
+Principais Características:  
+• Registo e auditoria de atividades , permitindo rastreamento detalhado das ações 
+realizadas no sistema.  
+• Personalização da experiência do utilizador , incluindo temas claros e escuros e opções 
+de configuração avançadas.  
+• Suporte multilíngue , garantindo acessibilidade  a utilizadores de diferentes regiões.  
+Tabela 2 - Requisitos de Backoffice  
+# Característica  Descrição  
+#R.BO.01  Gestão de Dados  Possibilidade de visualizar, editar e exportar dados de diferentes 
+fontes, com suporte a formatos como JSON, CSV, GeoJSON, entre 
+outros.  
+ 
+ 
+17 #R.BO.02  Relatórios e Auditoria  Geração automática de relatórios sobre o estado da plataforma, 
+registo de eventos e histórico de acessos.  
+#R.BO.03  Auditoria de chamadas à 
+API O backoffice disponibiliza um mecanismo de auditoria do acesso 
+às API do sistema e da PGU.  
+#R.BO.04  Exportação massiva  O backoffice tem a capacidade de exportar massivamente 
+conjuntos de dados.  
+#R.BO.05  Exportação massiva 
+assíncrona  O backoffice  tem a capacidade de exportar assincronamente 
+grandes volumes de informação para garantir que o utilizador pode 
+navegar livremente sem ter que aguardar pela exportação.  
+Aquando do final da exportação o backoffice despoleta um email 
+com o término da tarefa.  
+#R.BO.06  Integração com 
+Sensores IoT  Exibição de dados recolhidos de dispositivos IoT em tempo real, 
+permitindo análise de eventos e estado dos sensores na cidade.  
+#R.BO.07  Notificações e Alertas  Configuração de notificações para eventos críticos, com 
+possibilidade de envio por e -mail ou outros sistemas.  
+#R.BO.08  Histórico de Alterações  Registo detalhado de todas as alterações feitas na plataforma, 
+permitindo rastreabilidade e auditoria de ações.  
+#R.BO.09  Suporte Multilingue  Interface disponível em múltiplos idiomas, garantindo 
+acessibilidade para diferentes públicos.  
+#R.BO.10  Gestão de Configurações  Painel administrativo para configurar parâmetros globais da 
+plataforma, como política de retenção de dados, regras de acesso 
+e definições de API.  
+ 
+ 
+18 Permite ainda designar um proprietário pelo conjunto de dados 
+responsável pela sua qualidade.  
+2.5.1.3 Data Lake & Data Warehouse  
+A camada de armazenamento de dados é responsável por garantir a persistência, organização e 
+acessibilidade das informações utilizadas no sistema. Esta camada é composta por duas 
+componentes principais : 
+1. Data Lake  – Responsável pelo armazenamento de dados brutos e semiestruturados de 
+diversas fontes, permitindo a ingestão de grandes volumes de informação sem 
+necessidade imediata de modelação ou estruturação. O Data Lake  suporta múltiplos 
+formatos (JSON, CSV, Parquet, XML) e permite integração com fontes de dados externas.  
+2. Data Warehouse  – Projetado para fornecer um ambiente estruturado e otimizado para 
+análises, garantindo consultas rápidas e eficientes sobre dados organizados. A Data 
+Warehouse  agrega, transforma e estrutura os dados provenientes do Data Lake  para 
+possibilitar análises avançadas e geração de relatórios.  
+Além disso, a camada de armazenamento  é integrada com a infraestrutura de ingestão de dados, 
+permitindo a orquestração de ETL através da mesma. Essa abordagem garante que os dados 
+sejam colecionados, transformados e armazenados de maneira eficiente, atendendo aos 
+requisitos de escalabilidade e desempenho.  
+• Objetivos da Camada de Armazenamento:  
+• Garantir alta disponibilidade e confiabilidade dos dados.  
+• Suportar diferentes tipos de dados (estruturados, semiestruturados e não 
+estruturados).  
+• Oferecer suporte nativo a geodados e operações espaciais avançadas.  
+• Permitir a integração contínua com APIs externas e ferramentas de BI e analítica (via 
+integração com camada respetiva).  
+• Assegurar conformidade com normas de segurança e privacidade de dados.  
+ 
+ 
+19 • Otimizar consultas analíticas por meio de técnicas de particionamento, indexação e 
+caching . 
+Este documento detalha os requisitos funcionais e técnicos necessários para a implementação 
+da camada de armazenamento, garantindo eficiência, escalabilidade e flexibilidade na gestão 
+dos dados do sistema.  
+Tabela 3 - Requisitos de Data Lake & Data Warehouse  
+# Característica  Descrição  
+#R.DL. 01 Suporte para Dados Espaciais  O sistema suporta consultas e armazenamento de dados 
+geoespaciais, incluindo pontos, linhas, polígonos e operações 
+de geoprocessamento.  
+#R.DL. 02 Suporte a Índices Geoespaciais  O sistema utiliza índices para otimizar a pesquisa e pesquisas 
+espaciais e melhorar a performance em grandes volumes de 
+dados.  
+#R.DL. 03 Suporte a Consultas Geográficas 
+Avançadas  O sistema permite operações de interseção, buffer , distância, 
+agregação espacial e análise geográfica . 
+#R.DL. 04 Estruturação do 
+Armazenamento  O Data Warehouse  armazena dados estruturados e otimizados 
+para consulta rápida, enquanto o Data Lake  armazena a 
+informação harmonizada e estruturada suportando também 
+dados não estruturados.  
+#R.DL. 05 Integração com Mecanismos de 
+Ingestão  O sistema permite integração com a camada de ingestão e 
+suportar ingestão de dados via  ETL para processamento e 
+transformação antes do carregamento na Data Warehouse . 
+#R.DL. 06 Suporte a Séries Temporais  O sistema suporta armazenamento e análise de dados 
+temporais, garantindo escalabilidade e desempenho.  
+ 
+ 
+20 #R.DL. 07 Replicação e Alta 
+Disponibilidade  O Data Lake  e Data Warehouse  oferecem suporte a replicação 
+assíncrona e síncrona  para garantir a disponibilidade dos 
+dados, permitindo failover  automático . 
+#R.DL. 08 Gestão de Particionamento de 
+Dados  O sistema suporta particionamento para melhorar a 
+performance de consultas em tabelas muito grandes, 
+reduzindo a latência de acesso.  
+#R.DL. 09 Suporte a Dados Não 
+Estruturados  O Data Lake  e Data Warehouse  permitem armazenamento e 
+indexação eficiente de dados semiestruturados e não 
+estruturados , incluindo logs , imagens e documentos.  
+#R.DL. 10 Indexação e Otimização de 
+Performance  O sistema suporta a criação de índices compostos, índices 
+parciais e materialized views , garantindo a otimização da 
+performance  em consultas analíticas.  
+#R.DL. 11 Suporte a Modelação OLAP  A Data Warehouse  suporta esquema de estrela , otimizando o 
+armazenamento e a consulta de dados multidimensionais.  
+#R.DL. 12 Integração com Ferramentas de 
+BI A plataforma permite integração direta com ferramentas de 
+visualização e análise.  
+#R.DL. 13 Atualização Incremental  O sistema permite ETL incremental , evitando recálculo 
+completo de tabelas de factos ao atualizar novos dados.  
+2.5.1.4  Ingestão de Dados  
+Este módulo é responsável por gerir a ingestão de dados na plataforma, garantindo fiabilidade, 
+disponibilidade e monitorização contínua das fontes. Suporta múltiplos métodos de ingestão, 
+incluindo push e polling, tendo ainda a capacidade de orquestração de  processos.  
+Principais Características:  
+• Suporte a push  (dispositivos enviam dados ativamente).  
+• Suporte a polling  (sistema consulta fontes periodicamente).  
+ 
+ 
+21 • Orquestração de processos de ingestão.  
+• Monitorização de uptime  e disponibilidade dos serviços.  
+• Identificação e gestão de falhas na ingestão de dados.  
+• Registo de fontes de dados e estado de cada integração.  
+• Suporte a múltiplos protocolos (HTTP, MQTT, Kafka, flat files , Web Services , APIs, etc.).  
+• Conversão dos modelos de dados de origem para o SmartDataModels.  
+O módulo divide -se em múltiplos serviços que têm como objetivo monitorizar e implementar 
+toda a camada de ingestão de informação.  
+Serviço de Monitorização da Ingestão  
+O Serviço de Monitorização da Ingestão tem como objetivo assegurar a supervisão contínua dos 
+processos de recolha e integração de dados na plataforma. Este serviço permite acompanhar, 
+em tempo real, o estado das diferentes fontes de dados, identificar falh as, degradações de 
+desempenho ou interrupções na ingestão e desencadear mecanismos de alerta e notificação.  
+Este componente é essencial para garantir a qualidade dos dados, a fiabilidade operacional da 
+plataforma e a capacidade de resposta rápida a incidentes, sendo acessível exclusivamente a 
+perfis administrativos.  
+Tabela 4 – Requisitos de Serviço de Monitorização da Ingestão  
+# Característica  Descrição  
+#R.ID.01  Lista de Fontes de Dados  Disponibiliza uma tabela com múltiplas linhas, onde cada linha 
+representa uma fonte de dados distinta (e.g. “On -Street 
+Parking” e “Weather Observed”).  
+Permite visualizar rapidamente os principais detalhes e 
+métricas de cada fonte de dados.  
+#R.ID.02  Colunas de Contacto e Contexto  Apresenta informação sobre a entidade responsável por cada 
+fonte de dados, incluindo detalhes de contacto (e -mail, 
+telefone, URL), para suporte ou esclarecimentos relacionados 
+com a respetiva fonte de dados.  
+ 
+ 
+22 #R.ID.03  Métricas de Disponibilidade e 
+Atualização  Mostra indicadores como “Last Sync”, “7 Days” e “1 Day”, que 
+permitem avaliar a frequência ou sucesso de sincronização e a 
+disponibilidade dos dados num período definido (últimos 7 
+dias, 1 dia, etc.).  
+#R.ID.04  Indicadores de Desempenho  Exibe percentagens ou barras de progresso que refletem o 
+desempenho e a fiabilidade de cada fonte de dados (e.g. 
+uptime  e taxa de sucesso na recolha). Estas métricas ajudam a 
+identificar rapidamente problemas de qualidade ou de 
+consistência.  
+#R.ID.05  Estado Atual (Current Status)  Apresenta o estado atual de cada fonte de dados, usando 
+rótulos como “ Good Performance ”, “Partial Information ”, “No 
+Data”, etc.  
+Desta forma, o utilizador consegue detetar fontes que estejam 
+fora de serviço ou a fornecer dados incompletos.  
+#R.ID.06  Possibilidade de Ordenar e 
+Filtrar  Permite ordenar a lista por qualquer uma das colunas (e.g. por 
+disponibilidade, por estado ou por tipo de fonte), bem como 
+filtrar por critérios específicos (e.g. mostrar apenas fontes com 
+dados em tempo real).  
+#R.ID.07  Alarmística de suporte à 
+ingestão  A camada de ingestão deverá produzir alarmes contextuais no 
+caso de alguma falha em alguma fonte de dados ou em caso de 
+existência de quebra na ingestão.  
+#R.ID.08  Envio de comunicação em caso 
+de falha  Caso algum alarme seja lançado, deve ser enviada uma 
+comunicação para os gestores da plataforma sob a forma de: 
+email e notificação nos demais portais e módulos da 
+plataforma que o justifiquem ( backoffice , dashboard , data 
+lake ). 
+ 
+ 
+23 #R.ID.09  Permissões e Acesso  O serviço de Monitorização da Ingestão está apenas acessível 
+a administradores da plataforma.  
+Motor de Ingestão de Dados (baseado em jobs ) 
+O Motor de Ingestão de Dados baseado em jobs é responsável pela execução de pipelines de 
+ingestão estruturados, recorrendo a processos agendados e orquestrados. Este motor é 
+particularmente adequado para integrações complexas, ingestões periódicas, process os ETL e 
+cenários que exigem controlo rigoroso sobre dependências, estados intermédios e tolerância a 
+falhas.  
+A sua implementação segue as boas práticas definidas pela Arquitetura de Referência da ENTI, 
+permitindo elevada escalabilidade, observabilidade e reutilização de pipelines entre diferentes 
+verticais.  
+Tabela 5 - Requisitos de Motor de Ingestão de Dados  (baseados em jobs)  
+# Característica  Descrição  
+#R.ID.10  Suporte a múltiplos métodos de 
+ingestão  O sistema suporta tanto a ingestão push  (dados enviados pelos 
+dispositivos) quanto polling  (dados recolhidos pelo sistema 
+periodicamente).  
+#R.ID.11  Orquestração  O sistema é baseado num orquestrador de pipelines de dados 
+(Apache Airflow , tal como referido na arquitetura de referência 
+da ENTI) para gerir fluxos de ingestão, garantindo 
+escalabilidade, fiabilidade e monitorização dos processos.  
+#R.ID.12  Divisão de responsabilidades  O sistema suporta o conceito de DAG (Directed Acyclic Graph)  
+que tem como objetivo subdividir as responsabilidades de uma 
+pipeline de ingestão complexa.  
+#R.ID.13  Garantia de entrega de dados  O sistema inclui mecanismos para evitar a perda de dados 
+durante a ingestão, suportando filas e reenvio automático em 
+caso de falha.  
+ 
+ 
+24 #R.ID.14  Integração com múltiplos 
+protocolos  O sistema suporta HTTP, MQTT, Kafka, WebSockets  e outros 
+protocolos relevantes para ingestão de dados em tempo real.  
+#R.ID.15  Integração com outros sistemas 
+e fontes de dados  O sistema suporta a integração com webservices , API, 
+ficheiros de dados ( CSV, JSON, GeoJSON, Excel , etc.) . 
+#R.ID.16  Monitorização contínua  O sistema disponibiliza métricas de ingestão, incluindo taxa de 
+sucesso, latência e erros  por fonte de dados.  
+#R.ID.17  Tratamento de dados em tempo 
+real  O sistema permite o pré-processamento  de dados durante a 
+ingestão, como validação, agregação e normalização.  
+#R.ID.18  Escalabilidade horizontal  O sistema é capaz de escalar dinamicamente a ingestão, 
+distribuindo a carga entre múltiplos nós para evitar degradação 
+de desempenho.  
+#R.ID.19  Processo de ETL  O sistema é capaz de converter os modelos de dados 
+heterogéneos à entrada para modelos standard  em 
+SmartDataModels, publicando -os na arquitetura da 
+plataforma seguindo as boas práticas da EDA ( Event Driven 
+Architecture ) e dos processos de ETL.  
+Motor de Ingestão de Dados (baseado em no-code ) 
+O Motor de Ingestão de Dados baseado em no-code  tem como objetivo simplificar e acelerar a 
+criação de fluxos de ingestão, permitindo que utilizadores com menor especialização técnica 
+configurem integrações de dados de forma visual e intuitiva. Este motor reduz a dependência de 
+desenvolvimento customiza do, promovendo maior agilidade na integração de novas fontes.  
+Este componente é especialmente relevante em contextos de experimentação, provas de 
+conceito e integrações rápidas, mantendo, ainda assim, mecanismos robustos de 
+monitorização, validação e garantia de entrega de dados.  
+ 
+ 
+25 Tabela 6 - Requisitos de Motor de Ingestão de Dados  (baseados em no -code)  
+# Característica  Descrição  
+#R.ID. 20 Suporte a múltiplas fontes de 
+dados  A plataforma de no-code deve suportar ingestão de dados de 
+diversas fontes, incluindo APIs REST, bases de dados, 
+ficheiros, IoT e sistemas de mensagens como Kafka e MQTT.  
+#R.ID. 21 Orquestração de Fluxos de Dados  Permite a criação visual e gestão de pipelines  de dados, com 
+controlo sobre a ordem e fluxo de processamento das 
+informações.  
+#R.ID. 22 Garantia de entrega de dados  Implementa persistência de estado, recuperação automática 
+e suporte a filas para evitar perda de dados em caso de falhas.  
+#R.ID. 23 Processamento de Dados em 
+Tempo Real  Permite transformação, filtragem, agregação e 
+enriquecimento dos dados durante o fluxo de ingestão.  
+#R.ID. 23 Suporte a múltiplos protocolos  Integração com HTTP, FTP, Kafka, MQTT, JDBC, entre outros 
+protocolos, garantindo flexibilidade na ingestão e distribuição 
+dos dados.  
+#R.ID. 24 Monitorização e Auditoria  Registo detalhado de eventos, logs  e métricas de desempenho 
+para monitorizar taxas de sucesso, latência e erros no 
+processamento de dados.  
+#R.ID. 25 Interface de gestão visual  Proporciona um ambiente gráfico para modelação de fluxos de 
+dados, facilitando a configuração e manutenção dos pipelines.  
+#R.ID. 26 Processos de ETL ( Extract, 
+Transform, Load ) Suporte a transformação de dados, incluindo normalização, 
+conversão de formatos e mapeamento para modelos de dados 
+padronizados, como SmartDataModels.  
+Motor de Ingestão de Dados (baseado em Inteligência Artificial)  
+ 
+ 
+26 O Motor de Ingestão de Dados baseado em Inteligência Artificial introduz capacidades 
+avançadas de automatização, inferência e adaptação dos processos de ingestão. Recorre a 
+modelos de IA para interpretar estruturas de dados heterogéneas, sugerir mapeamento s 
+automáticos e otimizar pipelines com base no comportamento histórico e na qualidade dos 
+dados recebidos.  
+Este componente permite reduzir significativamente o esforço de configuração manual, 
+aumentar a robustez da ingestão e melhorar a qualidade dos dados, sendo particularmente 
+adequado para cenários com elevada diversidade de fontes ou formatos de dados.  
+Tabela 7 - Requisitos de Motor de Ingestão de Dados (baseado em Inteligência Artificial)  
+# Característica  Descrição  
+#R.ID. 27 Interface No -Code  para 
+Configuração  O sistema fornece uma interface gráfica que permite aos 
+utilizadores configurar fluxos de ingestão sem necessidade de 
+programação.  
+#R.ID. 28 Inferência Automática de 
+Estrutura de Dados  O sistema utiliza mecanismos de Inteligência Artificial para 
+analisar os dados de entrada e inferir automaticamente o seu 
+esquema, sugerindo transformações necessárias para 
+compatibilização com o modelo de dados de destino 
+(SmartDataModels ). 
+#R.ID. 29 Mapeamento Inteligente de 
+Campos  O sistema permite que os utilizadores validem e ajustem 
+manualmente o mapeamento automático de campos , 
+utilizando sugestões baseadas em IA. 
+#R.ID. 30 Suporte a Múltiplos Tipos de 
+Dados  O sistema suporta estruturas de dados complexas , incluindo 
+JSON, YAML, XML, CSV, Parquet  e formatos binários.  
+#R.ID. 31 Integração com Fontes de Dados 
+Externas  O sistema oferece conectores nativos para bases de dados, 
+APIs REST, MQTT, Kafka, WebSockets, FTP , entre outros.  
+ 
+ 
+27 #R.ID. 32 Geração Automática de 
+Pipelines  O sistema gera automaticamente fluxos de ingestão, 
+otimizados com base no volume e frequência dos dados 
+recebidos.  
+#R.ID. 33 Interface Conversacional para 
+Configuração  O sistema integra um chatbot  baseado em LLM que permite 
+aos utilizadores definir regras e transformar dados usando 
+linguagem natural (e.g. "Os timestamps devem ser convertidos 
+para UTC." ). 
+#R.ID. 34 Monitorização e Feedback 
+Inteligente  O sistema fornece insights  automáticos sobre anomalias, 
+qualidade dos dados e possíveis problemas na ingestão , 
+sugerindo correções.  
+#R.ID. 35 Regras de Qualidade e Validação 
+de Dados  O sistema permite a definição de regras como validação de 
+esquemas, remoção de duplicados, enriquecimento de dados  
+e alertas para inconsistências.  
+#R.ID. 36 Aprendizagem Contínua e Ajuste 
+Automático  O sistema permite que o LLM aprenda com ajustes manuais 
+dos utilizadores , refinando os modelos de inferência de dados 
+ao longo do tempo.  
+#R.ID. 37 Controlo de Versões e Auditoria  O sistema mantém um histórico das configurações de 
+ingestão, permitindo reversão de mudanças e auditoria das 
+transformações aplicadas.  
+#R.ID. 38 Escalabilidade e Otimização 
+Automática  O sistema escala dinamicamente a ingestão, ajustando taxas 
+de polling, paralelização e estratégias de buffer  com base na 
+carga de dados.  
+#R.ID. 39 Processo de ETL  O sistema de no-code é capaz de despoletar um processo de 
+ETL para a ingestão e conversão do modelo de dados para 
+SmartDataModels.  
+2.5.1.5  Analíticas  
+ 
+ 
+28 O Módulo de Analíticas, fornece ferramentas para visualização e análise de dados, permitindo a 
+exploração de informações urbanas através de dashboards  interativos e relatórios 
+automatizados.  
+Principais Características:  
+• Baseado em ferramentas de visualização de dados Open Source.  
+• Dashboards  interativos e personalizáveis para diferentes utilizadores e necessidades.  
+• Suporte a mapas, gráficos temporais e tabelas estatísticas.  
+• Exportação de relatórios em PDF, CSV e Excel.  
+• Filtros dinâmicos e drill -down  para exploração detalhada dos dados.  
+• Alertas automáticos baseados em valores críticos.  
+• Integração com APIs externas e múltiplas fontes de dados.  
+• Acesso baseado em permissões para diferentes tipos de utilizadores.  
+Seguidamente apresentamos os requisitos funcionais que compõem este módulo.  
+Tabela 8 - Requisitos de Analíticas  
+# Característica  Descrição  
+#R.AN.01  Relatórios e KPIs  Oferece relatórios e dashboards  com métricas de 
+desempenho (SLAs , utilização, tendências), permitindo avaliar 
+a eficiência e identificar oportunidades de melhoria. Apresenta 
+indicadores -chave (KPIs) de forma agregada, facilitando a 
+análise estratégica e a monitorização global do sistema.  
+#R.AN.02  Dashboards  Interativos  Suporte a painéis dinâmicos e gráficos personalizáveis (barras, 
+linhas, mapas de calor, tabelas, etc.).  
+#R.AN.03  Filtros Dinâmicos  Capacidade de filtrar dados por categorias como tempo, 
+localização, setor e outros parâmetros.  
+ 
+ 
+29 #R.AN.04  Exportação de Relatórios  Deve permitir exportar dashboards  completos ou gráficos 
+individuais em formato PDF, CSV e Excel para análise offline.  
+#R.AN.05  Visualização Geográfica  Suporte para mapas interativos que permitam visualizar a 
+distribuição demográfica e indicadores urbanos em diferentes 
+escalas (e.g. município, freguesia, zona).  
+#R.AN.06  Séries Temporais  Deve incluir gráficos de evolução temporal para indicadores 
+chave, permitindo acompanhar tendências e mudanças ao 
+longo do tempo.  
+#R.AN.07  Atualização Automática  Os dados apresentados devem ser atualizados 
+automaticamente com base na periodicidade definida nas 
+fontes de dados.  
+#R.AN.08  Drill -Down  e Exploração 
+Detalhada  O utilizador deve poder clicar em gráficos e tabelas para obter 
+detalhes adicionais, segmentando informações conforme 
+necessário.  
+#R.AN.09  Integração com Outras Fontes 
+de Dados  Possibilidade de adicionar múltiplas fontes de dados externas, 
+incluindo APIs de sensores urbanos, bases de dados, dados 
+abertos e outras fontes externas.  
+#R.AN.10  Análises Comparativas  Capacidade de comparar diferentes períodos temporais, 
+regiões ou categorias dentro do território abrangido.  
+#R.AN.11  Painéis Customizáveis  O utilizador deve poder personalizar a disposição dos gráficos 
+e métricas dentro do painel para adaptar às suas necessidades 
+específicas.  
+#R.AN.12  Alertas e Notificações  Configuração de alertas automáticos quando determinados 
+indicadores atingem valores críticos (e.g. qualidade do ar 
+ 
+ 
+30 acima de um limite aceitável) que despoletam o envio de um e -
+mail ou criado um ticket  nos sistemas internos à PGU.  
+#R.AN.13  Query Builder Sem Código  Permite criar visualizações sem necessidade de escrever SQL, 
+facilitando a exploração de dados para utilizadores não 
+técnicos.  
+#R.AN.15  Query Builder Com Código  Permite criar visualizações recorrendo a SQL, potenciando 
+análises avançadas por especialistas.  
+#R.AN.16  Agendamento de Relatórios  Possibilidade de envio automático de relatórios via e -mail ou 
+webhooks , permitindo que os utilizadores recebam 
+atualizações periódicas.  
+#R.AN.17  Permissões Granulares  Controle de acesso detalhado, permitindo definir permissões 
+específicas por utilizador ou grupo dentro do plataforma de BI.  
+#R.AN.18  Suporte a SQL e NoSQL  Compatível com bases de dados relacionais (PostgreSQL, 
+MySQL) e não relacionais (MongoDB), garantindo flexibilidade 
+na ingestão de dados.  
+#R.AN.19  Análises Preditivas  Utilização de algoritmos para projeções futuras e previsão de 
+tendências baseadas em dados históricos.  
+#R.AN.20  Upload  de Ficheiros CSV  Permite o upload de ficheiros CSV para análise.  
+#R.AN.21  Modelação de Dados  Possibilidade de criação de modelos de dados para facilitar a 
+análise.  
+#R.AN.22  Integração com motores OLAP  Permite a integração com motores OLAP e modelos de Data 
+Warehouse  em estrela.  
+ 
+ 
+31 #R.AN.23  Compatibilidade com standards  Permite o cálculo de indicadores baseados na ISO 37120.  
+#R.AN.24  Compatibilidade com 
+Indicadores de Desenvolvimento 
+Sustentável das Nações Unidas  Permite o cálculo de indicadores de desempenho das Nações 
+Unidas.  
+2.5.2  Outras Componentes do Projeto  
+Para além dos componentes estruturais, a Plataforma de Gestão Urbana integra um conjunto de 
+componentes complementares que visam reforçar a transparência, a reutilização de dados, a 
+interação com os cidadãos e a exploração avançada da informação.  
+Estas componentes expandem o alcance da plataforma para além do contexto operacional 
+interno, promovendo a criação de valor público e o ecossistema digital da cidade.  
+Incluem -se neste grupo o Portal Público, o Portal de Dados Abertos e os módulos de Inteligência 
+Artificial, descritos detalhadamente nas secções seguintes.  
+2.5.2.1  Portal Público  
+O Portal Público  tem como objetivo fornecer aos cidadãos informações detalhadas e atualizadas 
+sobre o território, promovendo uma experiência digital acessível, intuitiva e eficiente. O portal 
+permite a consulta de serviços, reportes de feedback  dos utilizadores e a disponibilização de 
+horários.  
+O portal é responsivo e compatível com os principais navegadores, garantindo um design 
+inclusivo e acessível. Além disso, a comunicação segura com APIs REST deve ser mediada por 
+api-keys , garantindo autenticação e integridade dos dados.  
+Tabela 9 - Requisitos de Portal Público  
+# Requisito  Descrição  
+#R.PP.01  Compatibilidade com 
+navegadores web  Suporte para, pelo menos, as duas últimas versões dos 
+navegadores Google Chrome e Mozilla Firefox.  
+ 
+ 
+32 #R.PP.02  Interface responsivo  Interface adaptável para diferentes dispositivos ( desktop , 
+tablet  e mobile ). 
+#R.PP.03  Acesso a informações do 
+território  Permite consultar dados relevantes sobre o território, aceder 
+a informação institucional e download  de aplicações móveis 
+(caso existam).  
+#R.PP.04  Observatório do território  Acesso a KPIs e informação analítica sobre o território que 
+integra nativamente com o módulo de BI da plataforma.  
+#R.PP.05  Informação territorial  Possibilidade de pesquisar e encontrar informação sobre 
+todo o território, sendo possível compará -la nas análises.  
+#R.PP.06  Feedback do utilizador  Mecanismo para avaliação de serviços, reporte de anomalias 
+e sugestões.  
+#R.PP.07  Informação à população  Apresentação de eventos ou constrangimentos que afetam a 
+população, com atualização via backoffice . 
+#R.PP.08  Opções de idioma  Disponibilidade do portal em português e inglês.  
+#R.PP.09  Design e iconografia intuitivos  Uso de ícones e elementos visuais representativos dos 
+serviços disponíveis.  
+#R.PP.10  Integração com API REST  Comunicação segura utilizando API keys  para autenticação e 
+troca de dados que sejam geridos em backoffice com 
+capacidade de revogar e/ou alterar.  
+#R.PP.11  Disponibilização de horários e 
+serviços  Acesso a informações detalhadas sobre horários e serviços 
+disponíveis para transportes públicos e/ou outros pontos de 
+interesse que o justifiquem.  
+#R.PP.12  Reporte de Ocorrências  Capacidade de reportar ocorrências no portal público.  
+ 
+ 
+33 #R.PP.13  Configuração dos dados visíveis  No backoffice  da PGU deve ser possível configurar que 
+conjuntos de dados são visíveis em portal público.  
+#R.PP.14  Território em tempo real  O portal público disponibiliza o mapa do território em tempo 
+real, tendo em consideração os dados que foram 
+catalogados como abertos à população.  
+2.5.2.2  Portal de Dados Abertos  
+O Portal de Dados Abertos tem como objetivo disponibilizar, catalogar e facilitar o acesso a 
+dados públicos e estruturados, promovendo a transparência, a reutilização de informação e a 
+criação de novos serviços e aplicações.  
+A plataforma será baseada no CKAN , um sistema open -source  amplamente utilizado para 
+gestão de dados abertos, permitindo a catalogação, pesquisa, visualização e integração com 
+aplicações externas. Além disso, o portal deverá garantir mecanismos de autenticação 
+centralizada via Single Sign -On (SSO) , possibilitando a gestão unificada de utilizadores e 
+permissões.  
+Este documento descreve os requisitos essenciais para o funcionamento do portal, incluindo 
+funcionalidades nativas do CKAN, extensões personalizadas e integrações com sistemas 
+externos.  
+Tabela de Requisitos  
+Tabela 10 – Requisitos de Portal de Dados Abertos  
+# Requisito  Descrição  
+#R.PDA.01  Publicação e Catalogação de Dados  Permitir a criação, edição e gestão de conjuntos de dados, 
+incluindo metadados descritivos conforme padrões 
+internacionais (DCAT, INSPIRE, etc.).  
+#R.PDA.02  Gestão de Recursos e Formatos  Suportar múltiplos formatos de ficheiros (CSV, JSON, 
+XML, GeoJSON, etc.) e permitir o upload  e a edição de 
+recursos associados a datasets . 
+ 
+ 
+34 #R.PDA.03  API de Acesso a Dados  Expor os datasets  através da API do CKAN, permitindo o 
+acesso programático aos dados.  
+#R.PDA.04  Pesquisa e Filtragem Avançada  Oferecer mecanismos de pesquisa baseada em 
+metadados e texto livre, com filtros por organização, 
+categoria, formato, data de atualização, entre outros.  
+#R.PDA.05  Gestão de Organizações e 
+Permissões  Permitir a organização de datasets  por entidades 
+responsáveis e a definição de permissões de edição e 
+visualização.  
+#R.PDA.06  Integração com SSO ( Single Sign -
+On) Implementar autenticação via SSO compatível com 
+OpenID Connect  para gestão centralizada de utilizadores 
+e permissões.  
+#R.PDA.07  Dashboard de Administração  Disponibilizar um painel de administração para 
+configuração de permissões, monitorização de acessos e 
+gestão de conteúdo.  
+#R.PDA.08  Visualização de Dados  Implementar visualizações interativas para dados 
+tabulares e geoespaciais, suportando gráficos, mapas e 
+tabelas dinâmicas.  
+#R.PDA.09  Integração com CKAN DataStore  Utilizar o CKAN DataStore  para armazenamento e 
+consulta eficiente de dados estruturados.  
+#R.PDA.10  Integração com CKAN DataPusher  Automatizar a importação de ficheiros para o DataStore, 
+garantindo que dados tabulares podem ser consultados 
+diretamente via API.  
+#R.PDA.11  Exportação de Dados  Permitir que os utilizadores exportem datasets em 
+diferentes formatos (CSV, JSON, XML).  
+ 
+ 
+35 #R.PDA.12  Monitorização de Acessos e 
+Estatísticas  Implementar relatórios sobre acessos, downloads e 
+utilização de datasets, permitindo a análise da adoção 
+dos dados publicados.  
+#R.PDA.13  Metadados Enriquecidos  Permitir a criação de metadados personalizados para 
+aumentar a contextualização dos datasets.  
+#R.PDA.14  Integração com Sistemas Externos  Garantir compatibilidade com sistemas de terceiros 
+através de APIs e conectores configuráveis.  
+#R.PDA.15  Workflow de Aprovação de Dados  Permitir um fluxo de aprovação antes da publicação de 
+novos datasets ou atualizações, garantindo a qualidade 
+da informação.  
+#R.PDA.16  Conformidade com Regulamentos 
+de Privacidade  Assegurar que a plataforma cumpre com 
+regulamentações como o RGPD, incluindo 
+funcionalidades de anonimização e gestão de 
+consentimento.  
+#R.PDA.17  Suporte Multilíngue  Garantir que a interface suporta múltiplos idiomas, 
+permitindo a acessibilidade a diferentes públicos.  
+#R.PDA.18  Design Responsivo  Desenvolver a interface do portal com um design 
+responsivo para acesso otimizado em dispositivos móveis 
+e desktops.  
+#R.PDA.19  Documentação e Tutoriais  Disponibilizar documentação detalhada para utilizadores 
+e administradores, incluindo tutoriais sobre a utilização 
+da API e da interface do CKAN.  
+2.5.2.3  Inteligência Artificial  
+Os módulos de inteligência artificial permitem aos utilizadores aceder à informação em 
+linguagem natural, realizar análises avançadas sem necessidade de dominar a tecnologia 
+subjacente, aceder a algoritmos de controlo estatístico e análise de desvios, efet uar projeções 
+ 
+ 
+36 de dados, catalogar automaticamente informação e extrair novo conhecimento a partir de dados 
+em bruto. Permite ainda ao utilizador navegar e pesquisar grandes quantidades de dados a partir 
+de pesquisas de linguagem natural, bem como automatizar tarefas rec orrentes, repetitivas e 
+burocráticas com assistentes de IA . 
+Principais Características:  
+• Baseados em ferramentas e modelos Open Source.  
+• Permitem o acesso e manipulação de ferramentas utilizando apenas linguagem natural.  
+• Extraem informação e análises recorrentes a partir dos dados, permitindo a deteção 
+precoce de anomalias e incidências.  
+• Automatizam tarefas repetitivas.  
+• Efetuam projeção de dados em séries temporais recorrendo a aprendizagem contínua, 
+permitindo a monitorização de cumprimento de objetivos.  
+• Efetuam anotação automática de dados, assinalando pontos de interesse para análise 
+humana.  
+• Suportam a exploração de grandes quantidades de dados.  
+• Permitem correlacionar dados de interesse com informação externa à Plataforma 
+através do acesso à internet.  
+• Criam e editam visualizações e dashboards  de analítica de forma automatizada.  
+Suportam a monitorização e rastreabilidade do desempenho de agentes de IA em dashboards  
+especializados.  
+Tabela 11 - Requisitos de I nteligência Artificial  
+# Requisito  Descrição  
+#R.IA.01  Cumprimento do EU AI ACT e do 
+Regulamento (EU) 2024/1689  Privilégio e suporte à utilização de plataformas Open 
+Source, com dados e modelos de treino abertos.  
+#R.IA.02  Documentação da utilização de IA  Catalogação clara e inequívoca da utilização de IA nos seus 
+pontos de contacto com o utilizador final.  
+ 
+ 
+37 #R.IA.03  Não -indução em erro e 
+esclarecimento quanto à 
+utilização de algoritmos em IA 
+generativa  Catalogação inequívoca da utilização de IA Generativa.  
+#R.IA.04  Abordagem ML -OPS, com garantia 
+de observabilidade  
+ Fornecimento de dashboards  especializados para análise 
+do desempenho dos agentes IA.  
+#R.IA.05  Treinos de modelos de 
+aprendizagem automática 
+segundo princípios de equidade e 
+imparcialidade  Garantia de utilização de modelos Open Source com pesos 
+auditáveis, conhecidos, treináveis e afináveis.  
+#R.IA.06  Controlos e Relatórios de 
+qualidade regulares e 
+sistemáticos com vista a mitigar 
+enviesamentos  Produção de relatórios de auditoria e avaliação do 
+desempenho face aos resultados esperados via funções de  
+eval.  
+#R.IA.07  Exportação em formato não -
+proprietário  Obtenção dos modelos e pesos de treino via repositórios 
+Open Source.  
+2.6 Requisitos de Interoperabilidade  
+A interoperabilidade é um requisito transversal e crítico da Plataforma de Gestão Urbana, 
+garantindo que diferentes sistemas, verticais e entidades conseguem trocar dados e serviços de 
+forma normalizada, segura e eficiente.  
+Este capítulo define os requisitos necessários para assegurar a compatibilidade semântica, 
+técnica e funcional da plataforma com sistemas internos, externos e da Administração Pública.  
+Os requisitos de interoperabilidade estão alinhados com a Estratégia Nacional de Territórios 
+Inteligentes (ENTI), a Arquitetura de Referência para Plataformas de Gestão Urbana e os 
+enquadramentos europeus de interoperabilidade.  
+ 
+ 
+38 2.6.1  Interoperabilidade, Compatibilidade e Protocolos  
+A interoperabilidade é um fator crítico para garantir a integração eficiente de dados e serviços na 
+plataforma, assegurando que diferentes componentes, aplicações e sistemas externos podem 
+comunicar de forma harmonizada.  
+A arquitetura segue os princípios definidos pela Framework Europeia de Interoperabilidade 
+(EIF4SCC) e pelos MIMs (Minimal Interoperability Mechanisms) da OASC, garantindo 
+alinhamento com padrões internacionais, modelos semânticos e protocolos abertos.  
+Os requisitos apresentados neste capítulo cobrem três dimensões essenciais:  
+• Interoperabilidade de Dados – Harmonização de formatos e modelos de dados.  
+• Interoperabilidade de Serviços – Integração com sistemas externos e APIs.  
+• Interoperabilidade Técnica – Protocolos de comunicação e compatibilidade tecnológica.  
+2.6.1.1  Interoperabilidade de Dados  
+A plataforma deve suportar e promover a adoção de modelos de dados normalizados, permitindo 
+que diferentes sistemas troquem informações sem ambiguidade.  
+Tabela 12 - Requisitos de I nteroperabilidade de Dados  
+# Requisito  Descrição  
+#R.INT.01  Adoção de Modelos de Dados 
+Padronizados  A plataforma utiliza Smart Data Models, NGSI -LD e DCAT -AP 
+para garantir alinhamento com padrões internacionais.  
+#R.INT.02  Transformação e Normalização de 
+Dados  O sistema permite conversão automática de formatos 
+proprietários para formatos abertos e normalizados . 
+#R.INT.03  Suporte a Formatos Estruturados 
+e Não Estruturados  A solução armazena e processa JSON, CSV, XML, GeoJSON , 
+RDF, Parquet, e dados binários . 
+#R.INT.04  Catálogo de Dados e Metadados  A plataforma oferece um data catalog  para descoberta e 
+rastreabilidade dos dados partilhados.  
+2.6.1.2  Interoperabilidade de Serviços  
+ 
+ 
+39 A plataforma deve ser capaz de integrar serviços internos e externos, garantindo comunicação 
+fluida e segura.  
+Tabela 13 - Requisitos de I nteroperabilidade de Serviços  
+# Requisito  Descrição  
+#R.INT.05  Exposição de APIs  Abertas  A solução disponibiliza APIs RESTful e/ou GraphQL . 
+#R.INT.06  Disponibilização de APIs abertas 
+em NGSI -LD A solução disponibiliza APIs NGSI -LD. 
+#R.INT.07  Documentação de APIs Abertas  As APIs  disponibilizadas devem ser documentadas em 
+OpenAPI.  
+#R.INT.08  Suporte a integrações por tempo 
+real  O sistema permite a integração com Kafka, MQTT e 
+WebSockets  para comunicação em tempo real.  
+#R.INT.09  Compatibilidade com Sistemas 
+da Administração Pública  O sistema integra com Plataforma de Interoperabilidade da 
+Administração Pública (iAP) . 
+#R.INT.10  Suporte a Integração com outros 
+sistemas  O sistema permite interoperabilidade com portais de dados 
+nacionais e europeus , como o dados.gov.pt . 
+2.6.1.3  Interoperabilidade Técnica e Protocolos Suportados  
+A comunicação entre componentes internos e externos deve ser feita através de protocolos 
+seguros, eficientes e amplamente adotados.  
+Tabela 14 - Requisitos de I nteroperabilidade Técnica e Protocolos Suportados  
+# Requisito  Descrição  
+#R.INT.11  Suporte a Protocolos de 
+Comunicação  A plataforma suporta HTTP/HTTPS, gRPC, FTP/SFTP, 
+WebSockets, MQTT e AMQP.  
+#R.INT.12  Segurança na Comunicação  Toda a comunicação é protegida com mecanismos de TLS 
+1.2+ e OAuth 2.0 , garantindo integridade e 
+confidencialidade.  
+#R.INT.13  Suporte a NGSI -LD e FIWARE  O sistema é compatível com Orion Context Broker  e padrões 
+NGSI -LD, permitindo gestão de contexto distribuída.  
+ 
+ 
+40 #R.INT.14  Gestão de Mensagens em Tempo 
+Real  A solução permite comunicação assíncrona baseada em 
+arquiteturas orientadas a eventos e serviços . 
+2.7 Requisitos de Sistema  
+Este capítulo estabelece os requisitos técnicos de base que suportam o funcionamento da 
+Plataforma de Gestão Urbana, assegurando que a solução é robusta, escalável, sustentável e 
+preparada para operação em ambientes críticos. Os requisitos aqui definidos a brangem tanto a 
+arquitetura lógica da solução como a sua implementação em termos de infraestrutura.  
+Os requisitos de sistema são organizados em requisitos de arquitetura de software e requisitos 
+de arquitetura de sistemas.  
+2.7.1  Arquitetura de Software  
+A arquitetura de software define a organização lógica da plataforma, os padrões de 
+desenvolvimento adotados, a separação de responsabilidades entre componentes e os 
+mecanismos de integração entre módulos . 
+Esta secção estabelece os princípios que orientam o desenvolvimento da solução, garantindo 
+modularidade, reutilização, manutenção evolutiva e alinhamento com tecnologias open source . 
+Tabela 15 - Requisitos de A rquitetura de Software  
+# Requisito  Descrição  
+#R.SW.01  Modelo Layered  A arquitetura segue um modelo em camadas , separando 
+frontend , backend , processamento, armazenamento e 
+interoperabilidade . 
+#R.SW.02  Tecnologias de Base  A arquitetura deverá ser composta por tecnologias Open 
+Source, tal como preconizado pela arquitetura de referência.  
+#R.SW.03  Orientação a Serviços  A solução é baseada em APIs RESTful e/ou GraphQL , 
+permitindo modularidade e escalabilidade.  
+#R.SW.04  Camada de Apresentação  A interface desenvolvida é responsiva, garantindo 
+compatibilidade com web e mobile . 
+ 
+ 
+41 #R.SW.05  Backend Modular  O backend deve ser desenvolvido em linguagens de 
+programação e frameworks open source . 
+#R.SW.06  Processamento Assíncrono  A arquitetura do sistema utiliza padrões de processamento 
+assíncrono para gestão de filas e tarefas, sendo capaz de 
+distribuir a carga de trabalho entre múltiplos nós de forma 
+transparente.  
+#R.SW.07  Armazenamento  Ver secção do Data Lake & Data Warehouse . 
+#R.SW.08  Interoperabilidade  Ver secção Interoperabilidade, Compatibilidade e 
+Protocolos . 
+#R.SW.09  Reutilização de componentes  A arquitetura deve promover a reutilização de componentes e 
+a separação clara de responsabilidades entre os diferentes 
+módulos do sistema.  
+2.7.2  Arquitetura de Sistemas  
+A arquitetura de sistemas descreve a infraestrutura tecnológica que suporta a plataforma, 
+incluindo ambientes cloud , mecanismos de virtualização, escalabilidade, alta disponibilidade e 
+monitorização.  
+Esta secção assegura que a solução é capaz de responder a elevados volumes de dados e 
+utilizadores, mantendo níveis adequados de desempenho, resiliência e continuidade de serviço.  
+Tabela 16 - Requisitos de A rquitetura de Sistemas  
+# Requisito  Descrição  
+#R.CLOUD .01 Baseada em containers  A solução deve utilizar Docker  para gestão de aplicações em 
+ambiente Cloud . 
+#R.CLOUD .02 Escalabilidade Automática  O sistema deve permitir escalonamento horizontal e vertical , 
+ajustando automaticamente a carga dos serviços.  
+#R.CLOUD .03 Gestão de Recursos  A infraestrutura deve permitir gestão eficiente de CPU, RAM e 
+armazenamento , otimizando custos na Cloud . 
+#R.CLOUD .04 Balanceamento de Carga  A solução deve utilizar um Load Balancer  para distribuir 
+tráfego entre múltiplos nós de aplicação.  
+ 
+ 
+42 #R.CLOUD .05 Monitorização  O sistema fornece uma camada de monitorização 
+operacional, garantindo observabilidade contínua.  
+#R.CLOUD .06 Backup e Recuperação  Os dados são armazenados com snapshots automáticos e 
+backup redundante  em diferentes zonas de disponibilidade.  
+#R.CLOUD .07 Segurança e Encriptação  Toda a comunicação deve ser protegida via TLS 1.2+ , e os 
+dados armazenados devem estar encriptados com AES -256 .  
+#R.CLOUD .08 Alta Disponibilidade  O sistema deve ser configurado em modo HA ( High 
+Availability ), garantindo redundância e tolerância a falhas.  
+2.8 Requisitos de Segurança e Privacidade  
+A segurança e a proteção da privacidade são pilares fundamentais da Plataforma de Gestão 
+Urbana, considerando a natureza crítica e sensível dos dados tratados. Este capítulo define os 
+requisitos técnicos e organizativos necessários para garantir confidenci alidade, integridade, 
+disponibilidade e conformidade legal, nomeadamente com o RGPD, a Lei n.º 58/2019, a NIS2 e 
+outras diretivas aplicáveis.  
+Os requisitos abrangem a arquitetura global de segurança e os mecanismos específicos de 
+autenticação e autorização.  
+2.8.1  Arquitetura de Segurança  
+A segurança da plataforma é um pilar fundamental para garantir confidencialidade, integridade 
+e disponibilidade dos dados e serviços . A arquitetura de segurança segue as melhores práticas 
+e regulamentos, incluindo o Regulamento Geral de Proteção de Dados (RGPD)  e as diretrizes do 
+Centro Nacional de Cibersegurança . 
+A plataforma adota uma abordagem zero trust , garantindo que todos os acessos são 
+autenticados e autorizados de acordo com os princípios de mínimos privilégios e rastreabilidade . 
+Além disso, a criptografia, segmentação de redes e auditoria contínua  são aplicadas para mitigar 
+riscos e responder a ameaças em tempo real.  
+A arquitetura de segurança da plataforma baseia -se nos seguintes princípios:  
+• Autenticação e Autorização Segura : Utilização de OpenID Connect, OAuth 2.0 e SAML 
+2.0, com suporte para autenticação federada e Single Sign -On (SSO) . 
+ 
+ 
+43 • Gestão de Identidades e Acessos (IAM) : Definição clara de permissões através de Role -
+Based Access Control (RBAC)  e segregação de funções.  
+• Monitorização e Auditoria : Logging  centralizado, rastreabilidade e resposta a incidentes 
+em tempo real.  
+• Encriptação de Dados : Proteção dos dados em repouso e em trânsito através de TLS 
+1.2+ e AES -256 . 
+Os princípios orientadores da camada de segurança e os requisitos funcionais da mesma 
+traduzem -se em camadas bem definidas. As camadas a considerar são as seguintes:  
+• Identidade e Acesso:  Gestão de utilizadores e autenticação através de motor 
+compatível com OAuth 2.0 e Autenticação.Go . Implementação de MFA para reforço da 
+segurança.  
+• Proteção de Dados: Aplicação de encriptação, anonimização e controle de acesso 
+baseado em contexto para proteger informações sensíveis.  
+• Governança e Compliance : Definição de políticas de segurança alinhadas com o RGPD, 
+auditorias periódicas e gestão de riscos.  
+Requisitos da Arquitetura de Segurança  
+Esta secção estabelece os princípios e mecanismos estruturais de segurança da plataforma, 
+incluindo políticas de encriptação, controlo de acessos, monitorização, auditoria e resposta a 
+incidentes.  
+A abordagem adotada segue o modelo de zero trust, assegurando que todos os acessos são 
+continuamente validados e registados.  
+Tabela 17 - Requisitos da Arquitetura de Segurança  
+# Requisito  Descrição  
+#R.SEC.01  Encriptação de Dados  Os dados são protegidos através de TLS 1.2+ em trânsito  e 
+AES -256 em repouso . 
+#R.SEC.02  Proteção contra Ataques 
+Cibernéticos  A plataforma implementa proteção contra ataques DDoS . 
+ 
+ 
+44 #R.SEC.03  Logging e Monitorização  O sistema mantém registos detalhados de autenticações, 
+acessos e tentativas de intrusão . 
+#R.SEC.04  Conformidade com RGPD e Lei 
+58/2019  A plataforma garante conformidade com RGPD e a Lei 
+Portuguesa 58/2019 , assegurando auditoria e 
+rastreamento de acessos.  
+#R.SEC.05  Zero Trust Architecture  O acesso é baseado no princípio de mínimos privilégios , 
+validando continuamente identidade e integridade dos 
+dispositivos.  
+#R.SEC.06  Resiliência e Recuperação de 
+Desastres  A infraestrutura possui backups  automáticos, 
+redundância geográfica e plano de recuperação de 
+desastres (DRP) . 
+#R.SEC.07  Ciclo de Desenvolvimento de 
+Software seguro  A infraestrutura de suporte à PGU contém mecanismos de 
+CI/CD que lhe conferem a implementação de um ciclo de 
+desenvolvimento seguro, incluindo a monitorização e 
+reporte de vulnerabilidades.  
+#R.SEC.08  Conformidade com o NIS2  A plataforma cumpre os requisitos da Diretiva (UE) 
+2022/2555 (NIS2), assegurando medidas técnicas e 
+organizativas adequadas para gestão de riscos de 
+cibersegurança, notificação de incidentes, continuidade 
+operacional e proteção de sistemas e dados críticos . 
+2.8.2  Sistema de Autenticação e Autorização com OpenID e SSO  
+O componente de autenticação e autorização  é responsável por garantir segurança, 
+interoperabilidade e centralização do acesso  aos serviços da plataforma. Baseado em Keycloak , 
+o sistema implementa OpenID Connect (OIDC)  e Single Sign -On (SSO) , permitindo uma 
+experiência unificada para os utilizadores.  
+A integração com a Plataforma Autenticação.gov  possibilita a autenticação via Cartão de 
+Cidadão (CC), Chave Móvel Digital (CMD) e eID europeu , garantindo conformidade com os 
+regulamentos de segurança e interoperabilidade da Administração Pública Portuguesa e das 
+normas eIDAS.  
+Principais Funcionalidades  
+ 
+ 
+45 • Autenticação baseada em OpenID Connect e OAuth 2.0 . 
+• Single Sign -On (SSO)  para acesso unificado a múltiplos serviços.  
+• Integração com Autenticação.Gov permitindo autenticação via Cartão de Cidadão, 
+Chave Móvel Digital e credenciais eIDAS . 
+• Autorização baseada em papéis (RBAC - Role -Based Access Control ). 
+• Gestão centralizada de utilizadores e permissões . 
+• Autenticação multifator (MFA)  para reforço da segurança.  
+• Auditoria e registo de acessos  para rastreamento de atividades.  
+• Integração com aplicações externas via OpenID Connect e SAML 2.0 . 
+Requisitos do Componente de Autenticação e Autorização  
+O componente de autenticação e autorização é responsável por garantir o acesso seguro e 
+centralizado aos serviços da plataforma.  
+Esta secção define os requisitos associados à gestão de identidades, Single Sign -On (SSO), 
+autenticação federada e controlo de permissões, assegurando interoperabilidade com serviços 
+nacionais como o Autenticação.gov e conformidade com normas europeias.  
+Tabela 18 - Requisitos do Componente de Autenticação e Autorização  
+# Característica  Descrição  
+#R.AUT.01  Suporte a OpenID Connect e 
+OAuth 2.0  O sistema suporta OpenID Connect (OIDC)  como protocolo 
+principal para autenticação e autorização, garantindo 
+compatibilidade com aplicações modernas.  
+#R.AUT.02  Single Sign -On (SSO)  O sistema permite que um utilizador autenticado aceda a 
+múltiplos serviços sem necessidade de reautenticação, 
+melhorando a experiência do utilizador.  
+#R.AUT.03  Integração com 
+Autenticação.gv  O sistema integra com o serviço autenticacao.gov.pt , 
+permitindo login com Cartão de Cidadão, Chave Móvel Digital 
+e eID europeu . 
+#R.AUT.04  Suporte a MFA (Autenticação 
+Multifator)  O sistema suporta MFA  para reforçar a segurança do acesso, 
+podendo incluir autenticação via SMS, e -mail ou aplicações 
+OTP.  
+ 
+ 
+46 #R.AUT.05  Autorização Baseada em 
+Papéis (RBAC)  O sistema suporta gestão granular de permissões , permitindo 
+definir papéis de utilizador com diferentes níveis de acesso a 
+serviços e dados.  
+#R.AUT.06  Gestão Centralizada de 
+Utilizadores  O sistema permite a administração centralizada de 
+utilizadores, grupos e permissões.  
+#R.AUT.07  Auditoria e Registo de 
+Acessos  O sistema regista todas as tentativas de login, falhas de 
+autenticação e acessos a serviços para fins de auditoria e 
+conformidade . 
+#R.AUT.08  Expiração e Revogação de 
+Tokens  O sistema permite a configuração da expiração de tokens  e a 
+revogação manual ou automática em caso de 
+comprometimento da segurança.  
+#R.AUT.09  Suporte a SAML 2.0  O sistema oferece compatibilidade com SAML 2.0  para 
+integração com aplicações que ainda não suportam OIDC.  
+#R.AUT.10  Integração com Diretórios 
+Externos  O sistema deve permitir integração com LDAP, Active Directory 
+e outras fontes externas de identidade . 
+#R.AUT.11  Segurança e Proteção contra 
+Ataques  O sistema implementa medidas contra ataques de força bruta, 
+phishing  e hijacking  de sessão , incluindo limitação de 
+tentativas de login . 
+#R.AUT.12  Gestão de Sessões e Logouts  O sistema permite logout único global (Single Sign On) , 
+revogando sessões abertas em múltiplos dispositivos para 
+reforçar a segurança.  
+#R.AUT.13  Suporte a Autenticação 
+Federada  O sistema permite federar identidade com provedores 
+externos, como Google, Microsoft, Facebook ou GovID , para 
+simplificação do login.  
+#R.AUT.14  Gestão de Consentimento  O sistema permite que os utilizadores escolham quais 
+informações pessoais desejam partilhar com serviços 
+autenticados via OIDC.  
+#R.AUT.15  Monitorização e Analytics de 
+Autenticação  O sistema fornece métricas sobre falhas de login, tentativas de 
+acesso suspeitas e padrões de autenticação, permitindo uma 
+resposta proativa.  
+2.8.3  Sistema de Backups  
+ 
+ 
+47 Uma política de backup eficiente é essencial para garantir a disponibilidade, integridade e 
+recuperação de dados em caso de falhas, ataques cibernéticos ou desastres. A solução deve 
+implementar uma abordagem estruturada e automatizada para garantir a prote ção contínua dos 
+dados armazenados no Data Lake, Data Warehouse e serviços críticos.  
+Tabela 19 - Requisitos do Sistema de Backups  
+# Requisito  Descrição  
+#R.BAC.01  Estratégia de Backups  A solução segue uma política de backup , garantindo cópias 
+dos dados armazenadas em diferentes locais.  
+#R.BAC.02  Backup Automático e 
+Agendado  A plataforma realiza backups  automáticos  de todos os 
+componentes críticos, com periodicidade diária para dados 
+operacionais e semanal para arquivos históricos.  
+#R.BAC.03  Diferentes Níveis de Backup  O sistema suporta backups  completos, incrementais e 
+diferenciais , minimizando o impacto no desempenho dos 
+serviços.  
+#R.BAC.04  Retenção e Rotação de 
+Backups  A política define períodos de retenção  dos backups  (e.g. 7 dias 
+para backups  diários, 6 meses para backups  mensais, 1 ano 
+para backups  anuais).  
+#R.BAC.05  Backup de Base de Dados  A base de dados realiza backups transacionais e snapshots 
+point -in-time recovery  (PITR)  para permitir recuperação 
+granular de dados.  
+#R.BAC.06  Backup de Dados 
+Geoespaciais  O sistema garante que os geodados armazenados na base de 
+dados  sejam incluídos nos backups  e restauráveis sem perda 
+de integridade espacial.  
+#R.BAC.07  Armazenamento Seguro de 
+Backups  Os backups são encriptados com AES -256  e armazenados em 
+locais seguros com acesso restrito.  
+#R.BAC.08  Testes Regulares de 
+Recuperação  A política inclui testes periódicos de restauração  para validar 
+a integridade e tempo de recuperação dos backups . 
+#R.BAC.09  Proteção Contra Ransomware  A solução garante que pelo menos uma cópia dos backups 
+seja imutável ( WORM - Write Once, Read Many ) para minimizar 
+corrupção por ataques de ransomware . 
+ 
+ 
+ 
+48 3. Especificação dos Verticais  
+Este capítulo apresenta a especificação detalhada dos verticais funcionais a integrar na 
+Plataforma de Gestão Urbana. Cada vertical corresponde a um domínio operacional específico, 
+sendo descritos os respetivos requisitos de integração, modelos de dados, m ecanismos de 
+interoperabilidade e funcionalidades esperadas.  
+A abordagem por verticais permite uma análise estruturada e independente de cada domínio, 
+garantindo flexibilidade na implementação e evolução da plataforma, sem comprometer a 
+coerência global da solução.  
+3.1 Integração com a Plataforma de Gestão de transportes públicos  
+Este vertical visa a integração, normalização e disponibilização na Plataforma de Gestão Urbana 
+(PGU) de dados operacionais e estratégicos sobre o transporte público rodoviário operado pelos 
+Transportes Urbanos de Braga (TUB).  
+A solução será baseada na ingestão de dados segundo os formatos GTFS ( General Transit 
+Feed Specification ) e GTFS -RT (GTFS Real time ), fornecidos diretamente pelos TUB, que 
+permitirão uma representação abrangente da operação da rede de transportes públicos da 
+cidade.  
+A informação será estruturada e integrada como camada temática da PGU, promovendo a 
+interoperabilidade com outros verticais como tráfego, qualidade do ar, eventos, 
+estacionamento, entre outros.  
+A visualização será feita em dashboards  e mapas interativos, com indicadores como:  
+• Frequência e cobertura da rede;  
+• Desempenho operacional;  
+• Atrasos e previsões;  
+• Alertas e interrupções.  
+Requisitos  
+Tabela 20 - Requisitos da Integração com a Plataforma de Gestão de transportes públicos  
+# Característica  Descrição  
+ 
+ 
+49 #R.IVT.01  Integração de dados  Integração de dados GTFS (General Transit Feed 
+Specification) fornecidos pelos TUB.  
+#R.IVT.02  Conversão dados  Conversão dos dados GTFS para o modelo de dados 
+Transmodel (conforme definido pela AMA).  
+#R.IVT.03  Modelo de dados  Criação de entidades como linhas, itinerários, 
+paragens, horários e operadores, conforme o modelo 
+Transmodel.  
+#R.IVT.04  Atualização  Automática  Atualização automática e periódica da informação na 
+Plataforma de Gestão Urbana.  
+#R.IVT.05  Visualização da Rede  Visualização da rede de transportes em mapas 
+interativos e calendários operacionais.  
+#R.IVT.06  Exportação de Dados  Exportação de dados e disponibilização de indicadores 
+de cobertura, frequência e desempenho da operação.  
+#R.IVT.07  Analíticas  Criação de analíticas e relatórios com base nos dados 
+integrados, adaptados às necessidades dos TUB.  
+#R.IVT.08  Mapeamento dos dados no Portal de 
+Dados Abertos  Mapeamento dos dados integrados no Portal de Dados 
+Abertos, da PGU.  
+#R.IVT.09  APIs Normalizada para envio de 
+informação para o Catálogo 
+Nacional de Dados.  Disponibilização de uma API normalizada segundo os 
+standards  definidos pela AMA, permitindo o consumo 
+de dados pelo Catálogo Nacional de Dados.  
+#R.IVT.10  Cruzamento de dados  Possibilidade de cruzamento com dados de tráfego e 
+mobilidade real.  
+#R.IVT.11  Adoção de normas abertas  Adoção de normas abertas e compatíveis com a EN 
+12896 (Transmodel), garantindo interoperabilidade 
+futura, nomeadamente recorrendo a representação de 
+dados por NeTEx e Siri, conforme o Catálogo Nacional 
+de Dados.  
+3.2 Integração com Plataforma de Material Circulante  
+Este vertical tem como objetivo a integração da Plataforma de Gestão Urbana (PGU)  com a 
+plataforma de gestão do material circulante  dos Transportes Urbanos de Braga (TUB), 
+responsável pelo controlo técnico e operativo da frota de autocarros, com base na recolha de 
+dados de bordo.  
+A plataforma irá expor dados provenientes de sensores e módulos instalados nos veículos, 
+como:  
+ 
+ 
+50 • Informação de diagnóstico a bordo (OBD, CAN Bus, etc.);  
+• Estados funcionais de componentes (bateria, motor, climatização, portas, 
+travagem);  
+• Consumos energéticos (gasóleo, eletricidade), velocidades médias, ciclos de carga;  
+• Eventos operacionais e alertas técnicos (ex: falhas mecânicas, intervenções 
+pendentes);  
+• Dados históricos para análise da utilização e planeamento da manutenção.  
+A plataforma disponibiliza API RESTful  com dados em tempo real e históricos, podendo admitir 
+alternativas (webservices, ficheiros estruturados) caso necessário.  
+A visualização será feita através de dashboards  técnicos na PGU e indicadores agregados sobre 
+o estado da frota, permitindo:  
+• Identificar padrões de desgaste;  
+• Antecipar intervenções de manutenção;  
+• Otimizar a operação com base em dados reais de performance técnica;  
+• Correlacionar o estado da viatura com a qualidade do serviço prestado.  
+Requisitos  
+Tabela 21 – Requisitos da Integração com Plataforma de Material Circulante  
+# Requisito  Descrição  
+#R.IMC.01  Ingestão de dados de bordo  A PGU deverá integrar dados provenientes de sensores dos 
+veículos, incluindo OBD, CAN Bus, módulos de bateria, etc.  
+#R.IMC.02  Informação técnica do 
+veículo  A integração deverá incluir dados como consumos, estados de 
+carga, avarias registadas, contadores de motor, parâmetros de 
+condução, etc.  
+#R.IMC.03  Visualização agregada por 
+veículo  A PGU deverá permitir consultar o estado de cada veículo 
+individualmente, incluindo histórico de alertas e registos 
+técnicos.  
+ 
+ 
+51 #R.IMC.04  Dashboards  técnicos  A PGU deverá apresentar dashboards  com indicadores de 
+performance técnica da frota, como: consumo médio, avarias por 
+tipo, carga de baterias, tempo médio entre falhas.  
+#R.IMC.05  Alertas e eventos técnicos  A integração deverá permitir a ingestão de alertas técnicos (ex.: 
+sobreaquecimento, falha de travagem, falhas elétricas) com 
+respetiva severidade e timestamp.  
+#R.IMC.06  Histórico de desempenho  Os dados deverão ser armazenados de forma a permitir análise de 
+histórico por veículo e por tipologia de falha.  
+#R.IMC.07  Exportação e 
+interoperabilidade  A informação deverá estar disponível em formatos abertos (CSV, 
+JSON) e via API RESTful compatível com NGSI -LD. 
+#R.IMC.08  Integração com 
+manutenção preventiva  A PGU poderá cruzar os dados técnicos com planos de 
+manutenção para apoiar a gestão preventiva e preditiva da frota.  
+#R.IMC.09  Modelos de dados 
+compatíveis  A estrutura dos dados deverá estar alinhada com os modelos 
+Vehicle, VehicleOperation, VehicleDiagnostic, do repositório 
+Smart Data Models.  
+3.3 Integração com Plataforma de Bilhética  
+Este vertical tem como objetivo a integração da Plataforma de Gestão Urbana (PGU) com a 
+plataforma de bilhética dos Transportes Urbanos de Braga (TUB), permitindo a ingestão, 
+tratamento e visualização de dados de validação de títulos de transporte, de form a agregada e 
+anonimizável.  
+A plataforma de bilhética deverá disponibilizar dados relativos a:  
+• Validações por utilizador, título, linha e hora;  
+• Perfil de utilização (ex.: estudante, sénior, avulso);  
+• Alertas operacionais (validações inválidas, cartões expirados);  
+• Cargas e saldos de títulos;  
+• Dados estatísticos de uso da rede de transportes.  
+ 
+ 
+52 A integração destes dados na PGU irá cruzar a informação da procura real (via bilhética) com a 
+oferta planeada e executada (via GTFS/GTFS -RT e SAE), permitindo:  
+• Analisar a relação entre picagens e localizações reais dos autocarros;  
+• Estimar origem -destino dos passageiros com base na temporalidade e posicionamento 
+dos veículos;  
+• Produzir mapas de calor de utilização por linha, paragem e hora;  
+• Identificar rotas sobrelotadas ou com procura residual;  
+• Apoiar o planeamento dinâmico da oferta de transporte público.  
+A ingestão deverá ser feita via API RESTful (por omissão), com suporte a formatos estruturados 
+(JSON, CSV). Os dados serão harmonizados segundo os modelos normalizados da AMA e os 
+Smart Data Models da iniciativa FIWARE.  
+Requisitos  
+Tabela 22 – Requisitos da Integração com Plataforma de Bilhética  
+# Requisito  Descrição  
+#R.IPB.01  Ingestão de dados de 
+validação  A PGU deverá integrar dados de picagens da bilhética, incluindo 
+timestamp , ID da linha, tipo de título e, sempre que possível, local 
+da validação.  
+#R.IPB.02  Categorização por perfil de 
+utilizador  Os dados deverão ser classificados por tipo de título (ex.: 
+estudante, sénior, assinatura mensal, avulso), garantindo 
+anonimização conforme RGPD.  
+#R.IPB.03  Dashboards  de procura  A PGU deverá apresentar dashboards  com volume de validações 
+por hora, linha, zona ou tipo de utilizador.  
+#R.IPB.04  Correlacionamento com 
+dados operacionais  Os dados da bilhética deverão ser cruzados com os dados do 
+vertical de transportes públicos (GTFS/GTFS -RT) e da frota (SAE) 
+para análise de procura vs oferta.  
+#R.IPB.05  Estimativa origem -destino  Sempre que possível, deverão ser estimadas origens e destinos 
+com base na sequência temporal de validações e na posição do 
+veículo via SAE.  
+ 
+ 
+53 #R.IPB.06  Alertas e exceções  A plataforma deverá identificar validações inválidas, tentativas de 
+uso indevido, duplicações ou cartões expirados.  
+#R.IPB.07  Histórico de utilização  A PGU deverá manter dados históricos para análise temporal da 
+procura por perfil, linha e dia da semana.  
+#R.IPB.08  Integração com 
+planeamento  Os dados deverão ser aproveitados para simulações e ajustes de 
+rede, horários e alocação de frota.  
+#R.IPB.09  Exportação e 
+interoperabilidade  Os dados deverão estar disponíveis em formatos abertos (CSV, 
+JSON) e via API RESTful documentada, compatível com NGSI -LD. 
+#R.IPB.10  Modelos de dados 
+compatíveis  Os dados deverão alinhar -se com modelos como Trip, 
+TransitStop, entre outros do repositório Smart Data Models.  
+3.4 Integração com Contagem de Passageiros a Bordo  
+Este vertical  tem como objetivo a integração dos dados de contagem de passageiros a bordo dos 
+autocarros dos Transportes Urbanos de Braga (TUB), recorrendo à infraestrutura e serviços 
+disponibilizados pela plataforma IoT Manager da Wavecom.  
+Através de sensores instalados nos veículos e integrados com gateways IoT, será possível obter 
+em tempo real:  
+• Número de passageiros que entram e saem por viagem;  
+• Padrões de ocupação por linha, horário e zona;  
+• Alertas sobre níveis de ocupação fora do esperado;  
+• Dados para análise da procura real, complementares à bilhética.  
+Os dados serão expostos pela Wavecom em formatos estruturados (JSON/CSV) e suportam 
+integração com a PGU via API RESTful, MQTT ou HTTP, podendo ser harmonizados com modelos 
+como PassengerCount, Trip, Vehicle e TransitRoute da iniciativa Smart Data Models.  
+A plataforma permite ainda:  
+ 
+ 
+54 • Monitorização gráfica (mapas e dashboards);  
+• Inventário e gestão de gateways;  
+• Alarmística por thresholds definidos;  
+• Logs e histórico de ocupação.  
+Requisitos  
+Tabela 23 - Requisitos da Integração com Contagem de Passageiros a Bordo  
+# Requisito  Descrição  
+#R.ICP.01  Ingestão de contagens 
+por viagem  A PGU deverá integrar o número de entradas e saídas de passageiros 
+por veículo, viagem, paragem e horário.  
+#R.ICP.02  Visualização da 
+ocupação em tempo 
+real  A plataforma deverá permitir visualizar a ocupação atual estimada 
+dos veículos em operação, com atualização contínua.  
+#R.ICP.03  Correlação com outros 
+verticais  Os dados deverão ser cruzados com os verticais da bilhética, 
+transportes públicos e material circulante para validação de procura 
+vs planeamento.  
+#R.ICP.04  Dashboards  analíticos  A PGU deverá apresentar dashboards  com indicadores como taxa de 
+ocupação média, volume de passageiros por linha e hora, lotação 
+crítica.  
+#R.ICP.05  Alertas e thresholds  A PGU deverá suportar alertas com base em thresholds  definidos 
+(ex.: ocupação >90%, variações anómalas, ausência de leituras).  
+#R.ICP.06  Histórico e análise 
+temporal  A solução deverá guardar dados para análise retrospetiva por dia, 
+semana ou mês, com granularidade configurável.  
+#R.ICP.07  Inventário e gestão de 
+dispositivos  A plataforma deverá manter inventário dos sensores e gateways 
+utilizados, com estado funcional e localização georreferenciada.  
+ 
+ 
+55 #R.ICP.08  Integração com a PGU  A Wavecom deverá disponibilizar endpoints  compatíveis com NGSI -
+LD e formatos JSON/CSV, com autenticação segura e documentação 
+API.  
+#R.ICP.09  Suporte a múltiplos 
+protocolos  A integração deverá permitir ingestão de dados via REST, MQTT ou 
+HTTP, conforme mais adequado ao cenário.  
+#R.ICP.10  Modelos de dados 
+compatíveis  A informação deverá alinhar -se com os modelos PassengerCount, 
+Vehicle, TransitStop, Trip, TransitRoute do repositório Smart Data 
+Models.  
+3.5 Integração com a Plataforma de Painéis de Mensagem Dinâmica  
+Este vertical visa a integração da Plataforma de Gestão Urbana (PGU)  com a solução de 
+painéis de informação ao público  já implementada pelos Transportes Urbanos de Braga (TUB), 
+fornecida pela empresa DMS – Displays & Mobility Solutions.  
+A rede de painéis DMS inclui dispositivos em tecnologia e-paper, LED e TFT , instalados em 
+paragens, veículos ou infraestruturas de transporte, com funcionalidades como:  
+• Apresentação de conteúdos em tempo real (horários, previsões, alertas);  
+• Integração com feeds GTFS/GTFS -RT; 
+• Gestão remota via web platform ( cloud -native, arquitetura multi -layer);  
+• Comunicação via 4G, com fallback Wi -Fi ou Ethernet;  
+• Sensores integrados (temperatura, humidade, falhas, nível de bateria).  
+No contexto da PGU, a integração será limitada à visualização do estado e conteúdo dos 
+painéis , assegurando:  
+• Aferição do estado operacional;  
+• Consulta do conteúdo atual de cada painel;  
+• Representação georreferenciada no mapa;  
+Visualização agregada por tipo, localização, estado e mensagens afixadas.  
+Adicionalmente , sempre que possível, poderá ser incluída uma funcionalidade de controlo 
+remoto opcional , permitindo aos utilizadores autorizados da PGU (com credenciais válidas no 
+ 
+ 
+56 sistema da DMS) publicar mensagens diretamente a partir da interface da PGU, mediante 
+autenticação federada.  
+Requisitos  
+Tabela 24 - Requisitos da Integração com a Plataforma de Painéis de Mensagem Dinâmica  
+ID Requisito  Descrição  
+#R.IPM.01  Ingestão do estado dos 
+equipamentos  A PGU deverá integrar o estado funcional de cada painel 
+(ligado/desligado, alimentação, comunicação, falhas).  
+#R.IPM.02  Visualização do conteúdo 
+em tempo real  A plataforma deverá apresentar o conteúdo atual visível em 
+cada painel (mensagens, horários, avisos).  
+#R.IPM.03  Georreferenciação e mapa 
+temático  Os painéis deverão estar representados num mapa da cidade 
+com informação visual sobre localização e estado.  
+#R.IPM.04  Classificação por tipo de 
+painel  A solução deverá distinguir painéis e -paper, LED, TFT, e 
+respetivas localizações (paragem, embarcado, etc.).  
+#R.IPM.05  Dashboards  de 
+monitorização  A PGU deverá apresentar dashboards  agregados sobre número 
+de painéis ativos, falhas, tipologias e localização.  
+#R.IPM.06  Alertas de funcionamento  A plataforma deverá suportar a ingestão de alarmes do 
+sistema DMS (ex: falha de comunicação, bateria crítica).  
+#R.IPM.07  Publicação de mensagens 
+(opcional)  Sempre que tecnicamente viável, deverá ser possível publicar 
+mensagens diretamente a partir da PGU, mediante 
+autenticação no sistema DMS.  
+#R.IPM.08  Integração com dados de 
+mobilidade  Os conteúdos exibidos nos painéis podem ser cruzados com 
+dados GTFS/GTFS -RT já disponíveis na PGU para consistência 
+de informação.  
+ 
+ 
+57 #R.IPM.09  Exportação e 
+interoperabilidade  Os dados deverão estar acessíveis por API RESTful, com 
+suporte NGSI -LD, e exportáveis em formatos JSON/CSV.  
+#R.IPM.10  Modelos de dados 
+compatíveis  Os dados deverão alinhar -se com modelos como 
+DisplayDevice, InformationPanel, Message, TransitStop e Alert 
+dos Smart Data Models.  
+3.6 Integração com Carregadores Elétricos  
+Este vertical tem como objetivo a integração na Plataforma de Gestão Urbana (PGU)  de todos 
+os dados operacionais associados aos carregadores elétricos utilizados pelos Transportes 
+Urbanos de Braga (TUB) , incluindo:  
+• Os carregadores da frota interna , geridos por três plataformas distintas à data;  
+• Os carregadores públicos ligados à rede nacional Mobi.E  (3 unidades em operação).  
+A integração permitirá:  
+• Monitorização em tempo real do estado de cada carregador  (disponível, em uso, 
+avariado, fora de serviço);  
+• Acesso a estatísticas de utilização e consumo energético ; 
+• Controlo da eficiência de carregamento e disponibilidade  dos pontos;  
+• Visualização geográfica e analítica na PGU;  
+• Uniformização dos dados segundo o modelo de dados da AMA para EV Charging 
+Station , baseado em NGSI -LD e Smart Data Models.  
+Assume -se que as plataformas associadas aos carregadores da frota e da Mobi.E permitem 
+acesso via API REST , MQTT  ou conectores específicos , com formatos de dados estruturados 
+(JSON, CSV). A PGU atuará como integrador e harmonizador, oferecendo dashboards  e 
+alarmística centralizada.  
+Requisitos  
+Tabela 25 - Requisitos da Integração com Carregadores Elétricos  
+ID Requisito  Descrição  
+ 
+ 
+58 #R.ICE.01  Integração com plataformas 
+da frota  A PGU deverá integrar os dados operacionais das 3 plataformas 
+utilizadas internamente pelos TUB para gestão de carregadores 
+da frota elétrica.  
+#R.ICE.02  Integração com rede Mobi.E  A PGU deverá integrar os dados operacionais de 3 carregadores 
+ligados à rede Mobi.E, nomeadamente estado, sessões, energia 
+fornecida, tempos de ocupação e utilizadores.  
+#R.ICE.03  Estado operacional em 
+tempo real  A PGU deverá apresentar o estado atual de cada carregador 
+(disponível, ocupado, em erro, fora de serviço, reservado).  
+#R.ICE.04  Dados de carregamento  A integração deverá disponibilizar dados como tempo de 
+carregamento, potência utilizada, energia fornecida (kWh), 
+número de sessões por período.  
+#R.ICE.05  Visualização geográfica  Todos os carregadores deverão estar representados em mapa 
+com codificação por estado, tipo, operador e localização.  
+#R.ICE.06  Dashboards  de utilização  A PGU deverá disponibilizar dashboards  analíticos com 
+estatísticas de utilização por carregador, por operador e por 
+período (dia, semana, mês).  
+#R.ICE.07  Deteção de falhas e 
+alarmística  A solução deverá suportar alertas automáticos de falhas de 
+carregamento, indisponibilidade prolongada, consumo anómalo, 
+etc.  
+#R.ICE.08  Normalização e unificação 
+de dados  Os dados provenientes de diferentes plataformas deverão ser 
+normalizados com base no modelo "EVChargingStation" definido 
+pela AMA.  
+#R.ICE.09  Modelos de dados 
+compatíveis  A estrutura dos dados deverá respeitar o modelo 
+EVChargingStation 
+(https://metadados.digital.gov.pt/#/catalogue/dataModel/1dfb18
+05-5a76 -41e5 -89a2 -6e9aa5226944/description), incluindo 
+atributos como status, connectors, location, lastUpdated, 
+power, usage, o wner.  
+ 
+ 
+59 #R.ICE.10  Exportação e 
+interoperabilidade  Os dados deverão estar disponíveis em formatos JSON e CSV, e 
+via API RESTful compatível com NGSI -LD, incluindo 
+documentação OpenAPI 3.0.  
+#R.ICE.11  Suporte a múltiplos 
+protocolos e fornecedores  A arquitetura da integração deverá suportar conectores 
+independentes para cada plataforma (fleet, Mobi.E ou futura), 
+garantindo escalabilidade.  
+#R.ICE.12  Histórico de utilização e 
+carga  A PGU deverá armazenar o histórico de sessões, energia 
+fornecida, tempos de ocupação e falhas, permitindo análises 
+retrospetivas.  
+#R.ICE.13  Segmentação por operador e 
+tipologia  A solução deverá permitir visualizar e filtrar os carregadores por 
+tipo (normal, rápido), operador (TUB, Mobi.E), e localização 
+(público, interno).  
+#R.ICE.14  Planeamento de capacidade 
+e expansão  Os dados integrados deverão servir de base para apoiar decisões 
+sobre reforço da rede, upgrade de potência ou substituição de 
+unidades.  
+Este vertical reforça a eficiência energética e a operacionalização da transição para 
+mobilidade elétrica , assegurando aos TUB uma visibilidade transversal sobre a 
+infraestrutura de carregamento  — interna e pública — e promovendo decisões baseadas em 
+dados reais de uso e disponibilidade.  
+3.7 Integração de Estacionamento On -Street (EUB)  
+Este vertical visa a integração na Plataforma de Gestão Urbana (PGU)  dos dados relacionados 
+com o estacionamento à superfície (On -Street)  no concelho de Braga, gerido pelos 
+Transportes Urbanos de Braga (TUB) . A solução articula -se em duas componentes 
+complementares:  
+• Parquímetros  instalados em Braga, geridos pela plataforma FlowBird, com integração 
+por protocolo SOAP , onde será recolhida informação sobre:  
+• Estado de funcionamento;  
+• Sessões ativas;  
+• Receita agregada;  
+ 
+ 
+60 • Tipo de pagamento (moeda, multibanco, app);  
+• Ocorrência de falhas ou manutenção pendente.  
+• Sensores de solo da iParque , instalados em zonas específicas da cidade, que 
+disponibilizam dados em tempo real sobre:  
+• Ocupação individual de lugares;  
+• Duração da ocupação;  
+• Tempos médios entre utilizações;  
+• Alertas por uso indevido ou ocupação prolongada.  
+• A informação deverá ser ingerida e harmonizada segundo modelos normalizados para:  
+• Representar lugares individuais como entidades ParkingSpot;  
+• Representar parquímetros como ParkingMeter , permitindo o controlo da 
+infraestrutura e a análise da utilização e receita.  
+A visualização será feita em mapa, com camadas específicas para sensores e parquímetros , 
+permitindo uma leitura clara da disponibilidade em tempo real  e indicadores operacionais 
+agregados . 
+Requisitos  
+Tabela 26 - Requisitos da Integração de Estacionamento On -Street (EUB)  
+# Requisito  Descrição  
+#R.IOSP.01  Integração com sensores 
+iParque  A PGU deverá integrar os dados de ocupação de lugares de 
+estacionamento recolhidos pelos sensores de solo da iParque.  
+#R.IOSP.02  Integração com plataforma 
+FlowBird (SOAP)  A PGU deverá consumir dados via protocolo SOAP da 
+plataforma de parquímetros FlowBird, incluindo sessões ativas, 
+estado do equipamento, pagamentos e falhas.  
+#R.IOSP.03  Visualização de lugares 
+ocupados/livres  A plataforma deverá apresentar, em tempo real, a ocupação 
+dos lugares on -street monitorizados, com indicação por lugar.  
+ 
+ 
+61 #R.IOSP.04  Georreferenciação 
+completa dos lugares  Todos os lugares com sensores ou parquímetros deverão estar 
+representados em mapa, com ícones, cor e tipo diferenciados.  
+#R.IOSP.05  Dados operacionais dos 
+parquímetros  A integração com FlowBird deverá permitir conhecer o número 
+de sessões por parquímetro, tipo de pagamento, tempo médio 
+por sessão e receita estimada.  
+#R.IOSP.06  Monitorização do estado 
+dos equipamentos  A PGU deverá receber informação sobre o estado dos sensores 
+e parquímetros (ativo, inativo, avariado, em manutenção).  
+#R.IOSP.07  Dashboards  agregados por 
+zona  A plataforma deverá apresentar dashboards  com ocupação 
+média, rotação, receita e alertas por rua, zona ou quarteirão.  
+#R.IOSP.08  Alarmística e alertas 
+operacionais  A solução deverá permitir alertas em caso de falhas, utilização 
+excessiva de um lugar, falha de comunicação com sensores ou 
+parquímetros.  
+#R.IOSP.09  Exportação e APIs 
+normalizadas  Os dados deverão estar acessíveis via API RESTful e exportáveis 
+em JSON e CSV, com documentação OpenAPI e 
+compatibilidade NGSI -LD. 
+#R.IOSP.10  Modelo de dados – 
+Sensores  Os dados dos sensores deverão ser estruturados segundo o 
+modelo  ParkingSpot  
+(https://metadados.digital.gov.pt/#/catalogue/dataModel/5d72
+8173 -c268 -4b6f -992e -1864ecab1fcd/description).  
+#R.IOSP.11  Modelo de dados – 
+Parquímetros  Os dados dos parquímetros deverão seguir o modelo 
+ParkingMeter do repositório FIWARE, com atributos como 
+paymentMethods, meterStatus, location, zone, usageStats.  
+#R.IOSP.12  Correlação com outras 
+camadas  Os dados de estacionamento poderão ser cruzados com 
+informação de mobilidade, eventos, qualidade do ar, etc.  
+#R.IOSP.13  Histórico de ocupação e 
+utilização  A PGU deverá armazenar os dados históricos de ocupação e de 
+sessões de pagamento, para análise retrospetiva.  
+ 
+ 
+62 #R.IOSP.14  Planeamento e otimização  Os dados deverão ser aproveitados para gerar heatmaps, 
+apoiar políticas de tarifação dinâmica ou alterações no 
+desenho da rede de estacionamento.  
+Este vertical permitirá aos TUB uma visão clara da utilização da infraestrutura de 
+estacionamento , com capacidade para tomar decisões informadas sobre gestão de zonas, 
+tarifários e expansão da rede , promovendo uma mobilidade urbana mais eficiente e 
+sustentável.  
+3.8 Integração com ERP  
+Este vertical tem como objetivo a integração direta entre a Plataforma de Gestão Urbana 
+(PGU)  – através do seu módulo de analítica (Metabase)  – e a base de dados do sistema ERP 
+dos Transportes Urbanos de Braga (TUB) . 
+A abordagem a seguir neste vertical  será distinta dos anteriores, uma vez que:  
+• Não se trata de ingestão de dados por API, mas sim de acesso direto à base de dados 
+relacional (SQL Server)  do ERP, mediante utilizador técnico com permissões 
+específicas;  
+• Os dados não serão replicados no data lake  da PGU , mas acedidos on-demand  para 
+construção de dashboards  dinâmicos e de apoio à decisão;  
+• A plataforma de analítica será o Metabase , instalada como componente da PGU, com 
+capacidade de ligação direta ao ERP, criação de dashboards  customizados e definição 
+de métricas operacionais.  
+Esta ligação permitirá ao PGU aceder a informação crítica sobre recursos, operações, contratos, 
+manutenção e gestão interna dos TUB, sem necessidade de duplicação ou extração periódica.  
+Dashboards  Operacionais  
+A integração entre o ERP dos Transportes Urbanos de Braga (TUB) e o módulo de analítica da 
+Plataforma de Gestão Urbana (PGU) permitirá a criação de um conjunto de dashboards  
+operacionais e estratégicos que consolidam informação em tempo real sobre as áreas -chave de 
+gestão.  
+ 
+ 
+63 Estes dashboards  terão como base a ligação direta ao ERP (sem replicação de dados)  e aos 
+sistemas verticais enunciados ao longo deste documento , disponibilizando indicadores de 
+desempenho (KPIs) dinâmicos e filtráveis, acessíveis através do Metabase , componente nativa 
+da PGU.  
+Cada dashboard visa apoiar decisões operacionais e estratégicas, garantindo o 
+acompanhamento transversal de desempenho financeiro, técnico e humano da organização.  
+3.8.1  Gestão de Recursos Humanos  
+Pretende -se m onitorizar a afetação, produtividade e disponibilidade dos recursos humanos.  
+Principais KPIs:  
+• Efetivos por área/departamento (% distribuição total);  
+• Taxa de absentismo mensal (%);  
+• Horas extraordinárias por colaborador e por mês;  
+• Índice de rotação de pessoal (%);  
+• Formação concluída vs pendente (%);  
+• Cumprimento do plano anual de formação (%);  
+• Custo médio de pessoal por km operacional (€).  
+Funcionalidades:  
+• Drill -down por colaborador, turno ou centro de custo;  
+• Alertas automáticos por absentismo anómalo ; 
+• Exportação de relatórios de cumprimento de formação obrigatória.  
+3.8.2  Faturação e Contratualização  
+Pretende -se avaliar a performance financeira e contratual da organização, com foco em receitas, 
+contratos e faturas.  
+Principais KPIs:  
+• Volume de faturação mensal (€);  
+• Percentagem de faturação por tipologia de cliente/serviço;  
+ 
+ 
+64 • Taxa de cobrança (% faturas pagas vs emitidas)  ; 
+• Valor total de contratos ativos (€);  
+• Média de atraso em pagamentos (dias);  
+• Receita média por serviço (€ / unidade de produção);  
+• Percentagem de contratos próximos do fim de vigência.  
+Funcionalidades:  
+• Análise temporal e comparativa por ano;  
+• Visualização de mapa de contratos por entidade contratante.  
+3.8.3  Manutenção da Frota  
+Pretende -se, com recurso a análises rápidas e eficazes, garantir a disponibilidade, fiabilidade e 
+eficiência económica dos veículos operacionais.  
+Principais KPIs:  
+• Tempo médio entre falhas (MTBF)  
+• Tempo médio de reparação (MTTR)  
+• Custo médio de manutenção por km (€ / km)  
+• Percentagem de manutenção preventiva vs corretiva  
+• Disponibilidade operacional da frota (%)  
+• Custo total de manutenção por viatura (€ / mês)  
+• Número de intervenções programadas vs executadas (%)  
+• Km percorridos viaturas:  
+• km Percorridos Viaturas (Gasóleo)  
+• km Percorridos (Viaturas Elétricas)  
+• km percorridos (Viaturas GNC)  
+• Consumos Viaturas:  
+• Gasóleo das Viaturas (Litros)  
+• Energia Consumida viaturas elétricas  
+• Consumo Gás natural  
+• Idade média da frota  
+ 
+ 
+65 Funcionalidades:  
+• Previsão de manutenção preventiva com base em dados históricos  
+• Alertas automáticos por inatividade prolongada ou falha recorrente  
+• Integração com dados do vertical de Material Circulante  
+3.8.4  Gestão de Stocks e Armazéns  
+Pretende -se atingir e assegurar uma gestão eficiente de inventário e reposição de peças e 
+consumíveis.  
+Principais KPIs:  
+• Nível de stock por armazém (unidades / valor €);  
+• Rácio de rotatividade de stock (%);  
+• Tempo médio de reposição (dias)  ; 
+• Taxa de ruturas (% ocorrências por período);  
+• Itens mais utilizados em manutenção (% top 10 itens);  
+• Valor total de stock obsoleto (€).  
+Funcionalidades:  
+• Alertas de stock mínimo e validade de produtos;  
+• Integração com ordens de manutenção para correlação consumo/avaria;  
+• Dashboard de previsão de compras com base em histórico de consumo.  
+3.8.5  Análise Operacional de Linhas e Serviços  
+Pretende -se, com estas análises, acompanhar o desempenho operacional e económico da rede 
+de transporte dos TUB.  
+Principais KPIs:  
+• Custos operacionais por linha (€ / km);  
+• Receita por linha (€ / km);  
+• Índice de rentabilidade por linha (receita / custo);  
+• Número médio de viagens por veículo/dia;  
+ 
+ 
+66 • Eficiência quilométrica por viatura (%);  
+• Taxa de ocupação média (%);  
+• Índice de subutilização de frota (%).  
+Funcionalidades:  
+• Cruzamento com dados de bilhética, GTFS e contagem de passageiros;  
+• Heatmaps de procura por paragem e horário;  
+• Análise de sensibilidade (procura vs oferta real).  
+3.8.6  Gestão Administrativa e de Performance Interna  
+A disponibilização deste dashboard  permitirá a monitorização interna de processos 
+administrativos, financeiros e de compliance . 
+Principais KPIs:  
+• Processos em aprovação (%)  
+• Tempo médio de ciclo de aprovação (dias)  
+• Número de auditorias concluídas / pendentes  
+• Taxa de execução orçamental (%)  
+• Indicadores internos de eficiência administrativa (KPI TUB)  
+• Grau de cumprimento de SLA de fornecedores (%)  
+Funcionalidades:  
+• Workflow interativo com estados de aprovação  
+• Alertas automáticos de compromissos e prazos vencidos  
+• Exportação de relatórios de auditoria e conformidade  
+3.8.7  Dashboard Global de Desempenho TUB  
+Pretende -se, neste requisito, agregar a informação crítica de todas as áreas num painel único de 
+gestão.  
+Indicadores Globais:  
+• KPI de Sustentabilidade Operacional (receita / custo total)  
+ 
+ 
+67 • KPI de Desempenho de Frota (disponibilidade média %)  
+• KPI de Eficiência Energética (consumo / km)  
+• KPI de Satisfação Interna (absentismo + formação + turnos)  
+• KPI de Produtividade Global (€ receita / efetivo ativo)  
+Funcionalidades : 
+• Atualização automática diária via ligação direta ao ERP  
+• Painel de alertas com thresholds  configuráveis  
+• Exportação consolidada para relatórios trimestrais  
+3.8.8  Considerações Técnicas  
+Devem ser levadas em conta as seguintes considerações técnicas:  
+• Os dashboards  serão implementados em Metabase, com ligação segura (read -only) à 
+base de dados ERP dos TUB.  
+• Todos os KPIs seguem normas compatíveis com ISO 37120 e Indicadores de 
+Desenvolvimento Sustentável das Nações Unidas, conforme os requisitos funcionais da 
+PGU (#R.AN.23 e #R.AN.24).  
+• Os dashboards  suportam drill -down, exportação (PDF/CSV/Excel) e alertas automáticos, 
+conforme descrito nos requisitos #R.AN.02 a #R.AN.12.  
+• Os dados não são replicados no Data Lake, sendo acedidos on-demand  para garantir 
+atualidade e segurança.  
+  
+ 
+ 
+68 4. Entregáveis e Documentação  
+No âmbito da implementação da Plataforma de Gestão Urbana e respetivos verticais funcionais, 
+é obrigatória a entrega dos seguintes documentos técnicos, operacionais e de conformidade, 
+fundamentais para assegurar a correta instalação, utilização, manutenção , interoperabilidade e 
+segurança da solução global:  
+4.1 Manual Técnico da Plataforma e Verticais  
+Documento abrangente que descreve a arquitetura técnica da solução, incluindo a plataforma 
+central e os verticais implementados. Deve conter:  
+• Componentes instalados e respetivas versões;  
+• Fluxos de dados e mecanismos de interoperabilidade;  
+• Configurações específicas de ambiente e requisitos de infraestrutura;  
+• Procedimentos de instalação, atualização e manutenção;  
+• Mecanismos de autenticação, autorização e auditoria;  
+• Políticas de backup e recuperação de desastres;  
+• Diagrama lógico e físico da solução.  
+4.2 Documentação dos Standards e Modelos de Dados  
+Evidência da conformidade da solução com os princípios definidos na Arquitetura de Referência 
+da ENTI e na Estratégia Nacional de Territórios Inteligentes (ENTI).  
+Deve incluir:  
+• Mapeamento completo dos modelos de dados utilizados (Smart Data Models, NGSI -LD, 
+DCAT -AP, INSPIRE);  
+• Descrição da semântica e metadados aplicados;  
+• Validação da conformidade com o Catálogo Nacional de Metadados da AMA.  
+4.3 Documentação das APIs e Integrações  
+Especificações técnicas completas das interfaces de programação disponibilizadas pela 
+plataforma e pelos verticais, detalhando:  
+• Endpoints, métodos e parâmetros;  
+ 
+ 
+69 • Estruturas de dados e formatos (JSON, GeoJSON, CSV, XML);  
+• Mecanismos de autenticação (OpenID Connect, OAuth 2.0);  
+• Protocolos suportados (HTTPs, MQTT, Kafka, WebSockets);  
+• Modelos de integração com sistemas municipais, nacionais ou europeus;  
+• Diagramas de sequência e de fluxo de interoperabilidade.  
+4.4 Relatórios de Testes e Validação  
+Conjunto de relatórios técnicos que demonstrem o cumprimento dos requisitos funcionais, de 
+desempenho e de segurança definidos.  
+Devem incluir:  
+• Testes unitários, de integração, interoperabilidade e carga;  
+• Testes de resiliência e recuperação de falhas;  
+• Testes de conformidade com os requisitos de segurança e privacidade;  
+• Evidências de sucesso e critérios de aceitação técnica.  
+4.5 Plano de Formação para Administradores e Utilizadores Finais  
+Documento estruturado com o plano de capacitação dos utilizadores, técnicos e gestores 
+municipais. Deve contemplar:  
+• Sessões de formação e cronograma detalhado;  
+• Conteúdos e materiais de apoio;  
+• Módulos específicos para administração técnica, gestão de dados e operação da 
+plataforma;  
+• Mecanismos de avaliação e certificação de competências.  
+4.6 Avaliação de Impacto sobre a Proteção de Dados (DPIA)  
+Documento obrigatório em conformidade com o Regulamento (UE) 2016/679 (RGPD) e a Lei n.º 
+58/2019, devendo abranger:  
+• Identificação dos fluxos de dados pessoais tratados pela solução;  
+• Avaliação de riscos associados ao tratamento e medidas de mitigação aplicadas;  
+• Registo das bases legais para tratamento de dados;  
+ 
+ 
+70 • Medidas de pseudonimização, encriptação e controlo de acessos;  
+• Parecer do Encarregado de Proteção de Dados (DPO) e evidências de aprovação;  
+• Plano de monitorização contínua e revisão periódica do DPIA.  
+4.7 Documentação de Conformidade NIS2 e Cibersegurança  
+Conjunto de documentos que comprovem a implementação das medidas técnicas e 
+organizativas exigidas pela Diretiva (UE) 2022/2555 (NIS2) e pela legislação nacional aplicável, 
+incluindo:  
+• Plano de Gestão de Riscos de Cibersegurança;  
+• Avaliação de vulnerabilidades e plano de mitigação;  
+• Relatório de Conformidade NIS2 com evidências de implementação;  
+• Plano de Resposta e Notificação de Incidentes (CSIRT);  
+• Registo de testes de penetração e auditorias técnicas;  
+• Plano de Continuidade de Negócio e Recuperação de Desastres (BCP/DRP).  
+4.8 Relatórios de Auditoria de Segurança e Compliance  
+Relatórios periódicos que confirmem a aplicação dos controlos previstos na arquitetura de 
+segurança, incluindo:  
+• Auditorias de acessos, logs e permissões (RBAC);  
+• Revisão de conformidade com políticas Zero Trust e ISO/IEC 27001;  
+• Evidência de conformidade com o NIS2, RGPD e demais regulamentos aplicáveis.  
+A entrega de todos os documentos acima descritos constitui condição obrigatória para a 
+aceitação técnica e administrativa do projeto, devendo seguir o cronograma definido no plano 
+de execução.  
+Os documentos deverão ser fornecidos em formato digital editável (PDF e DOCX) e versões 
+legíveis por máquina (JSON ou YAML, quando aplicável), garantindo a rastreabilidade e 
+atualização futura das entidades responsáveis pela operação da plataforma.  
+  
+ 
+ 
+71 5. Cronograma Projeto e Equipa Técnica  
+O concorrente deverá apresentar um Plano de Trabalhos detalhado, que inclua todas as fases 
+de desenvolvimento, marcos relevantes, entregas intermédias e o cronograma global de 
+execução, com um prazo máximo de seis (6) meses a contar da data de celebração d o contrato.  
+O plano deve garantir uma execução faseada, com entregas validadas pela entidade adjudicante 
+e marcos de aceitação técnica associados a cada componente crítica da solução, incluindo a 
+Plataforma Central, os Verticais Funcionais e os Módulos Transversais (i ntegração ERP, 
+bilhética, estacionamento, carregadores, dashboards  e IA).  
+5.1 Estrutura de Fases do Projeto  
+A execução deverá contemplar, no mínimo e como exemplo, as seguintes fases:  
+• Fase 1 – Planeamento e Kick -off (Semana 1 a 2)  
+• Constituição formal da equipa técnica e definição de papéis.  
+• Sessão de arranque com a entidade adjudicante.  
+• Alinhamento de requisitos, calendarização detalhada e plano de comunicação.  
+• Entregáveis: Plano de Trabalhos definitivo, Matriz de Responsabilidades (RACI), 
+Plano de Comunicação e Gestão de Projeto.  
+• Fase 2 – Análise e Desenho Técnico (Semana 3 a 6)  
+• Levantamento funcional detalhado por vertical.  
+• Desenho da arquitetura técnica da plataforma (PGU, verticais e integrações).  
+• Definição dos modelos de dados e fluxos de interoperabilidade.  
+• Entregáveis: Documento de Especificação Funcional Detalhada (EFD), Modelos 
+de Dados (NGSI -LD, Smart Data Models), Plano de Integração de APIs.  
+• Fase 3 – Implementação e Configuração (Semana 7 a 14)  
+• Instalação e configuração da plataforma central e dos módulos de dados (Data 
+Lake, BI, IA).  
+• Desenvolvimento e parametrização dos verticais funcionais (transportes, 
+bilhética, estacionamento, painéis, ERP).  
+• Configuração de mecanismos de autenticação federada, backups e segurança.  
+ 
+ 
+72 • Entregáveis: Ambiente funcional completo em pré -produção, Manual Técnico 
+inicial, documentação de APIs e standards.  
+• Fase 4 – Testes, Auditorias e Conformidade (Semana 15 a 20)  
+• Execução de testes unitários, de integração, desempenho e segurança.  
+• Realização de auditoria de interoperabilidade e validação de conformidade com 
+a ENTI, ARPGU e NIS2.  
+• Elaboração e entrega dos relatórios de DPIA ( Data Protection Impact 
+Assessment ) e Relatório de Conformidade NIS2, incluindo planos de mitigação.  
+• Entregáveis: Relatórios de Testes, Auditoria de Conformidade, Relatório DPIA e 
+Plano de Cibersegurança.  
+• Fase 5 – Formação e Capacitação (Semana 21 a 22)  
+• Realização de sessões de formação técnica e operacional para administradores 
+e utilizadores finais.  
+• Disponibilização de manuais, vídeos de apoio e documentação.  
+• Entregáveis: Plano de Formação concluído, Registos de Participação, Avaliação 
+de Competências.  
+• Fase 6 – Produção, Validação Final e Entrega (Semana 23 a 26)  
+• Migração para ambiente produtivo e verificação de funcionamento.  
+• Testes finais de carga, backup e redundância.  
+• Validação técnica e funcional pela entidade adjudicante.  
+• Entregáveis: Plataforma em produção, documentação final (técnica, de 
+segurança e de conformidade), relatório final de aceitação.  
+5.2 Marcos e Entregáveis  
+A execução deverá contemplar, no mínimo e como exemplo, os seguintes marcos e entregáveis:  
+• Marco 1  
+• Sessão de Kick -off e aprovação do plano de trabalhos  
+• Marco 2  
+• Entrega da Especificação Funcional Detalhada  
+• Marco 3  
+• Entrega do ambiente de pré -produção configurado  
+ 
+ 
+73 • Marco 4  
+• Conclusão dos testes e entrega de relatórios DPIA/NIS2  
+• Marco 5  
+• Conclusão da formação e entrega de documentação final  
+• Marco 6  
+• Validação final e entrada em produção  
+5.3 Mecanismos de Controlo e Comunicação  
+A execução deverá contemplar, no mínimo e como exemplo, os seguintes mecanismos de 
+controlo e comunicação:  
+• Reuniões de acompanhamento semanais com atas formais e registo de decisões.  
+• Dashboard de progresso do projeto (via plataforma colaborativa), atualizado em tempo 
+real.  
+• Gestão de alterações (Change Log) centralizada e aprovada pela entidade adjudicante.  
+• Monitorização contínua de riscos e conformidade, incluindo revisões periódicas de 
+segurança, interoperabilidade e privacidade.  
+• Relatórios quinzenais de progresso, contendo estado das tarefas, desvios e medidas 
+corretivas.  
+Esta estrutura assegura rastreabilidade, transparência e conformidade normativa, garantindo 
+que o projeto decorre dentro do prazo contratual e com total alinhamento técnico, funcional e 
+legal com os requisitos definidos pela entidade adjudicante.  
+ 
+ 
+  
+ 
+ 
+74 6.  Licenciamento  
+A solução proposta para a Plataforma de Gestão Urbana e respetivos verticais funcionais será 
+disponibilizada em regime de licenciamento vitalício, conferindo à entidade adjudicante o direito 
+de utilização contínuo da plataforma e das funcionalidades entreg ues no âmbito do presente 
+procedimento, sem limitação temporal.  
+Durante um período de três (3) anos  a contar da data de entrada em produção da solução, o 
+licenciamento incluirá, sem encargos adicionais para a entidade adjudicante:  
+• Acesso a atualizações e melhorias da versão base da plataforma e dos verticais 
+implementados;  
+• Prestação de serviços de manutenção corretiva, preventiva e de segurança;  
+• Acesso ao suporte técnico conforme condições a definir no plano de operação e 
+manutenção a acordar com a entidade adjudicante.  
+Decorrido este período, caberá à entidade adjudicante decidir, em função da sua estratégia e 
+necessidades:  
+• A continuidade da operação da solução instalada localmente (caso opte por modelo on-
+premises ); 
+• A aquisição de um pacote de suporte e manutenção, que assegure o funcionamento da 
+versão então em vigor; ou  
+• A subscrição de um regime de licenciamento evolutivo, com acesso continuado a 
+atualizações, funcionalidades adicionais e componentes tecnológicos mais avançados, 
+incluindo módulos com base em inteligência artificial ou integração com serviços 
+externos, cuj a disponibilização poderá implicar custos variáveis por utilização (ex: 
+processamento de linguagem natural, inferência de padrões de mobilidade, entre 
+outros).  
+Findo o período inicial de três (3) anos de licenciamento e manutenção incluída, a projeção dos 
+custos anuais de renovação deverá ser apresentada pelo adjudicatário com base em práticas de 
+mercado e em critérios transparentes e verificáveis.  
+Esta projeção deverá discriminar, de forma detalhada, os componentes de custo associados a:  
+ 
+ 
+75 • Manutenção corretiva e evolutiva , incluindo atualizações de segurança, correção de 
+vulnerabilidades e compatibilização com novos sistemas operativos e browsers;  
+• Suporte técnico , com definição de níveis de serviço (SLA), tempos máximos de resposta 
+e canais de atendimento;  
+• Atualizações funcionais e tecnológicas , abrangendo a disponibilização de novas versões 
+da plataforma base, módulos verticais e componentes complementares;  
+• Licenciamento de componentes externos  (ex.: bases de dados, motores de inferência, 
+APIs de terceiros, serviços de IA), indicando custos unitários ou modelos de pricing  (por 
+utilização, volume de dados ou utilizadores ativos);  
+• Infraestrutura de operação , aplicável tanto em regime on-premises  como em 
+modalidade cloud , devendo ser apresentados de forma comparativa:  
+• Para o modelo on-premises , os custos estimados de operação do ambiente local, 
+incluindo requisitos mínimos de hardware, consumo energético, 
+armazenamento, cópias de segurança e manutenção de servidores;  
+• Para o modelo cloud , os custos associados a alojamento, processamento, 
+armazenamento, largura de banda, redundância e cópias de segurança, devendo 
+o adjudicatário indicar a plataforma de cloud  proposta (ex.: Azure, AWS, GCP) e 
+os parâmetros de dimensionamento (número de utilizadores, volume de dados, 
+taxa de utilização média).  
+A projeção deverá apresentar valores estimados em percentagem anual sobre o custo total de 
+licenciamento inicial, não podendo, salvo justificação técnica devidamente fundamentada, 
+exceder 15% a 20%  desse valor por ano, garantindo previsibilidade orçamental, sustentabilidade 
+e comparabilidade entre os modelos on-premises  e cloud . 
+ 
+ 
+ 

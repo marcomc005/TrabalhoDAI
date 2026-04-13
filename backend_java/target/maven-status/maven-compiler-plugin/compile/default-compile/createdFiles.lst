@@ -1,0 +1,11 @@
+backend\Sistema.class
+backend\Autocarro.class
+frontend\Programa.class
+backend\RepositorioAutocarros.class
+backend\LeituraContagem.class
+backend\Alerta.class
+backend\Cliente.class
+backend\RepositorioClientes.class
+backend\TipoAlerta.class
+frontend\Consola.class
+backend\ThresholdsAlerta.class
